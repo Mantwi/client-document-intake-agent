@@ -2275,7 +2275,7 @@
       "predicate": "trustee_of",
       "object_id": "trust:the-smith-children-irrevocable-trust",
       "share_percent": null,
-      "effective_date": "2014-12-19",
+      "effective_date": null,
       "standing": "current",
       "basis": "explicit",
       "certainty": "confirmed",
@@ -3203,7 +3203,7 @@
       "model": "google/gemini-2.5-flash",
       "prompt_version": "v1",
       "ingest_sequence": 3,
-      "change_count": 45,
+      "change_count": 48,
       "statement_identifiers": [],
       "unresolved_identifiers": []
     },

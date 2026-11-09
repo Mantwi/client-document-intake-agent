@@ -81,6 +81,13 @@ SENSITIVE_PREDICATES = {"owner_of", "joint_owner_of", "trustee_of", "successor_t
 SINGLE_VALUED_ATTRS = {"trust_date", "governing_law", "formation_state", "entity_type", "trust_type", "tax_status"}
 GENERIC_ACCOUNT_TYPES = {"brokerage", "joint_brokerage", "trust_account", "custodial", "consolidated_portfolio", "other"}
 DATED_RE = re.compile(r"\b(?:D[TI1]D|O[TI1]O|DATED|U/?A)\.?\s*(\d{1,2}/\d{1,2}/\d{2,4})", re.IGNORECASE)
+DATE_IN_TEXT_RE = re.compile(r"\b(\d{1,2}/\d{1,2}/\d{2,4}|\d{4}-\d{2}-\d{2}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
+                             r"[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4})", re.IGNORECASE)
+# A date right after one of these markers dates the governing instrument ("TRUST DTD 12/19/2014", "u/a/d April 12, 2019").
+INSTRUMENT_DATE_PREFIX_RE = re.compile(r"(?:\bD[TI1]D|\bO[TI1]O|\bDATED(?:\s+AS\s+OF)?|\bU/?A/?D|\bU/T/A|\bUAD|\bU/A)\.?,?\s*$",
+                                       re.IGNORECASE)
+ROLE_START_RE = re.compile(r"\b(?:appoint|effective|became|become|began|begin|commenc|accept|succeed|assum|since)", re.IGNORECASE)
+ENTITY_DATE_ATTRS = ("trust_date", "formation_date", "date_of_formation", "date_of_birth", "date_of_death")
 
 
 def _h(*parts: str) -> str:
@@ -876,11 +883,15 @@ class Reconciler:
             sid, oid = oid, sid
         rel_id = f"{r.predicate}:{sid}->{oid}"
         srcs = self.v.verify_all(r.evidence)
+        ed = normalize_date(r.effective_date)
+        if ed and (why := self._effective_date_problem(r, sid, oid, ed)):
+            self.changes.add("effective_date_withheld", rel_id, f"{r.predicate} effective date {ed} not recorded: {why}")
+            ed = None
         rel = self.state.relationships.get(rel_id)
         standing = "contingent" if r.predicate in FORCED_CONTINGENT else r.standing
         if rel is None:
             rel = RelationshipRecord(id=rel_id, subject_id=sid, predicate=r.predicate, object_id=oid,
-                                     share_percent=r.share_percent, effective_date=normalize_date(r.effective_date),
+                                     share_percent=r.share_percent, effective_date=ed,
                                      standing=standing, basis=r.basis)
             self.state.relationships[rel_id] = rel
             self.changes.add("relationship_added", rel_id,
@@ -898,7 +909,6 @@ class Reconciler:
                 rel.basis = "explicit"
             if rel.standing == "unknown" and standing != "unknown":
                 rel.standing = standing
-            ed = normalize_date(r.effective_date)
             if ed and not rel.effective_date:
                 rel.effective_date = ed
         if r.note and r.note not in rel.notes:
@@ -906,6 +916,26 @@ class Reconciler:
         if _add_sources(rel.sources, srcs):
             self.changes.add("evidence_added", rel_id, f"supported by {self.doc.path.name}")
         rel.certainty = relationship_certainty(rel, self.state)
+
+    def _effective_date_problem(self, r: Relationship, sid: str, oid: str, ed: str) -> str | None:
+        """Why a proposed relationship start date is unsupported, or None. The date must be printed in the cited evidence,
+        and a date that dates the trust/entity itself (its instrument or formation date) is not when a role began."""
+        hits = [(e.quote, m) for e in r.evidence for m in DATE_IN_TEXT_RE.finditer(e.quote)
+                if normalize_date(m.group(1).replace(".", "")) == ed]
+        if not hits:
+            return "the date is not stated in the cited evidence"
+        if any(ROLE_START_RE.search(q) for q, _ in hits):
+            return None
+        for eid in (oid, sid):
+            ent = self.state.entities.get(eid)
+            for attr in ENTITY_DATE_ATTRS:
+                if ent and any(c.normalized == ed for c in ent.attributes.get(attr, [])):
+                    return f"it is the recorded {attr.replace('_', ' ')} of {ent.display_name}, not when this relationship began"
+        if all(INSTRUMENT_DATE_PREFIX_RE.search(q[:m.start()]) for q, m in hits) or any(
+                normalize_date(m.group(1)) == ed for a in self.x.accounts if a.registration
+                for m in DATED_RE.finditer(a.registration)):
+            return "it is the date of the governing instrument (e.g. 'DTD' in an account title), not when this relationship began"
+        return None
 
     def apply_issue(self, issue) -> None:
         related = [self.map[r] for r in issue.refs if r in self.map]

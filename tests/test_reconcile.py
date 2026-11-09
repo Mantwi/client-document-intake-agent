@@ -444,3 +444,57 @@ def test_inverted_parent_relationship_is_rejected():
     parents = {(s.entities[r.subject_id].display_name, s.entities[r.object_id].display_name)
                for r in s.relationships.values() if r.predicate == "parent_of"}
     assert parents == {("John Q. Public", "Ann Public")}
+
+
+def trustee_rel(s):
+    return s.relationships["trustee_of:person:jordan-a-smith->trust:the-smith-family-trust"]
+
+
+def test_instrument_date_in_account_title_is_not_the_trustee_effective_date():
+    s = base_state()
+    x = statement_extraction()
+    x.relationships[0].evidence[0].quote = "SMITH FAMILY TRUST DTD 12/19/2014 JORDAN A SMITH TTEE"
+    x.relationships[0].effective_date = "12/19/2014"
+    changes = ingest(s, make_doc("stmt.pdf", [STATEMENT_TEXT]), x)
+    rel = trustee_rel(s)
+    assert rel.effective_date is None
+    assert rel.certainty == "confirmed" and rel.standing == "current"
+    assert any(c["action"] == "effective_date_withheld" and ("trust date" in c["detail"] or "governing instrument" in c["detail"])
+               for c in changes)
+    trust = s.entities["trust:the-smith-family-trust"]
+    assert {c.normalized for c in trust.attributes["trust_date"]} == {"2019-04-12", "2014-12-19"}
+    assert "conflict:trust:the-smith-family-trust:trust_date" in s.conflicts
+
+
+def test_trust_date_is_not_copied_to_roles():
+    s = HouseholdState()
+    x = agreement_extraction()
+    trustee = next(r for r in x.relationships if r.predicate == "trustee_of")
+    trustee.evidence[0].quote = "Trust Agreement dated April 12, 2019"
+    trustee.effective_date = "2019-04-12"
+    changes = ingest(s, AGREEMENT, x)
+    assert trustee_rel(s).effective_date is None
+    assert any(c["action"] == "effective_date_withheld" for c in changes)
+
+
+def test_effective_date_not_in_evidence_is_withheld():
+    s = HouseholdState()
+    x = agreement_extraction()
+    next(r for r in x.relationships if r.predicate == "trustee_of").effective_date = "2020-01-01"
+    changes = ingest(s, AGREEMENT, x)
+    assert trustee_rel(s).effective_date is None
+    assert any("not stated in the cited evidence" in c["detail"] for c in changes if c["action"] == "effective_date_withheld")
+
+
+def test_explicit_appointment_date_is_kept():
+    s = base_state()
+    doc = make_doc("resign.pdf", ["Margaret E. Caldwell was appointed Trustee effective March 1, 2021 of The Smith Family Trust."])
+    x = extraction("other", parties=[
+        person("P1", "Margaret E. Caldwell", "Margaret E. Caldwell was appointed Trustee"),
+        {"ref": "T1", "kind": "trust", "name": "The Smith Family Trust", "evidence": [{"page": 1, "quote": "The Smith Family Trust"}]},
+    ], relationships=[rel("P1", "trustee_of", "T1", "Margaret E. Caldwell was appointed Trustee effective March 1, 2021",
+                          effective_date="2021-03-01", standing="current")])
+    changes = ingest(s, doc, x)
+    rid = "trustee_of:person:margaret-e-caldwell->trust:the-smith-family-trust"
+    assert s.relationships[rid].effective_date == "2021-03-01"
+    assert not any(c["action"] == "effective_date_withheld" for c in changes)

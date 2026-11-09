@@ -223,3 +223,14 @@ def test_cache_replays_with_platform_dependent_extraction(states, windows_like):
     assert (windows_like / "state.json").read_text(encoding="utf-8") == dump_state(states[2])
     log = (windows_like / "logs" / "ingest_log.jsonl").read_text(encoding="utf-8")
     assert "generated from different extracted text/OCR/images" in log
+
+
+def test_trustee_has_no_unsupported_effective_date(states):
+    s3 = states[2]
+    trustee = [r for r in s3.relationships.values() if r.predicate == "trustee_of" and "Jordan" in s3.label(r.subject_id)]
+    assert len(trustee) == 1 and trustee[0].certainty == "confirmed"
+    trust = s3.entities[trustee[0].object_id]
+    trust_dates = {c.normalized for c in trust.attributes["trust_date"]}
+    assert {"2019-04-12", "2014-12-19"} <= trust_dates
+    assert trustee[0].effective_date not in trust_dates
+    assert any(c.field == "trust_date" for c in s3.conflicts.values())

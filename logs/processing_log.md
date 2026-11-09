@@ -1,7 +1,7 @@
 
-## 2026-11-08T20:08:14+00:00 — Smith_Children_Irrevocable_Trust_Agreement.pdf — ingested
+## 2026-11-09T00:47:38+00:00 — Smith_Children_Irrevocable_Trust_Agreement.pdf — ingested
 
-- **model_extraction** `doc-190a29a763b9`: model=google/gemini-2.5-flash cached=False attempts=1 cost_usd=0.01368
+- **model_extraction** `doc-190a29a763b9`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000
 - **entity_created** `institution:goldman-sachs-co-llc`: institution 'Goldman Sachs & Co. LLC'
 - **fact_added** `institution:goldman-sachs-co-llc`: name=Goldman Sachs & Co. LLC
 - **entity_created** `trust:the-smith-children-irrevocable-trust`: 'THE SMITH CHILDREN IRREVOCABLE TRUST'
@@ -70,9 +70,9 @@
 - **evidence_added** `parent_of:person:jane-s-smith->person:elizabeth-e-smith`: supported by Smith_Children_Irrevocable_Trust_Agreement.pdf
 - **question_raised** `q-792dff7fd9`: Before accepting instructions on Goldman Sachs & Co. LLC custodial #XXX-XX000-2, obtain institution-confirmed authorization (e.g. certification of trust / signer card) for Jordan A. Smith.
 
-## 2026-11-08T20:08:38+00:00 — TEST Family 1040.pdf — ingested
+## 2026-11-09T00:47:42+00:00 — TEST Family 1040.pdf — ingested
 
-- **model_extraction** `doc-7986075d0b1b`: model=google/gemini-2.5-flash cached=False attempts=3 cost_usd=0.01519
+- **model_extraction** `doc-7986075d0b1b`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000; cached response was generated from different extracted text/OCR/images (e.g. another platform or Tesseract/PyMuPDF version); evidence re-validated against this extraction
 - **matched_existing** `person:john-d-smith-iii`: 'JOHN D SMITH III' matched (score 4.5): exact name match; address match; shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith); model suggested this match
 - **matched_existing** `person:jane-s-smith`: 'JANE S SMITH' matched (score 3.5): exact name match; shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:john-d-smith-iii); model suggested this match
 - **matched_existing** `person:william-d-smith`: 'WILLIAM D SMITH' matched (score 3.5): exact name match; shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith); model suggested this match
@@ -98,9 +98,9 @@
 - **relationship_added** `dependent_of:person:elizabeth-e-smith->person:john-d-smith-iii`: Elizabeth E. Smith dependent_of John D. Smith III
 - **evidence_added** `dependent_of:person:elizabeth-e-smith->person:john-d-smith-iii`: supported by TEST Family 1040.pdf
 
-## 2026-11-08T20:08:53+00:00 — GS Smith Children Irrev Trust.pdf — ingested
+## 2026-11-09T00:47:46+00:00 — GS Smith Children Irrev Trust.pdf — ingested
 
-- **model_extraction** `doc-d279e45da59d`: model=google/gemini-2.5-flash cached=False attempts=1 cost_usd=0.00995
+- **model_extraction** `doc-d279e45da59d`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000; cached response was generated from different extracted text/OCR/images (e.g. another platform or Tesseract/PyMuPDF version); evidence re-validated against this extraction
 - **identifier_completed** `A1`: 'XXX-XX000-2' is a masked form of '222-00000-2', printed in the same document; using the full number, masked form kept as an alias
 - **evidence_added** `institution:goldman-sachs-co-llc`: name=Goldman Sachs & Co. LLC corroborated
 - **entity_created** `institution:goldman-sachs-bank-usa`: institution 'GOLDMAN SACHS BANK USA'
@@ -134,22 +134,25 @@
 - **evidence_added** `trust:the-smith-children-irrevocable-trust`: trust_date=OTO 12/19/2014 corroborated
 - **evidence_added** `owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-xxxxx0002`: supported by GS Smith Children Irrev Trust.pdf
 - **evidence_added** `custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-xxxxx0002`: supported by GS Smith Children Irrev Trust.pdf
+- **effective_date_withheld** `trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust`: trustee_of effective date 2014-12-19 not recorded: it is the recorded trust date of THE SMITH CHILDREN IRREVOCABLE TRUST, not when this relationship began
 - **evidence_added** `trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust`: supported by GS Smith Children Irrev Trust.pdf
 - **relationship_added** `owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-111000003`: THE SMITH CHILDREN IRREVOCABLE TRUST owner_of Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3
 - **evidence_added** `owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-111000003`: supported by GS Smith Children Irrev Trust.pdf
 - **relationship_added** `custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-111000003`: Goldman Sachs & Co. LLC custodian_of Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3
 - **evidence_added** `custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-111000003`: supported by GS Smith Children Irrev Trust.pdf
+- **effective_date_withheld** `trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust`: trustee_of effective date 2014-12-19 not recorded: it is the recorded trust date of THE SMITH CHILDREN IRREVOCABLE TRUST, not when this relationship began
 - **relationship_added** `owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-333000004`: THE SMITH CHILDREN IRREVOCABLE TRUST owner_of Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4
 - **evidence_added** `owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-333000004`: supported by GS Smith Children Irrev Trust.pdf
 - **relationship_added** `custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-333000004`: Goldman Sachs & Co. LLC custodian_of Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4
 - **evidence_added** `custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-333000004`: supported by GS Smith Children Irrev Trust.pdf
+- **effective_date_withheld** `trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust`: trustee_of effective date 2014-12-19 not recorded: it is the recorded trust date of THE SMITH CHILDREN IRREVOCABLE TRUST, not when this relationship began
 - **evidence_added** `trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust`: supported by GS Smith Children Irrev Trust.pdf
 - **rejected** `institution:goldman-sachs-bank-usa->account:goldman-sachs-333000004`: custodian_of: the evidence only describes a bank deposit or sweep arrangement, not custody of the account
 - **question_updated** `q-792dff7fd9`: Before accepting instructions on Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TRUST #XXX-XX000-2, Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3, Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4, obtain institution-confirmed authorization (e.g. certification of trust / signer card) for Jordan A. Smith.
 
-## 2026-11-08T20:09:00+00:00 — GS Smith Stmt.pdf — ingested
+## 2026-11-09T00:47:47+00:00 — GS Smith Stmt.pdf — ingested
 
-- **model_extraction** `doc-7ab70391756c`: model=google/gemini-2.5-flash cached=False attempts=1 cost_usd=0.00717
+- **model_extraction** `doc-7ab70391756c`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000; cached response was generated from different extracted text/OCR/images (e.g. another platform or Tesseract/PyMuPDF version); evidence re-validated against this extraction
 - **identifier_completed** `A1`: 'XXX-XX000-5' is a masked form of '555-00000-5', printed in the same document; using the full number, masked form kept as an alias
 - **evidence_added** `institution:goldman-sachs-co-llc`: name=Goldman Sachs & Co. LLC corroborated
 - **ignored** `P3`: institution 'GOLDMAN SACHS BANK USA' has no account or relationship in this document
@@ -169,9 +172,9 @@
 - **question_raised** `q-8b228b8e75`: Who owns and controls SMITH INVESTMENT COMPANY, LP? No document establishes its partners, members, managers or authorized signers (it holds Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5).
 - **question_raised** `q-d817a3a8cf`: Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5 is a consolidated view but its underlying accounts are not identified.
 
-## 2026-11-08T20:09:27+00:00 — RJ John Smith Roth x0832.pdf — ingested
+## 2026-11-09T00:48:12+00:00 — RJ John Smith Roth x0832.pdf — ingested
 
-- **model_extraction** `doc-dde3ed4d2cd8`: model=google/gemini-2.5-flash cached=False attempts=1 cost_usd=0.01012
+- **model_extraction** `doc-dde3ed4d2cd8`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000; cached response was generated from different extracted text/OCR/images (e.g. another platform or Tesseract/PyMuPDF version); evidence re-validated against this extraction
 - **entity_created** `institution:rj-trust-co-nh-custodian`: institution 'RJ Trust Co NH - Custodian'
 - **fact_added** `institution:rj-trust-co-nh-custodian`: name=RJ Trust Co NH - Custodian
 - **entity_created** `institution:raymond-james-associates-inc`: institution 'Raymond James & Associates, Inc.'
@@ -210,9 +213,9 @@
 - **evidence_added** `contingent_beneficiary_of:person:elizabeth-e-smith->account:raymond-james-000l0001`: supported by RJ John Smith Roth x0832.pdf
 - **rejected** `institution:raymond-james-bank->account:raymond-james-000l0001`: custodian_of: the evidence only describes a bank deposit or sweep arrangement, not custody of the account
 
-## 2026-11-08T20:09:51+00:00 — RJ Smith JTWROS.pdf — ingested
+## 2026-11-09T00:48:35+00:00 — RJ Smith JTWROS.pdf — ingested
 
-- **model_extraction** `doc-4bdad674e760`: model=google/gemini-2.5-flash cached=False attempts=1 cost_usd=0.00725
+- **model_extraction** `doc-4bdad674e760`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000; cached response was generated from different extracted text/OCR/images (e.g. another platform or Tesseract/PyMuPDF version); evidence re-validated against this extraction
 - **evidence_added** `institution:raymond-james-associates-inc`: name=Raymond James & Associates Inc. corroborated
 - **ignored** `P4`: institution 'Raymond James Bank' has no account or relationship in this document
 - **ignored** `P5`: institution 'Raymond James Trust Company of New Hampshire' has no account or relationship in this document
@@ -232,9 +235,9 @@
 - **relationship_added** `custodian_of:institution:raymond-james-associates-inc->account:raymond-james-12345678`: Raymond James & Associates, Inc. custodian_of Raymond James & Associates, Inc. SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678
 - **evidence_added** `custodian_of:institution:raymond-james-associates-inc->account:raymond-james-12345678`: supported by RJ Smith JTWROS.pdf
 
-## 2026-11-08T20:10:05+00:00 — ComputerShare - Exxon.pdf — ingested
+## 2026-11-09T00:48:43+00:00 — ComputerShare - Exxon.pdf — ingested
 
-- **model_extraction** `doc-511885623436`: model=google/gemini-2.5-flash cached=False attempts=1 cost_usd=0.00522
+- **model_extraction** `doc-511885623436`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000; cached response was generated from different extracted text/OCR/images (e.g. another platform or Tesseract/PyMuPDF version); evidence re-validated against this extraction
 - **entity_created** `institution:computershare-trust-company-n-a`: institution 'Computershare Trust Company, N.A.'
 - **fact_added** `institution:computershare-trust-company-n-a`: name=Computershare Trust Company, N.A.
 - **matched_existing** `person:john-d-smith-iii`: 'John D Smith III' matched (score 3.5): exact name match; address match; model suggested this match
@@ -252,9 +255,9 @@
 - **evidence_added** `custodian_of:institution:computershare-trust-company-n-a->account:computershare-trust-n-a-c0000333222`: supported by ComputerShare - Exxon.pdf
 - **question_raised** `q-5e11ba9eb1`: Verify against the original ComputerShare - Exxon.pdf: these ownership/authority facts are supported only by OCR or image-derived text: owner_of:person:john-d-smith-iii->account:computershare-trust-n-a-c0000333222
 
-## 2026-11-08T20:10:42+00:00 — Smith UBS JTWROS.pdf — ingested
+## 2026-11-09T00:49:04+00:00 — Smith UBS JTWROS.pdf — ingested
 
-- **model_extraction** `doc-87f15e3bf836`: model=google/gemini-2.5-flash cached=False attempts=1 cost_usd=0.02538
+- **model_extraction** `doc-87f15e3bf836`: model=google/gemini-2.5-flash cached=True attempts=0 cost_usd=0.00000; cached response was generated from different extracted text/OCR/images (e.g. another platform or Tesseract/PyMuPDF version); evidence re-validated against this extraction
 - **recovery_pass** `doc-87f15e3bf836`: re-asked about ['4T 19521 39']; 1 account(s) added
 - **duplicate_valuation_withheld** `R1`: '4T 19521 39' has the same institution, value (1,298,117.42) and date as '1T 19511 39'; not created as a separate account to avoid double counting and not merged; left as an unresolved identifier for review
 - **entity_created** `institution:ubs-financial-services-inc`: institution 'UBS Financial Services Inc.'
@@ -304,34 +307,34 @@
 - **question_raised** `q-998218c084`: Verify against the original Smith UBS JTWROS.pdf: these ownership/authority facts are supported only by OCR or image-derived text: joint_owner_of:person:john-d-smith-iii->portfolio:ubs-consolidated, joint_owner_of:person:jane-s-smith->portfolio:ubs-consolidated, joint_owner_of:person:john-d-smith-iii->account:ubs-1t1951139, joint_owner_of:person:jane-s-smith->account:ubs-1t1951139
 - **question_raised** `q-66da004c8c`: Smith UBS JTWROS.pdf prints account-like number '4T 19521 39' (pages 5) that matches no account record. It is printed near 1T 19511 39 ('MAP Equity TO'), 2T 00222 39 ('Alts- RMA'); it has NOT been merged with that account. Is it a separate account, a former number, or a misprint?
 
-## 2026-11-08T20:10:43+00:00 — Smith_Children_Irrevocable_Trust_Agreement.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — Smith_Children_Irrevocable_Trust_Agreement.pdf — skipped_duplicate
 
 - **skipped** `doc-190a29a763b9`: identical content already ingested as Smith_Children_Irrevocable_Trust_Agreement.pdf; no state change
 
-## 2026-11-08T20:10:43+00:00 — TEST Family 1040.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — TEST Family 1040.pdf — skipped_duplicate
 
 - **skipped** `doc-7986075d0b1b`: identical content already ingested as TEST Family 1040.pdf; no state change
 
-## 2026-11-08T20:10:43+00:00 — GS Smith Children Irrev Trust.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — GS Smith Children Irrev Trust.pdf — skipped_duplicate
 
 - **skipped** `doc-d279e45da59d`: identical content already ingested as GS Smith Children Irrev Trust.pdf; no state change
 
-## 2026-11-08T20:10:43+00:00 — GS Smith Stmt.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — GS Smith Stmt.pdf — skipped_duplicate
 
 - **skipped** `doc-7ab70391756c`: identical content already ingested as GS Smith Stmt.pdf; no state change
 
-## 2026-11-08T20:10:43+00:00 — RJ John Smith Roth x0832.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — RJ John Smith Roth x0832.pdf — skipped_duplicate
 
 - **skipped** `doc-dde3ed4d2cd8`: identical content already ingested as RJ John Smith Roth x0832.pdf; no state change
 
-## 2026-11-08T20:10:43+00:00 — RJ Smith JTWROS.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — RJ Smith JTWROS.pdf — skipped_duplicate
 
 - **skipped** `doc-4bdad674e760`: identical content already ingested as RJ Smith JTWROS.pdf; no state change
 
-## 2026-11-08T20:10:43+00:00 — ComputerShare - Exxon.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — ComputerShare - Exxon.pdf — skipped_duplicate
 
 - **skipped** `doc-511885623436`: identical content already ingested as ComputerShare - Exxon.pdf; no state change
 
-## 2026-11-08T20:10:43+00:00 — Smith UBS JTWROS.pdf — skipped_duplicate
+## 2026-11-09T00:49:04+00:00 — Smith UBS JTWROS.pdf — skipped_duplicate
 
 - **skipped** `doc-87f15e3bf836`: identical content already ingested as Smith UBS JTWROS.pdf; no state change

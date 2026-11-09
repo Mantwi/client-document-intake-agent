@@ -12,15 +12,19 @@ It used the code in commit 586bb3e; `code_version.txt` shows the base commit plu
 - `compare_vs_committed.txt`: run 6 vs the snapshots committed before it
 - `compare_vs_run5.txt`: run 6 vs the previous live run
 - `run1_compare_vs_committed.txt`: first live run (before the fixes), which showed the 4 fake UBS accounts
+- `logs/`: run 6's original live processing logs (`ingest_log.jsonl`, `processing_log.md`), with live costs and the original cache keys
 
 ## Committed artifacts
-- `llm_cache/` holds run 6's 9 model responses; `logs/` holds run 6's logs. The repo's `llm_cache/` holds the same 9 responses re-keyed by document identity (format 2) so they replay on any OS; the extractions are unchanged.
-- The committed snapshots were replayed offline from that cache with repo-relative paths. They are identical to run 6's snapshots except for `documents[].path`, which was absolute in the live run.
+- `llm_cache/` (repo root) holds run 6's 9 model responses, re-keyed by document identity (format 2) so they replay on any OS; the extractions are unchanged.
+- The committed snapshots and the repo's `logs/` are an offline replay of that cache with the current code (`cached=True`, cost 0), in batch order followed by a re-ingest of all 8 PDFs. Run 6's live logs are in `fresh_live_run/logs/`.
+- The snapshots differ from run 6's in `documents[].path` (absolute in the live run) and, since the trustee effective-date fix, in Jordan A. Smith's `trustee_of` `effective_date` (2014-12-19 in run 6, now `null`; the logs record why) and the Goldman trust statement's `change_count` (45 to 48).
+- `check_consistency.py <replay_dir>` checks that a replay matches the committed snapshots and that `logs/` agree with `state.json`.
 
 ## Reproduce offline
 ```bash
 for b in 1 2 3; do intake --offline --state /tmp/v/state.json --log-dir /tmp/v/logs ingest documents/batch_$b --snapshot /tmp/v/state_after_batch_$b.json; done
 cmp state.json /tmp/v/state.json
+cp /tmp/v/state.json /tmp/v/before_reingest.json; intake --offline --state /tmp/v/state.json --log-dir /tmp/v/logs ingest documents
 python3 -m pytest -q
 ```
 

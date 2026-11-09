@@ -1,78 +1,17 @@
-# Client Document Intake Agent
+# sedrus-client-document-intake
 
-An AI-powered CLI agent that processes financial documents incrementally and maintains evidence-backed household records for Ledgerline Wealth.
-
+A CLI document-intake agent for Ledgerline Wealth. It reads household documents as they arrive in batches and keeps an evidence-backed record of the household's people, trusts, companies, accounts and relationships. It records conflicts and open questions for human review instead of guessing.
 
 ## Installation
 
-### Prerequisites
-
-- Python 3.10 or later
-- Tesseract OCR
-- An OpenRouter API key for live AI processing
-
-The application supports Windows, macOS, and Linux.
-
-### Windows
-
-1. Install Python 3.10 or later from https://www.python.org/downloads/.
-2. Install Tesseract OCR and ensure `tesseract` is available on your system PATH.
-3. Clone the repository and open it in VS Code or PowerShell.
-
-```powershell
-git clone https://github.com/Mantwi/client-document-intake-agent.git
-cd client-document-intake-agent
-```
-
-Install the application and development dependencies:
-
-```powershell
-python -m pip install -e ".[dev]"
-```
-
-Verify the installation:
-
-```powershell
-intake --help
-tesseract --version
-```
-
-### Linux (Ubuntu/Debian)
-
-Install Tesseract and the Python package:
+Requirements: Python 3.10+ and Tesseract OCR (`tesseract-ocr` on Debian/Ubuntu, `brew install tesseract` on macOS).
 
 ```bash
-sudo apt-get update
 sudo apt-get install -y tesseract-ocr
 python3 -m pip install -e ".[dev]"
 ```
 
-### macOS
-
-Install Tesseract using Homebrew:
-
-```bash
-brew install tesseract
-python3 -m pip install -e ".[dev]"
-```
-
-### API configuration
-
-For live processing, set the `OPENROUTER_API_KEY` environment variable.
-
-Windows PowerShell:
-
-```powershell
-$env:OPENROUTER_API_KEY = "your-api-key"
-```
-
-Linux/macOS:
-
-```bash
-export OPENROUTER_API_KEY="your-api-key"
-```
-
-The API key is only required for live AI processing. The committed model-response cache allows the supplied documents to be processed offline without an API key.
+This installs the `intake` command.
 
 ## Configuration
 
@@ -85,66 +24,9 @@ The API key is only required for live AI processing. The committed model-respons
 | Model response cache | `--cache-dir` | `llm_cache/` |
 | Replay cache only, no network | `--offline` | off |
 
-Validated model responses are cached using the document fingerprint, processing context, model, prompt version, and extraction schema. This allows cached responses to be reused across operating systems while validating document identity and supporting evidence. Re-running the same inputs costs nothing and gives the same result. `llm_cache/` is committed so the snapshots and integration tests can be reproduced offline.
+Validated model responses are cached so that re-running costs nothing and gives the same result. `llm_cache/` is committed so the snapshots and integration tests can be reproduced offline on Windows, Linux and macOS.
 
-## Quick Start
-
-The repository includes eight synthetic financial documents organized into three batches. Process the batches in order to simulate documents arriving over time.
-
-### Process the documents
-
-```bash
-intake ingest documents/batch_1 --snapshot state_after_batch_1.json
-intake ingest documents/batch_2 --snapshot state_after_batch_2.json
-intake ingest documents/batch_3 --snapshot state_after_batch_3.json
-```
-
-The agent maintains its state in `state.json`. Each batch adds new information to the existing household records.
-
-### Inspect the household records
-
-```bash
-intake entities
-```
-
-For the complete structured JSON output:
-
-```bash
-intake entities --json
-```
-
-The output includes:
-
-- People, trusts, companies, and financial accounts.
-- Ownership, trustee, and beneficiary relationships.
-- Evidence citations identifying the supporting document and page.
-- Conflicting facts and questions requiring human review.
-
-### Run the tests
-
-```bash
-python -m pytest -q
-```
-
-The test suite includes an integration test covering all eight supplied PDFs.
-
-By default, the integration tests replay committed model responses and do not require an API key.
-
-### Expected results
-
-After processing all three batches, the supplied dataset should produce:
-
-| Record | Expected count |
-|---|---:|
-| Processed documents | 8 |
-| People | 7 |
-| Trusts | 1 |
-| Companies | 1 |
-| Account records | 11 |
-
-The account records include consolidated portfolios. Their values are excluded from aggregate totals when their underlying accounts are already counted.
-
-Unresolved ownership, identity, or authority questions remain open for human review rather than being resolved automatically.
+The cache key is the document's identity and extraction context, not the extracted page content: SHA-256 of the PDF bytes, the extraction pass (first pass or recovery, which also keys on the first-pass response it continues), the SHA-256 of every document ingested before it (in order, since the prompt includes a summary of existing records), the requested model, the prompt version/text digest and the extraction-schema digest. Page text, Tesseract OCR output and rendered page images are deliberately left out of the key, because they vary with the OS, Tesseract and PyMuPDF versions (PyMuPDF renders different PNG bytes for the same page across releases). Each entry records its identity, a digest of the exact request it was generated from and the platform/library versions. A replay is accepted only if the recorded identity matches and the stored extraction validates against the current schema, and every quote is then re-checked against the page text extracted on the current machine. If the replay came from different extracted text/OCR/images, the ingest log says so. Older entries keyed on the full request are still accepted for an exact request match and upgraded in place.
 
 ## Commands
 
@@ -156,7 +38,12 @@ intake entities            # human-readable view
 intake entities --json     # full state
 ```
 
-To reproduce the committed snapshots without an API key, follow the instructions in [Verification Records](verification/README.md).
+To reproduce the committed snapshots without an API key, add `--offline`:
+
+```bash
+rm -rf state.json logs
+for b in 1 2 3; do intake --offline ingest documents/batch_$b --snapshot state_after_batch_$b.json; done
+```
 
 `ingest` accepts a single PDF or a folder (searched recursively, processed in sorted order). Each document is committed atomically. A document whose SHA-256 is already in the state is skipped without calling the model, so ingestion is idempotent.
 
