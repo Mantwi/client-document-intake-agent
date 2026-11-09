@@ -1,17 +1,61 @@
-# sedrus-client-document-intake
+# Client Document Intake Agent
 
-A CLI document-intake agent for Ledgerline Wealth. It reads household documents as they arrive in batches and keeps an evidence-backed record of the household's people, trusts, companies, accounts and relationships. It records conflicts and open questions for human review instead of guessing.
+An AI-powered command-line agent that processes financial documents incrementally and maintains evidence-backed household records for Ledgerline Wealth.
+
+As documents arrive, the agent identifies people, trusts, companies, financial accounts, and their relationships. It reconciles new information against existing records, preserves supporting evidence, and flags conflicts or uncertain facts for human review.
+
+The application maintains persistent JSON state across runs and supports both live AI extraction through OpenRouter and reproducible offline processing using cached model responses.
 
 ## Installation
 
-Requirements: Python 3.10+ and Tesseract OCR (`tesseract-ocr` on Debian/Ubuntu, `brew install tesseract` on macOS).
+### Prerequisites
+
+- Python 3.10 or later
+- Tesseract OCR
+- An OpenRouter API key for live AI processing
+
+### Windows
+
+Install Python from https://www.python.org/downloads/.
+
+Install Tesseract OCR using the Windows installer available at:
+https://github.com/UB-Mannheim/tesseract/wiki
+
+Ensure the Tesseract installation directory is included in your system PATH:
+
+`C:\Program Files\Tesseract-OCR`
+
+From the repository's root directory, install the application:
+
+```powershell
+python -m pip install -e ".[dev]"
+```
+
+Verify the installation:
+
+```powershell
+intake --help
+tesseract --version
+```
+
+### Linux (Ubuntu/Debian)
 
 ```bash
+sudo apt-get update
 sudo apt-get install -y tesseract-ocr
 python3 -m pip install -e ".[dev]"
 ```
 
-This installs the `intake` command.
+### macOS
+
+```bash
+brew install tesseract
+python3 -m pip install -e ".[dev]"
+```
+
+The installation makes the `intake` command available in the terminal.
+
+An API key is not required to run the automated tests or reproduce the supplied results using the committed model-response cache.
 
 ## Configuration
 
@@ -30,30 +74,108 @@ The cache key is the document's identity and extraction context, not the extract
 
 ## Commands
 
+The application provides two primary commands:
+
+- `ingest <file-or-folder>`: Processes documents and updates the persistent household records.
+- `entities`: Displays the current entities, accounts, relationships, supporting evidence, conflicts, and unresolved questions.
+
+### Process the supplied documents
+
+The eight PDFs are organized into three batches. Process them in order to simulate documents arriving over time.
+
 ```bash
 intake ingest documents/batch_1 --snapshot state_after_batch_1.json
 intake ingest documents/batch_2 --snapshot state_after_batch_2.json
 intake ingest documents/batch_3 --snapshot state_after_batch_3.json
-intake entities            # human-readable view
-intake entities --json     # full state
 ```
 
-To reproduce the committed snapshots without an API key, add `--offline`:
+Each batch updates `state.json` while preserving information from earlier batches.
+
+The three snapshot files capture the accumulated household records after each batch.
+
+### Inspect household records
+
+Display a human-readable summary:
 
 ```bash
-rm -rf state.json logs
-for b in 1 2 3; do intake --offline ingest documents/batch_$b --snapshot state_after_batch_$b.json; done
+intake entities
 ```
 
-`ingest` accepts a single PDF or a folder (searched recursively, processed in sorted order). Each document is committed atomically. A document whose SHA-256 is already in the state is skipped without calling the model, so ingestion is idempotent.
-
-Tests:
+Display the complete structured state:
 
 ```bash
-python3 -m pytest              # unit + CLI + integration (integration replays llm_cache/)
-INTAKE_LIVE=1 python3 -m pytest tests/test_integration.py   # same, against the live model
-INTAKE_TEST_CACHE=/path/to/run/cache python3 -m pytest      # integration assertions against another run's cache
+intake entities --json
 ```
+
+### Reproduce results offline
+
+The repository includes cached AI responses, allowing the supplied documents to be processed without an OpenRouter API key.
+
+To avoid modifying the committed snapshots, create a separate test directory.
+
+Windows PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force local_verification
+```
+
+Process the three batches:
+
+```powershell
+intake --offline --state local_verification/state.json --log-dir local_verification/logs --cache-dir llm_cache ingest documents/batch_1 --snapshot local_verification/state_after_batch_1.json
+```
+
+```powershell
+intake --offline --state local_verification/state.json --log-dir local_verification/logs --cache-dir llm_cache ingest documents/batch_2 --snapshot local_verification/state_after_batch_2.json
+```
+
+```powershell
+intake --offline --state local_verification/state.json --log-dir local_verification/logs --cache-dir llm_cache ingest documents/batch_3 --snapshot local_verification/state_after_batch_3.json
+```
+
+Inspect the results:
+
+```powershell
+intake --state local_verification/state.json entities
+```
+
+The same `intake` commands can be used on Linux and macOS with appropriate shell syntax.
+
+Additional reproduction details and execution evidence are available in [Verification Records](verification/README.md).
+
+### Run automated tests
+
+```bash
+python -m pytest -q
+```
+
+The complete test suite includes unit tests and integration tests using all eight supplied PDFs.
+
+The committed cache allows the integration tests to run without making live API calls.
+
+### Expected results
+
+After processing all three batches:
+
+| Record | Expected count |
+|---|---:|
+| Documents | 8 |
+| People | 7 |
+| Trusts | 1 |
+| Companies | 1 |
+| Account records | 11 |
+
+The final state includes seven open human-review questions.
+
+The latest reported values of the underlying accounts total $5,732,148.76. This includes trust-owned assets, company-owned assets with unresolved beneficial ownership, and accounts requiring OCR verification. It should not be interpreted as the household's confirmed net worth.
+
+### Duplicate-document handling
+
+Documents are identified using SHA-256 fingerprints.
+
+Re-ingesting a previously processed document skips it without changing the saved household state.
+
+This makes document ingestion idempotent.
 
 ## Architecture
 
@@ -132,6 +254,7 @@ Successor trustees get `none_currently (contingent on trustee vacancy)`. The cod
   - **Holdings vs accounts**: an underlying "account" must use its parent/siblings' numbering format or be labeled as an account number; otherwise (e.g. a bank deposit sweep or fund position) it is recorded in the parent's `holdings_summary`.
   - **Duplicate valuations**: two different numbers at one institution with the same value and date in one document are not both counted and not merged; the second is left unresolved with a question.
 - **Relationship guards**: `custodian_of` is rejected when its only evidence describes a bank deposit or sweep program (e.g. "bank deposit with ... member FDIC") rather than custody. `parent_of` is rejected when the same pair already has a `dependent_of` or reverse `parent_of` edge (an inverted relationship).
+- - **Relationship effective dates**: A date is assigned to a relationship only when the supporting evidence establishes when that relationship began. The agent does not treat a trust's creation date, an entity's formation date, or an account registration date as the effective date of a person's role. Unsupported dates are withheld and recorded in the processing log. For example, Jordan A. Smith is confirmed as trustee of the Smith Children Irrevocable Trust, but his appointment date remains unspecified because the supplied documents do not establish it.
 - **Values**: `balances[].kind` separates `statement_valuation` (only from statements) from `initial_funding` (e.g. a trust's Schedule A) and `other_reported_value`. Only statement valuations are used in totals.
   - `derived.balances.by_attribution` splits the leaf total into: household members (documented in native text), household members (ownership evidence OCR-only), trust-owned, entity-owned with unresolved ownership, entity-owned with documented control, and unknown owner. Each bucket lists its as-of dates; the totals are sums of latest statements, not a point-in-time net worth.
 - **Company control**: ownership or control of a company is recorded only from explicit evidence (partnership agreement, K-1, signer list). Otherwise a high-severity question is raised. Rule-generated questions resolve themselves when later evidence satisfies the rule.
