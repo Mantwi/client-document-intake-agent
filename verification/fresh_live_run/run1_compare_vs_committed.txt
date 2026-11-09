@@ -1,0 +1,56 @@
+
+######## batch 1: counts committed/fresh: entities=9/9, accounts=1/1, relationships=22/22, questions=1/1, conflicts=0/0, documents=2/2
+## entities
+## accounts
+## relationships
+## questions
+## conflicts
+## documents
+## derived_balances
+  sum_of_leaf_accounts committed=0.0 fresh=0.0
+  = trust_owned: committed=(0.0, [], ['account:goldman-sachs-xxxxx0002']) fresh=(0.0, [], ['account:goldman-sachs-xxxxx0002'])
+
+######## batch 2: counts committed/fresh: entities=14/13, accounts=6/6, relationships=42/40, questions=4/4, conflicts=1/1, documents=6/6
+## entities
+  - committed only: institution:raymond-james-bank ('institution', 'Raymond James Bank')
+## accounts
+## relationships
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-000l0001', 'current', 'confirmed', None)
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-12345678', 'current', 'confirmed', None)
+## questions
+## conflicts
+## documents
+## derived_balances
+  sum_of_leaf_accounts committed=3619790.27 fresh=3619790.27
+  = entity_owned_ownership_unresolved: committed=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-xxxxx0005']) fresh=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-xxxxx0005'])
+  = household_persons_documented: committed=(1423700.62, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678']) fresh=(1423700.62, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678'])
+  = trust_owned: committed=(649146.81, ['2025-10-31'], ['account:goldman-sachs-xxxxx0003', 'account:goldman-sachs-xxxxx0004']) fresh=(649146.81, ['2025-10-31'], ['account:goldman-sachs-xxxxx0003', 'account:goldman-sachs-xxxxx0004'])
+
+######## batch 3: counts committed/fresh: entities=16/15, accounts=11/15, relationships=53/51, questions=9/11, conflicts=1/1, documents=8/8
+## entities
+  - committed only: institution:raymond-james-bank ('institution', 'Raymond James Bank')
+## accounts
+  + fresh only:     account:ubs-4t006424100 ('4T 00642 4100', None, ())
+  + fresh only:     account:ubs-4t195219100 ('4T 19521 9100', None, ())
+  + fresh only:     account:ubs-747000642 ('747000642', None, ())
+  + fresh only:     account:ubs-747019521 ('747019521', None, ())
+## relationships
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-000l0001', 'current', 'confirmed', None)
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-12345678', 'current', 'confirmed', None)
+## questions
+  - committed only: ('conflict', 'medium', 'open', 'UBS Financial Services Inc. Alts- RMA #2T 00222 39 is printed with different account numbers in Smith UBS JTWR')
+  - committed only: ('conflict', 'medium', 'open', 'UBS Financial Services Inc. MAP Equity TO - Managed by UBS ASSET MANAGEMENT #1T 19511 39 is printed with diffe')
+  + fresh only:     ('missing_information', 'medium', 'open', 'Who is the owner of record of UBS Financial Services Inc. other #4T 00642 4100? No document states its registr')
+  + fresh only:     ('missing_information', 'medium', 'open', 'Who is the owner of record of UBS Financial Services Inc. other #4T 19521 9100? No document states its registr')
+  + fresh only:     ('missing_information', 'medium', 'open', 'Who is the owner of record of UBS Financial Services Inc. other #747000642? No document states its registratio')
+  + fresh only:     ('missing_information', 'medium', 'open', 'Who is the owner of record of UBS Financial Services Inc. other #747019521? No document states its registratio')
+## conflicts
+## documents
+  ~ ComputerShare - Exxon.pdf: committed=(('03b874', '01A1IA_EN_01 (Rev. 3/14)', '01A8JA', '01C9GA_EN_01 (Rev. 10/13)'), ()) fresh=((), ())
+## derived_balances
+  sum_of_leaf_accounts committed=5732148.76 fresh=5732148.76
+  = entity_owned_ownership_unresolved: committed=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-xxxxx0005']) fresh=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-xxxxx0005'])
+  = household_persons_documented: committed=(2076991.34, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678', 'account:ubs-2t0022239']) fresh=(2076991.34, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678', 'account:ubs-2t0022239'])
+  = household_persons_pending_verification: committed=(1459067.77, ['2025-06-10', '2025-10-31'], ['account:computershare-trust-n-a-c0000333222', 'account:ubs-1t1951139', 'account:ubs-3t1933339']) fresh=(1459067.77, ['2025-06-10', '2025-10-31'], ['account:computershare-trust-n-a-c0000333222', 'account:ubs-1t1951139', 'account:ubs-3t1933339'])
+  = trust_owned: committed=(649146.81, ['2025-10-31'], ['account:goldman-sachs-xxxxx0003', 'account:goldman-sachs-xxxxx0004']) fresh=(649146.81, ['2025-10-31'], ['account:goldman-sachs-xxxxx0003', 'account:goldman-sachs-xxxxx0004'])
+  ~ unknown_owner: committed=None fresh=(0.0, [], ['account:ubs-4t006424100', 'account:ubs-4t195219100', 'account:ubs-747000642', 'account:ubs-747019521'])

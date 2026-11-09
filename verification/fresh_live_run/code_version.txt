@@ -1,0 +1,8 @@
+3c02c16726162bccf174fe955be64a5c1731dc4e
+ intake/pipeline.py        |   2 +-
+ intake/prompts.py         |   4 +-
+ intake/reconcile.py       |  67 +++++++++++++++++++++++++++----
+ intake/schemas.py         |  17 ++++++--
+ tests/test_integration.py |   2 +-
+ tests/test_reconcile.py   | 100 ++++++++++++++++++++++++++++++++++++++++++++--
+ 6 files changed, 175 insertions(+), 17 deletions(-)

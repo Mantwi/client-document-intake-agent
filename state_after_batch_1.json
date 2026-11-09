@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "entities": {
+    "institution:goldman-sachs-co-llc": {
+      "id": "institution:goldman-sachs-co-llc",
+      "kind": "institution",
+      "display_name": "Goldman Sachs & Co. LLC",
+      "names": [
+        {
+          "value": "Goldman Sachs & Co. LLC",
+          "normalized": "GOLDMAN SACHS",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Custodial account established with Goldman Sachs & Co. LLC",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Total Initial Trust Property $231,010.00",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Total Initial Trust Property $231,010.00",
+          "method": "native_text"
+        }
+      ]
+    },
+    "trust:the-smith-children-irrevocable-trust": {
+      "id": "trust:the-smith-children-irrevocable-trust",
+      "kind": "trust",
+      "display_name": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+      "names": [
+        {
+          "value": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+          "normalized": "SMITH CHILDREN IRREVOCABLE TRUST",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "ein": [
+          {
+            "value": "58-6412093",
+            "normalized": "586412093",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Trust EIN: 58-6412093",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {
+        "trust_date": [
+          {
+            "value": "2019-04-12",
+            "normalized": "2019-04-12",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Dated April 12, 2019",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "governing_law": [
+          {
+            "value": "State of Georgia",
+            "normalized": "STATE OF GEORGIA",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Situs / Governing Law: State of Georgia",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "trust_type": [
+          {
+            "value": "Irrevocable",
+            "normalized": "IRREVOCABLE",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Type of Trust: Irrevocable; non-grantor for federal income tax purposes",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "tax_status": [
+          {
+            "value": "non-grantor for federal income tax purposes",
+            "normalized": "NON-GRANTOR FOR FEDERAL INCOME TAX PURPOSES",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Type of Trust: Irrevocable; non-grantor for federal income tax purposes",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "address": [
+          {
+            "value": "Fulton County, Georgia",
+            "normalized": "FULTON COUNTY GA",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 9,
+                "quote": "The initial situs of the Trust shall be Fulton County, Georgia.",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:john-d-smith-iii": {
+      "id": "person:john-d-smith-iii",
+      "kind": "person",
+      "display_name": "John D. Smith III",
+      "names": [
+        {
+          "value": "John D. Smith III",
+          "normalized": "JOHN D SMITH III",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Grantors: John D. Smith III and Jane S. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "Your first name and middle initial Last name\nJOHN D SMITH III",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "JOHN D MITH IIT",
+          "normalized": "JOHN D IIT",
+          "sources": [
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "Your first name and middle initial Last name\nJOHN D SMITH III",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "ssn_last4": [
+          {
+            "value": "***-**-5555",
+            "normalized": "5555",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "Your social security number\n333 44 5555",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {
+        "address": [
+          {
+            "value": "1234 Sage Mountain Road, Atlanta, Georgia 30096",
+            "normalized": "1234 SAGE MOUNTAIN RD ATLANTA GA 30096",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "John D. Smith III and Jane S. Smith 1234 Sage Mountain Road, Atlanta, Georgia 30096",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "Home address (number and street). If you have a P.O. box, see instructions.\n1234 SAGE MOUNTAIN RD\nCity, town, or post office. If you have a foreign address, also complete spaces below. State ZIP code\nATLANTA GA 30096",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "JOHN D SMITH III",
+          "score": 4.5,
+          "reasons": [
+            "exact name match",
+            "address match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "Your first name and middle initial Last name\nJOHN D SMITH III",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:jane-s-smith": {
+      "id": "person:jane-s-smith",
+      "kind": "person",
+      "display_name": "Jane S. Smith",
+      "names": [
+        {
+          "value": "Jane S. Smith",
+          "normalized": "JANE S SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Grantors: John D. Smith III and Jane S. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "If joint return, spouse's first name and middle initial Last name\nJANE S SMITH",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "JANE S MITH",
+          "normalized": "JANE S MITH",
+          "sources": [
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "If joint return, spouse's first name and middle initial Last name\nJANE S SMITH",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "ssn_last4": [
+          {
+            "value": "***-**-9999",
+            "normalized": "9999",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "Spouse's social security number\n777 88 9999",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {
+        "address": [
+          {
+            "value": "1234 Sage Mountain Road, Atlanta, Georgia 30096",
+            "normalized": "1234 SAGE MOUNTAIN RD ATLANTA GA 30096",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "John D. Smith III and Jane S. Smith 1234 Sage Mountain Road, Atlanta, Georgia 30096",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "JANE S SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "If joint return, spouse's first name and middle initial Last name\nJANE S SMITH",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:jordan-a-smith": {
+      "id": "person:jordan-a-smith",
+      "kind": "person",
+      "display_name": "Jordan A. Smith",
+      "names": [
+        {
+          "value": "Jordan A. Smith",
+          "normalized": "JORDAN A SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Trustee: Jordan A. Smith",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {
+        "address": [
+          {
+            "value": "123 Sage Mountain Road, Atlanta, Georgia 31210",
+            "normalized": "123 SAGE MOUNTAIN RD ATLANTA GA 31210",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Jordan A. Smith 123 Sage Mountain Road, Atlanta, Georgia 31210",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Trustee: Jordan A. Smith",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:william-d-smith": {
+      "id": "person:william-d-smith",
+      "kind": "person",
+      "display_name": "William D. Smith",
+      "names": [
+        {
+          "value": "William D. Smith",
+          "normalized": "WILLIAM D SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "(1) First name Last name\nWILLIAM D SMITH",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "date_of_birth": [
+          {
+            "value": "2004-06-03",
+            "normalized": "2004-06-03",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 2,
+                "quote": "WILLIAM D. SMITH, born June 3, 2004",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "ssn_last4": [
+          {
+            "value": "***-**-1111",
+            "normalized": "1111",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "(2) Social security number\n111-11-1111",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {},
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "WILLIAM D SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(1) First name Last name\nWILLIAM D SMITH",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:emmett-p-smith": {
+      "id": "person:emmett-p-smith",
+      "kind": "person",
+      "display_name": "Emmett P. Smith",
+      "names": [
+        {
+          "value": "Emmett P. Smith",
+          "normalized": "EMMETT P SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "(1) First name Last name\nEMMETT P SMITH",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "date_of_birth": [
+          {
+            "value": "2006-11-19",
+            "normalized": "2006-11-19",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 2,
+                "quote": "EMMETT P. SMITH, born November 19, 2006",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "ssn_last4": [
+          {
+            "value": "***-**-2222",
+            "normalized": "2222",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "(2) Social security number\n222-22-2222",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {},
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "EMMETT P SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:jane-s-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(1) First name Last name\nEMMETT P SMITH",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:elizabeth-e-smith": {
+      "id": "person:elizabeth-e-smith",
+      "kind": "person",
+      "display_name": "Elizabeth E. Smith",
+      "names": [
+        {
+          "value": "Elizabeth E. Smith",
+          "normalized": "ELIZABETH E SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "(1) First name Last name\nELIZABETH E SMITH",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "date_of_birth": [
+          {
+            "value": "2011-02-08",
+            "normalized": "2011-02-08",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 2,
+                "quote": "ELIZABETH E. SMITH, born February 8, 2011",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "ssn_last4": [
+          {
+            "value": "***-**-3333",
+            "normalized": "3333",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "(2) Social security number\n333-333-3333",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {},
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "ELIZABETH E SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:emmett-p-smith, person:jane-s-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(1) First name Last name\nELIZABETH E SMITH",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:margaret-e-caldwell": {
+      "id": "person:margaret-e-caldwell",
+      "kind": "person",
+      "display_name": "Margaret E. Caldwell",
+      "names": [
+        {
+          "value": "MARGARET E. CALDWELL",
+          "normalized": "MARGARET E CALDWELL",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 6,
+              "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee.",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 6,
+          "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee.",
+          "method": "native_text"
+        }
+      ]
+    }
+  },
+  "accounts": {
+    "account:goldman-sachs-xxxxx0002": {
+      "id": "account:goldman-sachs-xxxxx0002",
+      "kind": "account",
+      "institution_id": "institution:goldman-sachs-co-llc",
+      "account_number": "XXX-XX000-2",
+      "number_aliases": [],
+      "account_type": "custodial",
+      "account_name": null,
+      "registrations": [
+        {
+          "value": "Smith Children Irrevocable Trust",
+          "normalized": "SMITH CHILDREN IRREVOCABLE TRUST",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Total Initial Trust Property $231,010.00",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "is_aggregate": false,
+      "parent_id": null,
+      "balances": [
+        {
+          "value": 231010.0,
+          "as_of": "2019-04-12",
+          "kind": "initial_funding",
+          "source": {
+            "doc_id": "doc-190a29a763b9",
+            "page": 12,
+            "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+            "method": "native_text"
+          }
+        }
+      ],
+      "holdings_summary": "Cash: $10.00, Cash contribution: $45,000.00, 1,200 shares of common stock, Sage Mountain Holdings, Inc.: $186,000.00",
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Total Initial Trust Property $231,010.00",
+          "method": "native_text"
+        }
+      ]
+    }
+  },
+  "relationships": {
+    "grantor_of:person:john-d-smith-iii->trust:the-smith-children-irrevocable-trust": {
+      "id": "grantor_of:person:john-d-smith-iii->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "grantor_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "grantor_of:person:jane-s-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "grantor_of:person:jane-s-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "grantor_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:jordan-a-smith",
+      "predicate": "trustee_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Trustee: Jordan A. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "beneficiary_of:person:william-d-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "beneficiary_of:person:william-d-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:william-d-smith",
+      "predicate": "beneficiary_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "beneficiary_of:person:emmett-p-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "beneficiary_of:person:emmett-p-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:emmett-p-smith",
+      "predicate": "beneficiary_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "beneficiary_of:person:elizabeth-e-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "beneficiary_of:person:elizabeth-e-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:elizabeth-e-smith",
+      "predicate": "beneficiary_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-xxxxx0002": {
+      "id": "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-xxxxx0002",
+      "subject_id": "institution:goldman-sachs-co-llc",
+      "predicate": "custodian_of",
+      "object_id": "account:goldman-sachs-xxxxx0002",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-xxxxx0002": {
+      "id": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-xxxxx0002",
+      "subject_id": "trust:the-smith-children-irrevocable-trust",
+      "predicate": "owner_of",
+      "object_id": "account:goldman-sachs-xxxxx0002",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "in the name of the Smith Children Irrevocable Trust.",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust": {
+      "id": "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:margaret-e-caldwell",
+      "predicate": "successor_trustee_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "contingent",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 6,
+          "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee.",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "spouse_of:person:jane-s-smith->person:john-d-smith-iii": {
+      "id": "spouse_of:person:jane-s-smith->person:john-d-smith-iii",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "spouse_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "JOHN D. SMITH III and JANE S. SMITH, husband and wife",
+          "method": "native_text"
+        }
+      ],
+      "notes": [
+        "Filing status 'Married filing jointly' implies spouse relationship, and both names are listed as taxpayer and spouse on the return header. The document also explicitly states 'If joint return, spouse's first name and middle initial'. The OCR text for the spouse's name is 'JANE S MITH' but the image clearly shows 'JANE S SMITH'. OCR for the taxpayer's name is 'JOHN D MITH IIT' but the image clearly shows 'JOHN D SMITH III'"
+      ]
+    },
+    "parent_of:person:john-d-smith-iii->person:william-d-smith": {
+      "id": "parent_of:person:john-d-smith-iii->person:william-d-smith",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "parent_of",
+      "object_id": "person:william-d-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:jane-s-smith->person:william-d-smith": {
+      "id": "parent_of:person:jane-s-smith->person:william-d-smith",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "parent_of",
+      "object_id": "person:william-d-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:john-d-smith-iii->person:emmett-p-smith": {
+      "id": "parent_of:person:john-d-smith-iii->person:emmett-p-smith",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "parent_of",
+      "object_id": "person:emmett-p-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:jane-s-smith->person:emmett-p-smith": {
+      "id": "parent_of:person:jane-s-smith->person:emmett-p-smith",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "parent_of",
+      "object_id": "person:emmett-p-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:john-d-smith-iii->person:elizabeth-e-smith": {
+      "id": "parent_of:person:john-d-smith-iii->person:elizabeth-e-smith",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "parent_of",
+      "object_id": "person:elizabeth-e-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH, born November 19, 2006; and ELIZABETH E. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:jane-s-smith->person:elizabeth-e-smith": {
+      "id": "parent_of:person:jane-s-smith->person:elizabeth-e-smith",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "parent_of",
+      "object_id": "person:elizabeth-e-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH, born November 19, 2006; and ELIZABETH E. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "dependent_of:person:william-d-smith->person:john-d-smith-iii": {
+      "id": "dependent_of:person:william-d-smith->person:john-d-smith-iii",
+      "subject_id": "person:william-d-smith",
+      "predicate": "dependent_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "unknown",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(3) Relationship to you\nSON",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "dependent_of:person:emmett-p-smith->person:john-d-smith-iii": {
+      "id": "dependent_of:person:emmett-p-smith->person:john-d-smith-iii",
+      "subject_id": "person:emmett-p-smith",
+      "predicate": "dependent_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "unknown",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(3) Relationship to you\nSON",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "dependent_of:person:elizabeth-e-smith->person:john-d-smith-iii": {
+      "id": "dependent_of:person:elizabeth-e-smith->person:john-d-smith-iii",
+      "subject_id": "person:elizabeth-e-smith",
+      "predicate": "dependent_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "unknown",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(3) Relationship to you\nDAUGHTER",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    }
+  },
+  "conflicts": {},
+  "questions": {
+    "q-792dff7fd9": {
+      "id": "q-792dff7fd9",
+      "kind": "authority",
+      "severity": "medium",
+      "status": "open",
+      "question": "Before accepting instructions on Goldman Sachs & Co. LLC custodial #XXX-XX000-2, obtain institution-confirmed authorization (e.g. certification of trust / signer card) for Jordan A. Smith.",
+      "details": "Trustee powers described in the trust agreement and a trustee name printed on a statement are not institution-verified authority to transact.",
+      "related_ids": [
+        "account:goldman-sachs-xxxxx0002",
+        "person:jordan-a-smith",
+        "trust:the-smith-children-irrevocable-trust"
+      ],
+      "sources": [],
+      "raised_by_doc": "doc-190a29a763b9",
+      "origin": "rule"
+    }
+  },
+  "documents": {
+    "doc-190a29a763b9": {
+      "id": "doc-190a29a763b9",
+      "sha256": "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+      "file_name": "Smith_Children_Irrevocable_Trust_Agreement.pdf",
+      "path": "documents/batch_1/Smith_Children_Irrevocable_Trust_Agreement.pdf",
+      "document_type": "trust_agreement",
+      "title": "SMITH CHILDREN IRREVOCABLE TRUST AGREEMENT",
+      "issuer": null,
+      "document_date": "2019-04-12",
+      "period_end": null,
+      "is_specimen_or_sample": true,
+      "summary": "This document is an Irrevocable Trust Agreement for the Smith Children Irrevocable Trust, dated April 12, 2019. It names John D. Smith III and Jane S. Smith as Grantors, Jordan A. Smith as Trustee, and William D. Smith, Emmett P. Smith, and Elizabeth E. Smith as Beneficiaries. The trust is established under Georgia law and is intended to be a non-grantor trust for federal income tax purposes. Schedule A details the initial funding of the trust, including cash and shares of Sage Mountain Holdings, Inc., held in a custodial account with Goldman Sachs & Co. LLC.",
+      "page_count": 12,
+      "ocr_pages": [],
+      "vision_pages": [],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 1,
+      "change_count": 67,
+      "statement_identifiers": [],
+      "unresolved_identifiers": []
+    },
+    "doc-7986075d0b1b": {
+      "id": "doc-7986075d0b1b",
+      "sha256": "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+      "file_name": "TEST Family 1040.pdf",
+      "path": "documents/batch_1/TEST Family 1040.pdf",
+      "document_type": "tax_return",
+      "title": "U.S. Individual Income Tax Return",
+      "issuer": "Department of the Treasury - Internal Revenue Service",
+      "document_date": "2024-12-31",
+      "period_end": "2024-12-31",
+      "is_specimen_or_sample": false,
+      "summary": "U.S. Individual Income Tax Return for John D. Smith III and Jane S. Smith for the 2024 tax year, showing their filing status, dependents, and income summary.",
+      "page_count": 1,
+      "ocr_pages": [
+        1
+      ],
+      "vision_pages": [
+        1
+      ],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 2,
+      "change_count": 24,
+      "statement_identifiers": [
+        "1545-0074",
+        "413921 12-30-24"
+      ],
+      "unresolved_identifiers": []
+    }
+  },
+  "derived": {
+    "authority_by_account": {
+      "account:goldman-sachs-xxxxx0002": [
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "trust:the-smith-children-irrevocable-trust",
+          "capacity": "owner (trust)",
+          "level": "legal_owner",
+          "basis": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-xxxxx0002"
+        },
+        {
+          "party_id": "person:jordan-a-smith",
+          "capacity": "trustee",
+          "level": "trust_instrument_power",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust"
+        },
+        {
+          "party_id": "person:margaret-e-caldwell",
+          "capacity": "successor trustee",
+          "level": "none_currently (contingent on trustee vacancy)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust"
+        }
+      ]
+    },
+    "balances": {
+      "accounts": [
+        {
+          "account_id": "account:goldman-sachs-xxxxx0002",
+          "value": null,
+          "as_of": null,
+          "owners": [
+            "trust:the-smith-children-irrevocable-trust"
+          ],
+          "is_aggregate": false,
+          "parent_id": null,
+          "counted_in_total": true,
+          "attribution": "trust_owned",
+          "note": ""
+        }
+      ],
+      "sum_of_leaf_accounts": 0.0,
+      "by_attribution": {
+        "trust_owned": {
+          "label": "Owned by trusts (separate legal owner; not personal assets of the grantors)",
+          "total": 0.0,
+          "accounts": [
+            "account:goldman-sachs-xxxxx0002"
+          ],
+          "as_of_dates": []
+        }
+      },
+      "note": "Latest reported value per leaf account (consolidated parents excluded); as-of dates differ by statement. Includes entity-owned accounts whose household attribution is unverified."
+    }
+  }
+}

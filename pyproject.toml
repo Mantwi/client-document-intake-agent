@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ledgerline-intake"
+version = "0.1.0"
+description = "Evidence-backed household document intake agent for Ledgerline Wealth"
+requires-python = ">=3.10"
+dependencies = [
+  "pymupdf>=1.24",
+  "pydantic>=2.6",
+  "click>=8.0",
+  "requests>=2.31",
+  "pytesseract>=0.3.10",
+  "pillow>=10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+intake = "intake.cli:main"
+
+[tool.setuptools]
+packages = ["intake"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: runs against the real documents (uses cached or live LLM responses)"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+ignore = ["E731", "SIM102", "BLE001"]

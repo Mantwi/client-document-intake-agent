@@ -1,0 +1,118 @@
+
+######## batch 1: counts committed/fresh: entities=9/9, accounts=1/1, relationships=22/19, questions=1/1, conflicts=0/0, documents=2/2
+## entities
+## accounts
+## relationships
+  - committed only: ('person:elizabeth-e-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:elizabeth-e-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('person:emmett-p-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:emmett-p-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('person:william-d-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:william-d-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  + fresh only:     ('person:elizabeth-e-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('person:emmett-p-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('person:william-d-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+## questions
+## conflicts
+## documents
+  ~ TEST Family 1040.pdf: committed=(('413921 12-30-24',), ()) fresh=(('1545-0074', '413921 12-30-24'), ())
+## derived_balances
+  sum_of_leaf_accounts committed=0.0 fresh=0.0
+  = trust_owned: committed=(0.0, [], ['account:goldman-sachs-xxxxx0002']) fresh=(0.0, [], ['account:goldman-sachs-xxxxx0002'])
+
+######## batch 2: counts committed/fresh: entities=14/14, accounts=6/6, relationships=42/35, questions=4/4, conflicts=1/1, documents=6/6
+## entities
+## accounts
+  - committed only: account:goldman-sachs-xxxxx0003 ('XXX-XX000-3', 'account:goldman-sachs-xxxxx0002', ((0.0, 'statement_valuation', '2025-10-31'),))
+  - committed only: account:goldman-sachs-xxxxx0004 ('XXX-XX000-4', 'account:goldman-sachs-xxxxx0002', ((649146.81, 'statement_valuation', '2025-10-31'),))
+  - committed only: account:goldman-sachs-xxxxx0005 ('XXX-XX000-5', None, ((1546942.84, 'statement_valuation', '2025-10-31'),))
+  + fresh only:     account:goldman-sachs-111000003 ('111-00000-3', 'account:goldman-sachs-xxxxx0002', ((0.0, 'statement_valuation', '2025-10-31'),))
+  + fresh only:     account:goldman-sachs-333000004 ('333-00000-4', 'account:goldman-sachs-xxxxx0002', ((649146.81, 'statement_valuation', '2025-10-31'),))
+  + fresh only:     account:goldman-sachs-555000005 ('555-00000-5', None, ((1546942.84, 'statement_valuation', '2025-10-31'),))
+## relationships
+  - committed only: ('company:smith-investment-company-lp', 'owner_of', 'account:goldman-sachs-xxxxx0005', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-bank-usa', 'custodian_of', 'account:goldman-sachs-xxxxx0004', 'current', 'ocr_dependent', None)
+  - committed only: ('institution:goldman-sachs-bank-usa', 'sub_custodian_of', 'account:goldman-sachs-xxxxx0005', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-xxxxx0003', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-xxxxx0004', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-xxxxx0005', 'current', 'confirmed', None)
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-000l0001', 'current', 'confirmed', None)
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-12345678', 'current', 'confirmed', None)
+  - committed only: ('person:elizabeth-e-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:elizabeth-e-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('person:emmett-p-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:emmett-p-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('person:william-d-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:william-d-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-xxxxx0003', 'current', 'confirmed', None)
+  - committed only: ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-xxxxx0004', 'current', 'confirmed', None)
+  + fresh only:     ('company:smith-investment-company-lp', 'owner_of', 'account:goldman-sachs-555000005', 'current', 'confirmed', None)
+  + fresh only:     ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-111000003', 'current', 'confirmed', None)
+  + fresh only:     ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-333000004', 'current', 'confirmed', None)
+  + fresh only:     ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-555000005', 'current', 'confirmed', None)
+  + fresh only:     ('person:elizabeth-e-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('person:emmett-p-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('person:william-d-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-111000003', 'current', 'confirmed', None)
+  + fresh only:     ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-333000004', 'current', 'confirmed', None)
+## questions
+  - committed only: ('missing_information', 'low', 'open', 'Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #XXX-XX000-5 is a consolidated view but its underlying accoun')
+  + fresh only:     ('missing_information', 'low', 'open', 'Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5 is a consolidated view but its underlying accoun')
+## conflicts
+## documents
+  ~ TEST Family 1040.pdf: committed=(('413921 12-30-24',), ()) fresh=(('1545-0074', '413921 12-30-24'), ())
+## derived_balances
+  sum_of_leaf_accounts committed=3619790.27 fresh=3619790.27
+  ~ entity_owned_ownership_unresolved: committed=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-xxxxx0005']) fresh=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-555000005'])
+  = household_persons_documented: committed=(1423700.62, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678']) fresh=(1423700.62, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678'])
+  ~ trust_owned: committed=(649146.81, ['2025-10-31'], ['account:goldman-sachs-xxxxx0003', 'account:goldman-sachs-xxxxx0004']) fresh=(649146.81, ['2025-10-31'], ['account:goldman-sachs-111000003', 'account:goldman-sachs-333000004'])
+
+######## batch 3: counts committed/fresh: entities=16/16, accounts=11/11, relationships=53/46, questions=9/7, conflicts=1/1, documents=8/8
+## entities
+## accounts
+  - committed only: account:goldman-sachs-xxxxx0003 ('XXX-XX000-3', 'account:goldman-sachs-xxxxx0002', ((0.0, 'statement_valuation', '2025-10-31'),))
+  - committed only: account:goldman-sachs-xxxxx0004 ('XXX-XX000-4', 'account:goldman-sachs-xxxxx0002', ((649146.81, 'statement_valuation', '2025-10-31'),))
+  - committed only: account:goldman-sachs-xxxxx0005 ('XXX-XX000-5', None, ((1546942.84, 'statement_valuation', '2025-10-31'),))
+  + fresh only:     account:goldman-sachs-111000003 ('111-00000-3', 'account:goldman-sachs-xxxxx0002', ((0.0, 'statement_valuation', '2025-10-31'),))
+  + fresh only:     account:goldman-sachs-333000004 ('333-00000-4', 'account:goldman-sachs-xxxxx0002', ((649146.81, 'statement_valuation', '2025-10-31'),))
+  + fresh only:     account:goldman-sachs-555000005 ('555-00000-5', None, ((1546942.84, 'statement_valuation', '2025-10-31'),))
+## relationships
+  - committed only: ('company:smith-investment-company-lp', 'owner_of', 'account:goldman-sachs-xxxxx0005', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-bank-usa', 'custodian_of', 'account:goldman-sachs-xxxxx0004', 'current', 'ocr_dependent', None)
+  - committed only: ('institution:goldman-sachs-bank-usa', 'sub_custodian_of', 'account:goldman-sachs-xxxxx0005', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-xxxxx0003', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-xxxxx0004', 'current', 'confirmed', None)
+  - committed only: ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-xxxxx0005', 'current', 'confirmed', None)
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-000l0001', 'current', 'confirmed', None)
+  - committed only: ('institution:raymond-james-bank', 'custodian_of', 'account:raymond-james-12345678', 'current', 'confirmed', None)
+  - committed only: ('person:elizabeth-e-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:elizabeth-e-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('person:emmett-p-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:emmett-p-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('person:william-d-smith', 'dependent_of', 'person:jane-s-smith', 'current', 'confirmed', None)
+  - committed only: ('person:william-d-smith', 'dependent_of', 'person:john-d-smith-iii', 'current', 'confirmed', None)
+  - committed only: ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-xxxxx0003', 'current', 'confirmed', None)
+  - committed only: ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-xxxxx0004', 'current', 'confirmed', None)
+  + fresh only:     ('company:smith-investment-company-lp', 'owner_of', 'account:goldman-sachs-555000005', 'current', 'confirmed', None)
+  + fresh only:     ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-111000003', 'current', 'confirmed', None)
+  + fresh only:     ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-333000004', 'current', 'confirmed', None)
+  + fresh only:     ('institution:goldman-sachs-co-llc', 'custodian_of', 'account:goldman-sachs-555000005', 'current', 'confirmed', None)
+  + fresh only:     ('person:elizabeth-e-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('person:emmett-p-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('person:william-d-smith', 'dependent_of', 'person:john-d-smith-iii', 'unknown', 'confirmed', None)
+  + fresh only:     ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-111000003', 'current', 'confirmed', None)
+  + fresh only:     ('trust:the-smith-children-irrevocable-trust', 'owner_of', 'account:goldman-sachs-333000004', 'current', 'confirmed', None)
+## questions
+  - committed only: ('conflict', 'medium', 'open', 'UBS Financial Services Inc. Alts- RMA #2T 00222 39 is printed with different account numbers in Smith UBS JTWR')
+  - committed only: ('conflict', 'medium', 'open', 'UBS Financial Services Inc. MAP Equity TO - Managed by UBS ASSET MANAGEMENT #1T 19511 39 is printed with diffe')
+  - committed only: ('missing_information', 'low', 'open', 'Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #XXX-XX000-5 is a consolidated view but its underlying accoun')
+  + fresh only:     ('missing_information', 'low', 'open', 'Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5 is a consolidated view but its underlying accoun')
+## conflicts
+## documents
+  ~ TEST Family 1040.pdf: committed=(('413921 12-30-24',), ()) fresh=(('1545-0074', '413921 12-30-24'), ())
+## derived_balances
+  sum_of_leaf_accounts committed=5732148.76 fresh=5732148.76
+  ~ entity_owned_ownership_unresolved: committed=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-xxxxx0005']) fresh=(1546942.84, ['2025-10-31'], ['account:goldman-sachs-555000005'])
+  = household_persons_documented: committed=(2076991.34, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678', 'account:ubs-2t0022239']) fresh=(2076991.34, ['2025-09-30', '2025-10-31'], ['account:raymond-james-000l0001', 'account:raymond-james-12345678', 'account:ubs-2t0022239'])
+  = household_persons_pending_verification: committed=(1459067.77, ['2025-06-10', '2025-10-31'], ['account:computershare-trust-n-a-c0000333222', 'account:ubs-1t1951139', 'account:ubs-3t1933339']) fresh=(1459067.77, ['2025-06-10', '2025-10-31'], ['account:computershare-trust-n-a-c0000333222', 'account:ubs-1t1951139', 'account:ubs-3t1933339'])
+  ~ trust_owned: committed=(649146.81, ['2025-10-31'], ['account:goldman-sachs-xxxxx0003', 'account:goldman-sachs-xxxxx0004']) fresh=(649146.81, ['2025-10-31'], ['account:goldman-sachs-111000003', 'account:goldman-sachs-333000004'])

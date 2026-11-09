@@ -1,0 +1,357 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": "Smith III, John-Roth IRA Account Summary",
+    "account_number": "000L0001",
+    "account_type": "roth_ira",
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Account # 000L0001 JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001 Brokerage Value This Statement $102,970.81"
+     }
+    ],
+    "holdings_summary": "Cash & Cash Alternatives: Raymond James Bank Deposit Program; Equities: BOOT BARN HLDGS INCORPORATED (BOOT), DARLING INGREDIENTS INCORPORATED (DAR), EXTREME NETWORKS (EXTR)",
+    "institution": "Raymond James & Associates",
+    "is_aggregate": false,
+    "market_value": 102970.81,
+    "other_numbers": [],
+    "parent_ref": null,
+    "ref": "A1",
+    "registration": "JOHN D SMITH III",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-09-30",
+    "value_basis": "statement_valuation"
+   }
+  ],
+  "document": {
+   "document_date": null,
+   "document_type": "retirement_account_statement",
+   "is_specimen_or_sample": false,
+   "issuer": "Raymond James & Associates, Inc.",
+   "period_end": "2025-09-30",
+   "period_start": "2025-08-29",
+   "statement_identifiers": [],
+   "summary": "This document is a Roth IRA account statement for John D Smith III from Raymond James, covering the period from August 29 to September 30, 2025. It details account summary, performance, holdings, and important disclosures.",
+   "title": "Roth IRA Account Summary"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "JOHN D SMITH III 1234 SAGE MOUNTAIN RD ATLANTA GA 30096"
+       }
+      ],
+      "name": "address",
+      "value": "1234 SAGE MOUNTAIN RD ATLANTA GA 30096"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "JOHN D SMITH III"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "JOHN D SMITH III",
+    "name_variants": [
+     "Smith III, John"
+    ],
+    "ref": "P1",
+    "role_in_document": "account holder",
+    "suggested_existing_id": "person:john-d-smith-iii",
+    "suggestion_reason": "Name and address match an existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "RJ Trust Co NH-Custodian"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "RJ Trust Co NH - Custodian",
+    "name_variants": [
+     "Raymond James Trust Company of New Hampshire"
+    ],
+    "ref": "P2",
+    "role_in_document": "custodian",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Sub-custody-Raymond James & Associates, Inc., Member NYSE/SIPC"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Raymond James & Associates, Inc.",
+    "name_variants": [],
+    "ref": "P3",
+    "role_in_document": "sub-custodian, broker-dealer, investment adviser",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Primary Beneficiaries: Jane S Smith (100.00%)"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "Jane S Smith",
+    "name_variants": [],
+    "ref": "P4",
+    "role_in_document": "primary beneficiary",
+    "suggested_existing_id": "person:jane-s-smith",
+    "suggestion_reason": "Name matches an existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Contingent Beneficiaries: William D Smith (33.34%)"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "William D Smith",
+    "name_variants": [],
+    "ref": "P5",
+    "role_in_document": "contingent beneficiary",
+    "suggested_existing_id": "person:william-d-smith",
+    "suggestion_reason": "Name matches an existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Contingent Beneficiaries: Emmett P Smith (33.33%)"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "Emmett P Smith",
+    "name_variants": [],
+    "ref": "P6",
+    "role_in_document": "contingent beneficiary",
+    "suggested_existing_id": "person:emmett-p-smith",
+    "suggestion_reason": "Name matches an existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Contingent Beneficiaries: Elizabeth E Smith (33.33%)"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "Elizabeth E Smith",
+    "name_variants": [],
+    "ref": "P7",
+    "role_in_document": "contingent beneficiary",
+    "suggested_existing_id": "person:elizabeth-e-smith",
+    "suggestion_reason": "Name matches an existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Raymond James Bank Deposit Program"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Raymond James Bank",
+    "name_variants": [],
+    "ref": "P8",
+    "role_in_document": "bank for deposit program",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "RJ Trust Co NH-Custodian"
+     },
+     {
+      "page": 3,
+      "quote": "For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian)"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Sub-custody-Raymond James & Associates, Inc."
+     },
+     {
+      "page": 3,
+      "quote": "For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian) and RJA is sub-custodian."
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "sub_custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Primary Beneficiaries: Jane S Smith (100.00%)"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "primary_beneficiary_of",
+    "share_percent": 100.0,
+    "standing": "current",
+    "subject_ref": "P4"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Contingent Beneficiaries: William D Smith (33.34%)"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "contingent_beneficiary_of",
+    "share_percent": 33.34,
+    "standing": "current",
+    "subject_ref": "P5"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Contingent Beneficiaries: Emmett P Smith (33.33%)"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "contingent_beneficiary_of",
+    "share_percent": 33.33,
+    "standing": "current",
+    "subject_ref": "P6"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Contingent Beneficiaries: Elizabeth E Smith (33.33%)"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "contingent_beneficiary_of",
+    "share_percent": 33.33,
+    "standing": "current",
+    "subject_ref": "P7"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Raymond James Bank Deposit Program"
+     },
+     {
+      "page": 4,
+      "quote": "The Raymond James Bank Deposit Program is a multibank cash sweep program that deposits available cash in your brokerage account into interest-bearing deposit accounts at one or more banks"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P8"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "dde3ed4d2cd84f5653233fc27ab03f24cf9ab9253e22e182cd32f9f0ffe4400e",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "43358dfb76905f021c55ecec29600d4026bfc09691271a0bc1a8256c37798244",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+   "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+   "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c",
+   "7ab70391756ce73adb39d6a0570d4f70a347d6b122882b89e768c6e15425a745"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

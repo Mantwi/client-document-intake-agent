@@ -1,0 +1,192 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": null,
+    "account_number": "C0000333222",
+    "account_type": "transfer_agent_plan",
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Holder Account Number C0000333222"
+     },
+     {
+      "page": 1,
+      "quote": "John D Smith III"
+     },
+     {
+      "page": 1,
+      "quote": "DSPP - Common Stock 1,473.317621 27.804855 1,501.122476 107.22 160,950.35"
+     },
+     {
+      "page": 1,
+      "quote": "Summary of Account Holdings as of 10 Jun 2025"
+     }
+    ],
+    "holdings_summary": "1,501.122476 shares of DSPP - Common Stock",
+    "institution": "Computershare Trust Company, N.A.",
+    "is_aggregate": false,
+    "market_value": 160950.35,
+    "other_numbers": [],
+    "parent_ref": null,
+    "ref": "A1",
+    "registration": "John D Smith III",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-06-10",
+    "value_basis": "statement_valuation"
+   }
+  ],
+  "document": {
+   "document_date": null,
+   "document_type": "transfer_agent_statement",
+   "is_specimen_or_sample": false,
+   "issuer": "Computershare Trust Company, N.A.",
+   "period_end": "2025-06-10",
+   "period_start": "2025-01-01",
+   "statement_identifiers": [
+    "03b874",
+    "01A1IA_EN_01 (Rev. 3/14)",
+    "01A8JA",
+    "01C9GA_EN_01 (Rev. 10/13)"
+   ],
+   "summary": "Investment Plan Statement for John D Smith III from Computershare Trust Company, N.A. for Exxon Mobil Corporation, covering the period from January 1, 2025 to June 10, 2025. It details account holdings, dividend reinvestment activity, and transaction activity for DSPP - Common Stock.",
+   "title": "Exxon Mobil Corporation - Investment Plan Statement"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "John D Smith III 1234 Sage Mountain Rd. Atlanta, GA 30096"
+       }
+      ],
+      "name": "address",
+      "value": "1234 Sage Mountain Rd. Atlanta, GA 30096"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "John D Smith III 1234 Sage Mountain Rd. Atlanta, GA 30096"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Holder Account Number C0000333222"
+       }
+      ],
+      "type": "holder_account_number",
+      "value": "C0000333222"
+     }
+    ],
+    "kind": "person",
+    "name": "John D Smith III",
+    "name_variants": [
+     "John D Smith III"
+    ],
+    "ref": "P1",
+    "role_in_document": "account holder",
+    "suggested_existing_id": "person:john-d-smith-iii",
+    "suggestion_reason": "Name and address match existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Computershare Trust Company, N.A."
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Computershare Trust Company, N.A.",
+    "name_variants": [],
+    "ref": "P2",
+    "role_in_document": "transfer agent",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Exxon Mobil Corporation - Investment Plan Statement"
+     }
+    ],
+    "identifiers": [],
+    "kind": "company",
+    "name": "Exxon Mobil Corporation",
+    "name_variants": [],
+    "ref": "P3",
+    "role_in_document": "issuer of securities",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "John D Smith III Holder Account Number C0000333222"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Computershare Trust Company, N.A."
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "511885623436b08b6dc1f0878d94e5c68f2a43e1b793b3c4c8baa895847fbc3c",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "b8a50e5cb9c0c861777a427da7834c79532d1941c2de1023f0e56ffeef7d50d2",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+   "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+   "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c",
+   "7ab70391756ce73adb39d6a0570d4f70a347d6b122882b89e768c6e15425a745",
+   "dde3ed4d2cd84f5653233fc27ab03f24cf9ab9253e22e182cd32f9f0ffe4400e",
+   "4bdad674e7608aa91e24558ebbef21470d0bc522c6df1debe007d5b2df78b8bb"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

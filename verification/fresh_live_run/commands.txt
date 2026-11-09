@@ -1,0 +1,6 @@
+$ intake -v --state /home/ubuntu/fresh_run6_1794168473/state.json --log-dir /home/ubuntu/fresh_run6_1794168473/logs --cache-dir /home/ubuntu/fresh_run6_1794168473/cache ingest /home/ubuntu/repos/sedrus-client-document-intake/documents/batch_1 --snapshot /home/ubuntu/fresh_run6_1794168473/state_after_batch_1.json
+$ intake -v --state /home/ubuntu/fresh_run6_1794168473/state.json --log-dir /home/ubuntu/fresh_run6_1794168473/logs --cache-dir /home/ubuntu/fresh_run6_1794168473/cache ingest /home/ubuntu/repos/sedrus-client-document-intake/documents/batch_2 --snapshot /home/ubuntu/fresh_run6_1794168473/state_after_batch_2.json
+$ intake -v --state /home/ubuntu/fresh_run6_1794168473/state.json --log-dir /home/ubuntu/fresh_run6_1794168473/logs --cache-dir /home/ubuntu/fresh_run6_1794168473/cache ingest /home/ubuntu/repos/sedrus-client-document-intake/documents/batch_3 --snapshot /home/ubuntu/fresh_run6_1794168473/state_after_batch_3.json
+$ intake --state /home/ubuntu/fresh_run6_1794168473/state.json entities > entities.txt
+$ intake --state /home/ubuntu/fresh_run6_1794168473/state.json --log-dir /home/ubuntu/fresh_run6_1794168473/logs --cache-dir /home/ubuntu/fresh_run6_1794168473/cache ingest /home/ubuntu/repos/sedrus-client-document-intake/documents
+$ INTAKE_TEST_CACHE=/home/ubuntu/fresh_run6_1794168473/cache python3 -m pytest -q

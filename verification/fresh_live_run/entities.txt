@@ -1,0 +1,276 @@
+HOUSEHOLD RECORDS — 8 documents, 16 parties, 11 accounts, 46 relationships, 7 open questions
+
+== PEOPLE ==
+* Elizabeth E. Smith  [person:elizabeth-e-smith]
+    date_of_birth: 2011-02-08 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.2)
+    ssn_last4: ***-**-3333 (TEST Family 1040.pdf p.1)
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; TEST Family 1040.pdf p.1; RJ John Smith Roth x0832.pdf p.2
+* Emmett P. Smith  [person:emmett-p-smith]
+    date_of_birth: 2006-11-19 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.2)
+    ssn_last4: ***-**-2222 (TEST Family 1040.pdf p.1)
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; TEST Family 1040.pdf p.1; RJ John Smith Roth x0832.pdf p.2
+* Jane S. Smith  [person:jane-s-smith]
+    also written: JANE S MITH
+    ssn_last4: ***-**-9999 (TEST Family 1040.pdf p.1)
+    address: 1234 Sage Mountain Road, Atlanta, Georgia 30096 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; Smith UBS JTWROS.pdf p.1 [OCR])
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; TEST Family 1040.pdf p.1; RJ John Smith Roth x0832.pdf p.2; RJ Smith JTWROS.pdf p.1 +1 more
+* John D. Smith III  [person:john-d-smith-iii]
+    also written: JOHN D MITH IIT, JOHN D.SMITH, Smith III, John
+    ssn_last4: ***-**-5555 (TEST Family 1040.pdf p.1)
+    holder_account_number: C0000333222 (ComputerShare - Exxon.pdf p.1 [OCR])
+    address: 1234 Sage Mountain Road, Atlanta, Georgia 30096 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; TEST Family 1040.pdf p.1 +3 more)
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; TEST Family 1040.pdf p.1; RJ John Smith Roth x0832.pdf p.1; RJ Smith JTWROS.pdf p.1 +2 more
+* Jordan A. Smith  [person:jordan-a-smith]
+    address: 123 Sage Mountain Road, Atlanta, Georgia 31210 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; GS Smith Children Irrev Trust.pdf p.1)
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; GS Smith Children Irrev Trust.pdf p.1
+* Margaret E. Caldwell  [person:margaret-e-caldwell]
+    also written: MARGARET E. CALDWELL
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.6
+* William D. Smith  [person:william-d-smith]
+    date_of_birth: 2004-06-03 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.2)
+    ssn_last4: ***-**-1111 (TEST Family 1040.pdf p.1)
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; TEST Family 1040.pdf p.1; RJ John Smith Roth x0832.pdf p.2
+
+== TRUSTS ==
+* THE SMITH CHILDREN IRREVOCABLE TRUST  [trust:the-smith-children-irrevocable-trust]
+    also written: SMITH CHILDREN IRREVOCABLE TR BRKG
+    ein: 58-6412093 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1)
+    trust_date (DISPUTED): 2019-04-12 (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1) | OTO 12/19/2014 (GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.7 +3 more)
+    governing_law: State of Georgia (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1)
+    trust_type: Irrevocable (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1)
+    tax_status: non-grantor for federal income tax purposes (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1)
+    address: Fulton County, Georgia (Smith_Children_Irrevocable_Trust_Agreement.pdf p.9)
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; GS Smith Children Irrev Trust.pdf p.1; GS Smith Children Irrev Trust.pdf p.2
+
+== COMPANIES / LEGAL ENTITIES ==
+* SMITH INVESTMENT COMPANY, LP  [company:smith-investment-company-lp]
+    also written: SMITH INVESTMENT COMPANY
+    address: 123 MADISON ST, SUITE 001 ATLANTA GA 30098 (GS Smith Stmt.pdf p.1)
+    sources: GS Smith Stmt.pdf p.1
+
+== FINANCIAL INSTITUTIONS ==
+* Computershare Trust Company, N.A.  [institution:computershare-trust-company-n-a]
+* GOLDMAN SACHS BANK USA  [institution:goldman-sachs-bank-usa]
+* Goldman Sachs & Co. LLC  [institution:goldman-sachs-co-llc]
+* Raymond James & Associates, Inc.  [institution:raymond-james-associates-inc]
+* Raymond James Bank  [institution:raymond-james-bank]
+* RJ Trust Co NH - Custodian  [institution:rj-trust-co-nh-custodian]
+* UBS Financial Services Inc.  [institution:ubs-financial-services-inc]
+
+== ACCOUNTS (consolidated portfolios shown with underlying accounts) ==
+* Computershare Trust Company, N.A. transfer_agent_plan #C0000333222  [account:computershare-trust-n-a-c0000333222]
+    type: transfer_agent_plan; value: 160,950.35 as of 2025-06-10
+    registration: "John D Smith III" (ComputerShare - Exxon.pdf p.1 [OCR])
+    - owner: John D. Smith III — authority: owner_of_record_per_statement; institution-verified: no; evidence: ocr_dependent
+    sources: ComputerShare - Exxon.pdf p.1 [OCR]
+* Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5  [account:goldman-sachs-555000005] (marked consolidated; no underlying accounts identified)
+    type: consolidated_portfolio; value: 1,546,942.84 as of 2025-10-31
+    other numbers: XXX-XX000-5
+    registration: "SMITH INVESTMENT COMPANY, LP" (GS Smith Stmt.pdf p.1; GS Smith Stmt.pdf p.3 [OCR])
+    - owner (entity): SMITH INVESTMENT COMPANY, LP — authority: legal_owner; institution-verified: no; evidence: confirmed
+    - authorized signer: (unknown) — authority: unknown (no evidence of who may act for the entity); institution-verified: no
+    sources: GS Smith Stmt.pdf p.1; GS Smith Stmt.pdf p.3 [OCR]
+* Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TRUST #XXX-XX000-2  [account:goldman-sachs-xxxxx0002] CONSOLIDATED VIEW (not counted in totals)
+    type: custodial; value: 649,146.81 as of 2025-10-31; initial funding: 231,010.00 (2019-04-12, not a current valuation)
+    other numbers: 222-00000-2
+    registration: "Smith Children Irrevocable Trust" (Smith_Children_Irrevocable_Trust_Agreement.pdf p.12; GS Smith Children Irrev Trust.pdf p.1 +2 more)
+    - owner (trust): THE SMITH CHILDREN IRREVOCABLE TRUST — authority: legal_owner; institution-verified: no; evidence: confirmed
+    - trustee: Jordan A. Smith — authority: trust_instrument_power+named_on_account_registration; institution-verified: no; evidence: confirmed
+    - successor trustee: Margaret E. Caldwell — authority: none_currently (contingent on trustee vacancy); institution-verified: no; evidence: confirmed
+    sources: Smith_Children_Irrevocable_Trust_Agreement.pdf p.12; GS Smith Children Irrev Trust.pdf p.1; GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.3 [OCR]
+    * Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3  [account:goldman-sachs-111000003]
+        type: brokerage; value: 0.00 as of 2025-10-31
+        other numbers: XXX-XX000-3
+        registration: "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE" (GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.7 +1 more)
+        - owner (trust): THE SMITH CHILDREN IRREVOCABLE TRUST — authority: legal_owner; institution-verified: no; evidence: confirmed
+        - trustee: Jordan A. Smith — authority: trust_instrument_power+named_on_account_registration; institution-verified: no; evidence: confirmed
+        - successor trustee: Margaret E. Caldwell — authority: none_currently (contingent on trustee vacancy); institution-verified: no; evidence: confirmed
+        sources: GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.7; GS Smith Children Irrev Trust.pdf p.9
+    * Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4  [account:goldman-sachs-333000004]
+        type: trust_account; value: 649,146.81 as of 2025-10-31
+        other numbers: XXX-XX000-4
+        registration: "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE" (GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.11 +1 more)
+        - owner (trust): THE SMITH CHILDREN IRREVOCABLE TRUST — authority: legal_owner; institution-verified: no; evidence: confirmed
+        - trustee: Jordan A. Smith — authority: trust_instrument_power+named_on_account_registration; institution-verified: no; evidence: confirmed
+        - successor trustee: Margaret E. Caldwell — authority: none_currently (contingent on trustee vacancy); institution-verified: no; evidence: confirmed
+        sources: GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.11; GS Smith Children Irrev Trust.pdf p.13 [OCR]
+* Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  [account:raymond-james-000l0001]
+    type: roth_ira; value: 102,970.81 as of 2025-09-30
+    registration: "JOHN D SMITH III" (RJ John Smith Roth x0832.pdf p.1)
+    - owner: John D. Smith III — authority: owner_of_record_per_statement; institution-verified: no; evidence: confirmed
+    - primary beneficiary: Jane S. Smith — authority: none (beneficial designation confers no authority to transact); institution-verified: no; evidence: confirmed
+    - contingent beneficiary: William D. Smith — authority: none (beneficial designation confers no authority to transact); institution-verified: no; evidence: confirmed
+    - contingent beneficiary: Emmett P. Smith — authority: none (beneficial designation confers no authority to transact); institution-verified: no; evidence: confirmed
+    - contingent beneficiary: Elizabeth E. Smith — authority: none (beneficial designation confers no authority to transact); institution-verified: no; evidence: confirmed
+    sources: RJ John Smith Roth x0832.pdf p.1
+* Raymond James & Associates, Inc. SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678  [account:raymond-james-12345678]
+    type: joint_brokerage; value: 1,320,729.81 as of 2025-10-31
+    registration: "JOHN D.SMITH & JANE S. SMITH JT/WROS" (RJ Smith JTWROS.pdf p.1; RJ Smith JTWROS.pdf p.2)
+    - joint owner: John D. Smith III — authority: owner_of_record_per_statement; institution-verified: no; evidence: confirmed
+    - joint owner: Jane S. Smith — authority: owner_of_record_per_statement; institution-verified: no; evidence: confirmed
+    sources: RJ Smith JTWROS.pdf p.1; RJ Smith JTWROS.pdf p.2
+* UBS Financial Services Inc. Summary of your UBS Portfolio (no account number printed)  [portfolio:ubs-consolidated] CONSOLIDATED VIEW (not counted in totals)
+    type: consolidated_portfolio; value: 1,951,408.14 as of 2025-10-31
+    registration: "John D Smith Ill Jane S Smith JTWROS" (Smith UBS JTWROS.pdf p.1 [OCR]; Smith UBS JTWROS.pdf p.3 [OCR] +1 more)
+    - joint owner: John D. Smith III — authority: owner_of_record_per_statement; institution-verified: no; evidence: ocr_dependent
+    - joint owner: Jane S. Smith — authority: owner_of_record_per_statement; institution-verified: no; evidence: ocr_dependent
+    sources: Smith UBS JTWROS.pdf p.1 [OCR]; Smith UBS JTWROS.pdf p.3 [OCR]; Smith UBS JTWROS.pdf p.4
+    * UBS Financial Services Inc. MAP Equity TO #1T 19511 39  [account:ubs-1t1951139]
+        type: brokerage; value: 1,298,117.42 as of 2025-10-31
+        registration: "John D Smith Ill Jane S Smith JTWROS" (Smith UBS JTWROS.pdf p.5 [OCR]; Smith UBS JTWROS.pdf p.7 [OCR] +1 more)
+        - joint owner: John D. Smith III — authority: owner_of_record_per_statement; institution-verified: no; evidence: ocr_dependent
+        - joint owner: Jane S. Smith — authority: owner_of_record_per_statement; institution-verified: no; evidence: ocr_dependent
+        sources: Smith UBS JTWROS.pdf p.5 [OCR]; Smith UBS JTWROS.pdf p.7 [OCR]; Smith UBS JTWROS.pdf p.8 [OCR]
+    * UBS Financial Services Inc. Alts- RMA #2T 00222 39  [account:ubs-2t0022239]
+        type: other; value: 653,290.72 as of 2025-10-31
+        registration: "John D Smith Ill Jane S Smith JTWROS" (Smith UBS JTWROS.pdf p.5 [OCR]; Smith UBS JTWROS.pdf p.35 +1 more)
+        - joint owner: John D. Smith III — authority: owner_of_record_per_statement; institution-verified: no; evidence: confirmed
+        - joint owner: Jane S. Smith — authority: owner_of_record_per_statement; institution-verified: no; evidence: confirmed
+        sources: Smith UBS JTWROS.pdf p.5 [OCR]; Smith UBS JTWROS.pdf p.35; Smith UBS JTWROS.pdf p.36
+    * UBS Financial Services Inc. Liquidity - RMA #3T 19333 39  [account:ubs-3t1933339]
+        type: other; value: 0.00 as of 2025-10-31
+        - joint owner: John D. Smith III — authority: owner_of_record_per_statement_via_parent_portfolio; institution-verified: no; evidence: ocr_dependent
+        - joint owner: Jane S. Smith — authority: owner_of_record_per_statement_via_parent_portfolio; institution-verified: no; evidence: ocr_dependent
+        sources: Smith UBS JTWROS.pdf p.5 [OCR]
+
+  VALUES (latest statement valuation per leaf account; consolidated parents excluded; NOT a point-in-time total)
+  All identified accounts: 5,732,148.76
+    - Owned by household members, but ownership evidence is OCR-only/unverified: 1,459,067.77 (3 account(s), as of 2025-06-10 to 2025-10-31)
+    - Owned by trusts (separate legal owner; not personal assets of the grantors): 649,146.81 (2 account(s), as of 2025-10-31)
+    - Owned by legal entities whose owners/controllers are not established: 1,546,942.84 (1 account(s), as of 2025-10-31)
+    - Owned by household members (ownership printed in native document text): 2,076,991.34 (3 account(s), as of 2025-09-30 to 2025-10-31)
+  Documented household-owned value: 2,076,991.34. Other buckets are owned by separate legal owners or depend on open review questions; they are not verified household wealth.
+
+== RELATIONSHIPS ==
+* Elizabeth E. Smith --beneficiary_of--> THE SMITH CHILDREN IRREVOCABLE TRUST  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1
+* Emmett P. Smith --beneficiary_of--> THE SMITH CHILDREN IRREVOCABLE TRUST  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1
+* William D. Smith --beneficiary_of--> THE SMITH CHILDREN IRREVOCABLE TRUST  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1
+* Elizabeth E. Smith --contingent_beneficiary_of--> Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  (33.33%, contingent, confirmed)
+    evidence: RJ John Smith Roth x0832.pdf p.2
+* Emmett P. Smith --contingent_beneficiary_of--> Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  (33.33%, contingent, confirmed)
+    evidence: RJ John Smith Roth x0832.pdf p.2
+* William D. Smith --contingent_beneficiary_of--> Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  (33.34%, contingent, confirmed)
+    evidence: RJ John Smith Roth x0832.pdf p.2
+* Computershare Trust Company, N.A. --custodian_of--> Computershare Trust Company, N.A. transfer_agent_plan #C0000333222  (ocr_dependent)
+    evidence: ComputerShare - Exxon.pdf p.1 [OCR]
+* Goldman Sachs & Co. LLC --custodian_of--> Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3  (confirmed)
+    evidence: GS Smith Children Irrev Trust.pdf p.7
+* Goldman Sachs & Co. LLC --custodian_of--> Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4  (confirmed)
+    evidence: GS Smith Children Irrev Trust.pdf p.11
+* Goldman Sachs & Co. LLC --custodian_of--> Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5  (confirmed)
+    evidence: GS Smith Stmt.pdf p.1; GS Smith Stmt.pdf p.9
+* Goldman Sachs & Co. LLC --custodian_of--> Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TRUST #XXX-XX000-2  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.12; GS Smith Children Irrev Trust.pdf p.1
+* Raymond James & Associates, Inc. --custodian_of--> Raymond James & Associates, Inc. SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678  (confirmed)
+    evidence: RJ Smith JTWROS.pdf p.1
+* RJ Trust Co NH - Custodian --custodian_of--> Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  (confirmed)
+    evidence: RJ John Smith Roth x0832.pdf p.1; RJ John Smith Roth x0832.pdf p.3 [OCR]
+* UBS Financial Services Inc. --custodian_of--> UBS Financial Services Inc. MAP Equity TO #1T 19511 39  (ocr_dependent)
+    evidence: Smith UBS JTWROS.pdf p.7 [OCR]
+* UBS Financial Services Inc. --custodian_of--> UBS Financial Services Inc. Alts- RMA #2T 00222 39  (confirmed)
+    evidence: Smith UBS JTWROS.pdf p.35
+* UBS Financial Services Inc. --custodian_of--> UBS Financial Services Inc. Summary of your UBS Portfolio (no account number printed)  (ocr_dependent)
+    evidence: Smith UBS JTWROS.pdf p.1 [OCR]
+* Elizabeth E. Smith --dependent_of--> John D. Smith III  (confirmed)
+    evidence: TEST Family 1040.pdf p.1
+* Emmett P. Smith --dependent_of--> John D. Smith III  (confirmed)
+    evidence: TEST Family 1040.pdf p.1
+* William D. Smith --dependent_of--> John D. Smith III  (confirmed)
+    evidence: TEST Family 1040.pdf p.1
+* Jane S. Smith --grantor_of--> THE SMITH CHILDREN IRREVOCABLE TRUST  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1
+* John D. Smith III --grantor_of--> THE SMITH CHILDREN IRREVOCABLE TRUST  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1
+* Jane S. Smith --joint_owner_of--> Raymond James & Associates, Inc. SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678  (confirmed)
+    evidence: RJ Smith JTWROS.pdf p.1
+* Jane S. Smith --joint_owner_of--> UBS Financial Services Inc. MAP Equity TO #1T 19511 39  (ocr_dependent)
+    evidence: Smith UBS JTWROS.pdf p.7 [OCR]
+* Jane S. Smith --joint_owner_of--> UBS Financial Services Inc. Alts- RMA #2T 00222 39  (confirmed)
+    evidence: Smith UBS JTWROS.pdf p.35
+* Jane S. Smith --joint_owner_of--> UBS Financial Services Inc. Summary of your UBS Portfolio (no account number printed)  (ocr_dependent)
+    evidence: Smith UBS JTWROS.pdf p.1 [OCR]
+* John D. Smith III --joint_owner_of--> Raymond James & Associates, Inc. SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678  (confirmed)
+    evidence: RJ Smith JTWROS.pdf p.1
+* John D. Smith III --joint_owner_of--> UBS Financial Services Inc. MAP Equity TO #1T 19511 39  (ocr_dependent)
+    evidence: Smith UBS JTWROS.pdf p.7 [OCR]
+* John D. Smith III --joint_owner_of--> UBS Financial Services Inc. Alts- RMA #2T 00222 39  (confirmed)
+    evidence: Smith UBS JTWROS.pdf p.35
+* John D. Smith III --joint_owner_of--> UBS Financial Services Inc. Summary of your UBS Portfolio (no account number printed)  (ocr_dependent)
+    evidence: Smith UBS JTWROS.pdf p.1 [OCR]
+* SMITH INVESTMENT COMPANY, LP --owner_of--> Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5  (confirmed)
+    evidence: GS Smith Stmt.pdf p.1
+* John D. Smith III --owner_of--> Computershare Trust Company, N.A. transfer_agent_plan #C0000333222  (ocr_dependent)
+    evidence: ComputerShare - Exxon.pdf p.1 [OCR]
+* John D. Smith III --owner_of--> Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  (confirmed)
+    evidence: RJ John Smith Roth x0832.pdf p.1
+* THE SMITH CHILDREN IRREVOCABLE TRUST --owner_of--> Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3  (confirmed)
+    evidence: GS Smith Children Irrev Trust.pdf p.2
+* THE SMITH CHILDREN IRREVOCABLE TRUST --owner_of--> Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4  (confirmed)
+    evidence: GS Smith Children Irrev Trust.pdf p.2
+* THE SMITH CHILDREN IRREVOCABLE TRUST --owner_of--> Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TRUST #XXX-XX000-2  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.12; GS Smith Children Irrev Trust.pdf p.1
+* Jane S. Smith --parent_of--> Elizabeth E. Smith  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.2
+* Jane S. Smith --parent_of--> Emmett P. Smith  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.2
+* Jane S. Smith --parent_of--> William D. Smith  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.2
+* John D. Smith III --parent_of--> Elizabeth E. Smith  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.2
+* John D. Smith III --parent_of--> Emmett P. Smith  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.2
+* John D. Smith III --parent_of--> William D. Smith  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.2
+* Jane S. Smith --primary_beneficiary_of--> Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  (100%, confirmed)
+    evidence: RJ John Smith Roth x0832.pdf p.2
+* Jane S. Smith --spouse_of--> John D. Smith III  (confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.2
+* Raymond James & Associates, Inc. --sub_custodian_of--> Raymond James & Associates, Inc. Smith III, John-Roth IRA Account Summary #000L0001  (confirmed)
+    evidence: RJ John Smith Roth x0832.pdf p.1; RJ John Smith Roth x0832.pdf p.3 [OCR]
+* Margaret E. Caldwell --successor_trustee_of--> THE SMITH CHILDREN IRREVOCABLE TRUST  (contingent, confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.6
+* Jordan A. Smith --trustee_of--> THE SMITH CHILDREN IRREVOCABLE TRUST  (effective 2014-12-19, confirmed)
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; GS Smith Children Irrev Trust.pdf p.7; GS Smith Children Irrev Trust.pdf p.11
+
+== CONFLICTS ==
+* THE SMITH CHILDREN IRREVOCABLE TRUST — trust_date:
+    '2019-04-12'  (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1)
+    'OTO 12/19/2014'  (GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.7; GS Smith Children Irrev Trust.pdf p.9)
+
+== OPEN QUESTIONS FOR HUMAN REVIEW ==
+* [HIGH] (conflict) Conflicting trust date for THE SMITH CHILDREN IRREVOCABLE TRUST: '2019-04-12' (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1); 'OTO 12/19/2014' [read as 2014-12-19] (GS Smith Children Irrev Trust.pdf p.2, GS Smith Children Irrev Trust.pdf p.7, GS Smith Children Irrev Trust.pdf p.9). Which is correct?  [q-2570197955]
+    Both values are preserved; neither has been accepted as authoritative.
+    evidence: Smith_Children_Irrevocable_Trust_Agreement.pdf p.1; GS Smith Children Irrev Trust.pdf p.2; GS Smith Children Irrev Trust.pdf p.7 +1 more
+* [HIGH] (missing_information) Who owns and controls SMITH INVESTMENT COMPANY, LP? No document establishes its partners, members, managers or authorized signers (it holds Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5).  [q-8b228b8e75]
+    Do not treat this entity or its accounts as household-owned or household-controlled until its governing documents (e.g. partnership agreement, K-1s, certificate of formation) are provided.
+* [MEDIUM] (authority) Before accepting instructions on Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TRUST #XXX-XX000-2, Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3, Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4, obtain institution-confirmed authorization (e.g. certification of trust / signer card) for Jordan A. Smith.  [q-792dff7fd9]
+    Trustee powers described in the trust agreement and a trustee name printed on a statement are not institution-verified authority to transact.
+* [MEDIUM] (missing_information) Smith UBS JTWROS.pdf prints account-like number '4T 19521 39' (pages 5) that matches no account record. It is printed near 1T 19511 39 ('MAP Equity TO'), 2T 00222 39 ('Alts- RMA'); it has NOT been merged with that account. Is it a separate account, a former number, or a misprint?  [q-66da004c8c]
+    evidence: Smith UBS JTWROS.pdf p.5
+* [MEDIUM] (ocr_verification) Verify against the original ComputerShare - Exxon.pdf: these ownership/authority facts are supported only by OCR or image-derived text: owner_of:person:john-d-smith-iii->account:computershare-trust-n-a-c0000333222  [q-5e11ba9eb1]
+    OCR can misread names, suffixes, dates and account numbers. These facts are recorded with certainty 'ocr_dependent'/'unverified' until corroborated by a native-text source.
+    evidence: ComputerShare - Exxon.pdf p.1 [OCR]
+* [MEDIUM] (ocr_verification) Verify against the original Smith UBS JTWROS.pdf: these ownership/authority facts are supported only by OCR or image-derived text: joint_owner_of:person:john-d-smith-iii->portfolio:ubs-consolidated, joint_owner_of:person:jane-s-smith->portfolio:ubs-consolidated, joint_owner_of:person:john-d-smith-iii->account:ubs-1t1951139, joint_owner_of:person:jane-s-smith->account:ubs-1t1951139  [q-998218c084]
+    OCR can misread names, suffixes, dates and account numbers. These facts are recorded with certainty 'ocr_dependent'/'unverified' until corroborated by a native-text source.
+    evidence: Smith UBS JTWROS.pdf p.1 [OCR]; Smith UBS JTWROS.pdf p.7 [OCR]
+* [LOW] (missing_information) Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5 is a consolidated view but its underlying accounts are not identified.  [q-d817a3a8cf]
+
+== DOCUMENTS ==
+* Smith_Children_Irrevocable_Trust_Agreement.pdf [doc-190a29a763b9] trust_agreement: SMITH CHILDREN IRREVOCABLE TRUST AGREEMENT (SPECIMEN/SAMPLE)
+* TEST Family 1040.pdf [doc-7986075d0b1b] tax_return: U.S. Individual Income Tax Return
+    OCR-derived pages: [1]; page images sent to model: [1]
+* GS Smith Children Irrev Trust.pdf [doc-d279e45da59d] consolidated_statement: SMITH CHILDREN IRREVOCABLE TRUST Investment Summary
+    OCR-derived pages: [3, 5, 6, 10, 13, 15, 18]; page images sent to model: [3, 5, 13, 15, 18]
+* GS Smith Stmt.pdf [doc-7ab70391756c] account_statement: SMITH INVESTMENT COMPANY, LP Statement Detail
+    OCR-derived pages: [3, 5, 8]; page images sent to model: [3, 5, 8]
+* RJ John Smith Roth x0832.pdf [doc-dde3ed4d2cd8] retirement_account_statement: Roth IRA Account Summary
+    OCR-derived pages: [3, 4, 5, 7]; page images sent to model: []
+* RJ Smith JTWROS.pdf [doc-4bdad674e760] account_statement: Account Statement
+    OCR-derived pages: [4, 5, 6]; page images sent to model: []
+* ComputerShare - Exxon.pdf [doc-511885623436] transfer_agent_statement: Exxon Mobil Corporation - Investment Plan Statement
+    OCR-derived pages: [1, 3]; page images sent to model: [1, 3]
+* Smith UBS JTWROS.pdf [doc-87f15e3bf836] consolidated_statement: Summary of your UBS Portfolio
+    OCR-derived pages: [1, 3, 5, 6, 7, 8, 45, 46]; page images sent to model: [1, 3, 5, 6, 7, 8]

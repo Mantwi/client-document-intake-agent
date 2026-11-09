@@ -1,0 +1,10 @@
+WARNING intake.llm: invalid model output (attempt 1): JSONDecodeError: Unterminated string starting at: line 69 column 20 (char 2047) (finish_reason=OTHER)
+WARNING intake.llm: invalid model output (attempt 2): JSONDecodeError: Unterminated string starting at: line 177 column 15 (char 4732) (finish_reason=OTHER)
+ingested  Smith_Children_Irrevocable_Trust_Agreement.pdf  [doc-190a29a763b9]  67 change(s)
+ingested  TEST Family 1040.pdf  [doc-7986075d0b1b]  24 change(s)
+snapshot written to /home/ubuntu/fresh_run6_1794168473/state_after_batch_1.json
+
+real	0m44.621s
+user	0m10.640s
+sys	0m0.397s
+exit=0

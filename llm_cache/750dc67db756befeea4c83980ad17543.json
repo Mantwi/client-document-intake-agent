@@ -1,0 +1,435 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": "Summary of your UBS Portfolio",
+    "account_number": null,
+    "account_type": "consolidated_portfolio",
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Summary of your UBS Portfolio"
+     },
+     {
+      "page": 1,
+      "quote": "John D Smith Ill Jane S Smith JTWROS"
+     },
+     {
+      "page": 3,
+      "quote": "Value of your portfolio on October 31 ($) $1,951,408.14"
+     },
+     {
+      "page": 4,
+      "quote": "Cash and money balances 13,642.38"
+     },
+     {
+      "page": 4,
+      "quote": "Equities 1,284,016.24"
+     },
+     {
+      "page": 4,
+      "quote": "Fixed income 458.80"
+     },
+     {
+      "page": 4,
+      "quote": "Non-traditional 653,290.72"
+     }
+    ],
+    "holdings_summary": "Cash and money balances, Equities, Fixed income, Non-traditional",
+    "institution": "UBS Financial Services Inc.",
+    "is_aggregate": true,
+    "market_value": 1951408.14,
+    "other_numbers": [],
+    "parent_ref": null,
+    "ref": "A1",
+    "registration": "John D Smith Ill Jane S Smith JTWROS",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   },
+   {
+    "account_name": "MAP Equity TO",
+    "account_number": "1T 19511 39",
+    "account_type": "brokerage",
+    "evidence": [
+     {
+      "page": 5,
+      "quote": "Account number 1T 19511 39 Account name and type MAP Equity TO - Managed by UBS ASSET MANAGEMENT"
+     },
+     {
+      "page": 5,
+      "quote": "Value on October 31 ($) 1,298,117.42"
+     },
+     {
+      "page": 7,
+      "quote": "Account name: John D Smith Ill Jane S Smith Friendly account name: MAP Equity TO Account number: 1T 19511 39"
+     },
+     {
+      "page": 7,
+      "quote": "John D Smith Ill Jane S Smith JTWROS"
+     },
+     {
+      "page": 8,
+      "quote": "Cash and money balances 13,642.38"
+     },
+     {
+      "page": 8,
+      "quote": "Equities 1,284,016.24"
+     },
+     {
+      "page": 8,
+      "quote": "Fixed income 458.80"
+     }
+    ],
+    "holdings_summary": "Cash, Equities, Fixed income",
+    "institution": "UBS Financial Services Inc.",
+    "is_aggregate": false,
+    "market_value": 1298117.42,
+    "other_numbers": [],
+    "parent_ref": "A1",
+    "ref": "A2",
+    "registration": "John D Smith Ill Jane S Smith JTWROS",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   },
+   {
+    "account_name": "Alts- RMA",
+    "account_number": "2T 00222 39",
+    "account_type": "other",
+    "evidence": [
+     {
+      "page": 5,
+      "quote": "Account number 2T 00222 39 Account name and type Alts- RMA"
+     },
+     {
+      "page": 5,
+      "quote": "Value on October 31 ($) 653,290.72"
+     },
+     {
+      "page": 35,
+      "quote": "Account name: John D Smith Ill Jane S Smith Friendly account name: Alts Account number: 2T 00222 39"
+     },
+     {
+      "page": 35,
+      "quote": "John D Smith Ill Jane S Smith JTWROS"
+     },
+     {
+      "page": 36,
+      "quote": "Non-traditional 653,290.72"
+     }
+    ],
+    "holdings_summary": "Non-traditional investments (private equity funds, hedge funds, other investments)",
+    "institution": "UBS Financial Services Inc.",
+    "is_aggregate": false,
+    "market_value": 653290.72,
+    "other_numbers": [],
+    "parent_ref": "A1",
+    "ref": "A3",
+    "registration": "John D Smith Ill Jane S Smith JTWROS",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   },
+   {
+    "account_name": "Liquidity - RMA",
+    "account_number": "3T 19333 39",
+    "account_type": "other",
+    "evidence": [
+     {
+      "page": 5,
+      "quote": "Account number 3T 19333 39 Account name and type Liquidity - RMA"
+     },
+     {
+      "page": 5,
+      "quote": "Value on October 31 ($) 0.00"
+     }
+    ],
+    "holdings_summary": null,
+    "institution": "UBS Financial Services Inc.",
+    "is_aggregate": false,
+    "market_value": 0.0,
+    "other_numbers": [],
+    "parent_ref": "A1",
+    "ref": "A4",
+    "registration": null,
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   }
+  ],
+  "document": {
+   "document_date": "2025-10-31",
+   "document_type": "consolidated_statement",
+   "is_specimen_or_sample": false,
+   "issuer": "UBS Financial Services Inc.",
+   "period_end": "2025-10-31",
+   "period_start": null,
+   "statement_identifiers": [
+    "CNP7009440235 1025 4T 0",
+    "CNP7009440237 1025 4T 0",
+    "CNP7009440241 1025 4T 0",
+    "CNP70094402691025 4T 0"
+   ],
+   "summary": "This document is a consolidated statement from UBS Financial Services Inc. for the period ending October 2025, summarizing the portfolio of John D Smith III and Jane S Smith, JTWROS. It includes an overview of their assets, liabilities, and investment performance, along with detailed information for two accounts: MAP Equity TO and Alts-RMA.",
+   "title": "Summary of your UBS Portfolio"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "John D Smith Ill Jane S Smith JTWROS 1234 Sage Mountain Rd. Atlanta, GA. 30096"
+       }
+      ],
+      "name": "address",
+      "value": "1234 Sage Mountain Rd. Atlanta, GA. 30096"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "John D Smith Ill"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "John D Smith Ill",
+    "name_variants": [
+     "John D Smith III"
+    ],
+    "ref": "P1",
+    "role_in_document": "statement addressee, account holder",
+    "suggested_existing_id": "person:john-d-smith-iii",
+    "suggestion_reason": "Name and address match an existing record."
+   },
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "John D Smith Ill Jane S Smith JTWROS 1234 Sage Mountain Rd. Atlanta, GA. 30096"
+       }
+      ],
+      "name": "address",
+      "value": "1234 Sage Mountain Rd. Atlanta, GA. 30096"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Jane S Smith"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "Jane S Smith",
+    "name_variants": [],
+    "ref": "P2",
+    "role_in_document": "statement addressee, account holder",
+    "suggested_existing_id": "person:jane-s-smith",
+    "suggestion_reason": "Name and address match an existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "UBS Financial Services Inc."
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "UBS Financial Services Inc.",
+    "name_variants": [],
+    "ref": "P3",
+    "role_in_document": "issuer, custodian",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "John D Smith Ill Jane S Smith JTWROS"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "John D Smith Ill Jane S Smith JTWROS"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "UBS Financial Services Inc. Summary of your UBS Portfolio"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Account name: John D Smith Ill Jane S Smith Friendly account name: MAP Equity TO Account number: 1T 19511 39"
+     },
+     {
+      "page": 7,
+      "quote": "John D Smith Ill Jane S Smith JTWROS"
+     }
+    ],
+    "note": null,
+    "object_ref": "A2",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Account name: John D Smith Ill Jane S Smith Friendly account name: MAP Equity TO Account number: 1T 19511 39"
+     },
+     {
+      "page": 7,
+      "quote": "John D Smith Ill Jane S Smith JTWROS"
+     }
+    ],
+    "note": null,
+    "object_ref": "A2",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "UBS Financial Services Inc. ACCESS October 2025"
+     }
+    ],
+    "note": null,
+    "object_ref": "A2",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 35,
+      "quote": "Account name: John D Smith Ill Jane S Smith JTWROS Account number: 2T 00222 39"
+     }
+    ],
+    "note": null,
+    "object_ref": "A3",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 35,
+      "quote": "Account name: John D Smith Ill Jane S Smith JTWROS Account number: 2T 00222 39"
+     }
+    ],
+    "note": null,
+    "object_ref": "A3",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 35,
+      "quote": "UBS Financial Services Inc. Resource Management Account"
+     }
+    ],
+    "note": null,
+    "object_ref": "A3",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "87f15e3bf8361112fd02465b6ac4db406e9193cac737edd5f586f3a417974f87",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "b1b1d3827a672ed30748c1329c188a38a46a3af5077f08b18f943f081ba4dae1",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+   "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+   "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c",
+   "7ab70391756ce73adb39d6a0570d4f70a347d6b122882b89e768c6e15425a745",
+   "dde3ed4d2cd84f5653233fc27ab03f24cf9ab9253e22e182cd32f9f0ffe4400e",
+   "4bdad674e7608aa91e24558ebbef21470d0bc522c6df1debe007d5b2df78b8bb",
+   "511885623436b08b6dc1f0878d94e5c68f2a43e1b793b3c4c8baa895847fbc3c"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

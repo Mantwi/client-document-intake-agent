@@ -1,0 +1,257 @@
+{
+ "extraction": {
+  "accounts": [],
+  "document": {
+   "document_date": "2024-12-31",
+   "document_type": "tax_return",
+   "is_specimen_or_sample": false,
+   "issuer": "Department of the Treasury - Internal Revenue Service",
+   "period_end": "2024-12-31",
+   "period_start": "2024-01-01",
+   "statement_identifiers": [
+    "1545-0074",
+    "413921 12-30-24"
+   ],
+   "summary": "U.S. Individual Income Tax Return for John D. Smith III and Jane S. Smith for the 2024 tax year, showing their filing status, dependents, and income summary.",
+   "title": "U.S. Individual Income Tax Return"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Home address (number and street). If you have a P.O. box, see instructions.\n1234 SAGE MOUNTAIN RD\nCity, town, or post office. If you have a foreign address, also complete spaces below. State ZIP code\nATLANTA GA 30096"
+       }
+      ],
+      "name": "address",
+      "value": "1234 SAGE MOUNTAIN RD, ATLANTA, GA 30096"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Your first name and middle initial Last name\nJOHN D SMITH III"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Your social security number\n333 44 5555"
+       }
+      ],
+      "type": "ssn",
+      "value": "XXX-XX-5555"
+     }
+    ],
+    "kind": "person",
+    "name": "JOHN D SMITH III",
+    "name_variants": [
+     "JOHN D MITH IIT"
+    ],
+    "ref": "P1",
+    "role_in_document": "taxpayer",
+    "suggested_existing_id": "person:john-d-smith-iii",
+    "suggestion_reason": "Name and address match existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "If joint return, spouse's first name and middle initial Last name\nJANE S SMITH"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Spouse's social security number\n777 88 9999"
+       }
+      ],
+      "type": "ssn",
+      "value": "XXX-XX-9999"
+     }
+    ],
+    "kind": "person",
+    "name": "JANE S SMITH",
+    "name_variants": [
+     "JANE S MITH"
+    ],
+    "ref": "P2",
+    "role_in_document": "spouse",
+    "suggested_existing_id": "person:jane-s-smith",
+    "suggestion_reason": "Name matches existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "(1) First name Last name\nWILLIAM D SMITH"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "(2) Social security number\n111-11-1111"
+       }
+      ],
+      "type": "ssn",
+      "value": "XXX-XX-1111"
+     }
+    ],
+    "kind": "person",
+    "name": "WILLIAM D SMITH",
+    "name_variants": [],
+    "ref": "P3",
+    "role_in_document": "dependent",
+    "suggested_existing_id": "person:william-d-smith",
+    "suggestion_reason": "Name matches existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "(1) First name Last name\nEMMETT P SMITH"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "(2) Social security number\n222-22-2222"
+       }
+      ],
+      "type": "ssn",
+      "value": "XXX-XX-2222"
+     }
+    ],
+    "kind": "person",
+    "name": "EMMETT P SMITH",
+    "name_variants": [],
+    "ref": "P4",
+    "role_in_document": "dependent",
+    "suggested_existing_id": "person:emmett-p-smith",
+    "suggestion_reason": "Name matches existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "(1) First name Last name\nELIZABETH E SMITH"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "(2) Social security number\n333-333-3333"
+       }
+      ],
+      "type": "ssn",
+      "value": "XXX-XX-3333"
+     }
+    ],
+    "kind": "person",
+    "name": "ELIZABETH E SMITH",
+    "name_variants": [],
+    "ref": "P5",
+    "role_in_document": "dependent",
+    "suggested_existing_id": "person:elizabeth-e-smith",
+    "suggestion_reason": "Name matches existing record."
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [],
+    "note": "Filing status 'Married filing jointly' implies spouse relationship, and both names are listed as taxpayer and spouse on the return header. The document also explicitly states 'If joint return, spouse's first name and middle initial'. The OCR text for the spouse's name is 'JANE S MITH' but the image clearly shows 'JANE S SMITH'. OCR for the taxpayer's name is 'JOHN D MITH IIT' but the image clearly shows 'JOHN D SMITH III'",
+    "object_ref": "P1",
+    "predicate": "spouse_of",
+    "share_percent": null,
+    "standing": "unknown",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "(3) Relationship to you\nSON"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "dependent_of",
+    "share_percent": null,
+    "standing": "unknown",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "(3) Relationship to you\nSON"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "dependent_of",
+    "share_percent": null,
+    "standing": "unknown",
+    "subject_ref": "P4"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "(3) Relationship to you\nDAUGHTER"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "dependent_of",
+    "share_percent": null,
+    "standing": "unknown",
+    "subject_ref": "P5"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "fd922339e5cdfcdb1c4d1140023e687bb2754e87a5652e4c57e0372b44064b34",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

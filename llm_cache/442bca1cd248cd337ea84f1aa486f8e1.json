@@ -1,0 +1,190 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": "SMITH INVESTMENT COMPANY",
+    "account_number": "XXX-XX000-5",
+    "account_type": "consolidated_portfolio",
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Portfolio No: XXX-XX000-5"
+     },
+     {
+      "page": 1,
+      "quote": "SMITH INVESTMENT COMPANY, LP"
+     },
+     {
+      "page": 3,
+      "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 1.546,942.84"
+     }
+    ],
+    "holdings_summary": "Includes Deposits & Money Market Funds and Global Equity.",
+    "institution": "Goldman Sachs & Co. LLC",
+    "is_aggregate": true,
+    "market_value": 1546942.84,
+    "other_numbers": [
+     "555-00000-5"
+    ],
+    "parent_ref": null,
+    "ref": "A1",
+    "registration": "SMITH INVESTMENT COMPANY, LP",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   }
+  ],
+  "document": {
+   "document_date": null,
+   "document_type": "account_statement",
+   "is_specimen_or_sample": false,
+   "issuer": "Goldman Sachs & Co. LLC",
+   "period_end": "2025-10-31",
+   "period_start": "2025-10-01",
+   "statement_identifiers": [],
+   "summary": "Statement for SMITH INVESTMENT COMPANY, LP from Goldman Sachs & Co. LLC for the period October 01, 2025 to October 31, 2025, showing a total portfolio market value of $1,546,942.84.",
+   "title": "SMITH INVESTMENT COMPANY, LP Statement Detail"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "SMITH INVESTMENT COMPANY, LP 123 MADISON ST, SUITE 001 ATLANTA GA 30098"
+       }
+      ],
+      "name": "address",
+      "value": "123 MADISON ST, SUITE 001 ATLANTA GA 30098"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "SMITH INVESTMENT COMPANY, LP"
+     }
+    ],
+    "identifiers": [],
+    "kind": "company",
+    "name": "SMITH INVESTMENT COMPANY, LP",
+    "name_variants": [
+     "SMITH INVESTMENT COMPANY"
+    ],
+    "ref": "P1",
+    "role_in_document": "account holder",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Goldman Sachs & Co. LLC 3550 Peachtree Road. NE Suite 1000 Atlanta, GA 30326"
+       }
+      ],
+      "name": "address",
+      "value": "3550 Peachtree Road. NE Suite 1000 Atlanta, GA 30326"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Goldman Sachs & Co. LLC"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Goldman Sachs & Co. LLC",
+    "name_variants": [
+     "GS&Co."
+    ],
+    "ref": "P2",
+    "role_in_document": "issuer, custodian",
+    "suggested_existing_id": "institution:goldman-sachs-co-llc",
+    "suggestion_reason": "Name and role match an existing institution."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 5,
+      "quote": "GOLDMAN SACHS BANK USA DEPOSIT (BDM528"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "GOLDMAN SACHS BANK USA",
+    "name_variants": [
+     "GS Bank"
+    ],
+    "ref": "P3",
+    "role_in_document": "bank deposit provider",
+    "suggested_existing_id": "institution:goldman-sachs-bank-usa",
+    "suggestion_reason": "Name and role match an existing institution."
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "SMITH INVESTMENT COMPANY, LP Portfolio No: XXX-XX000-5"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Goldman Sachs & Co. LLC"
+     },
+     {
+      "page": 9,
+      "quote": "your statement may include positions custadied at Goldman Sachs & Ca. LLC (\"GS&Ca.\")"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "7ab70391756ce73adb39d6a0570d4f70a347d6b122882b89e768c6e15425a745",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "c15ade5a502f6005abdaa2e1c4107a7d6881195f422a02e588bc57a1e97f47df",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+   "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+   "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

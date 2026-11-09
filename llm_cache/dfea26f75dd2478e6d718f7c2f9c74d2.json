@@ -1,0 +1,251 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-",
+    "account_number": "12345678",
+    "account_type": "joint_brokerage",
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Account # 12345678"
+     },
+     {
+      "page": 1,
+      "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS"
+     },
+     {
+      "page": 1,
+      "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678 Brokerage Value This Statement $1,320,729.81"
+     },
+     {
+      "page": 2,
+      "quote": "Cash & Cash Alternatives Raymond James Bank Deposit Program 0.12% - Selected Sweep Option"
+     },
+     {
+      "page": 2,
+      "quote": "JPMORGAN 100% US TREASURY SEC MMKT FD CAPITAL CL M/M (CJTXX)"
+     },
+     {
+      "page": 2,
+      "quote": "SOUTHERNSUN SMALL CAP FUND CL I N/L (SSSIX)"
+     },
+     {
+      "page": 2,
+      "quote": "SOUTHERNSUN U.S. EQUITY FUND CL I N/L (SSEIX)"
+     },
+     {
+      "page": 2,
+      "quote": "Portfolio Total $1,320,729.81"
+     }
+    ],
+    "holdings_summary": "Cash & Cash Alternatives (Raymond James Bank Deposit Program, JPMORGAN 100% US TREASURY SEC MMKT FD CAPITAL CL M/M (CJTXX)), Mutual Funds (SOUTHERNSUN SMALL CAP FUND CL I N/L (SSSIX), SOUTHERNSUN U.S. EQUITY FUND CL I N/L (SSEIX))",
+    "institution": "Raymond James & Associates Inc.",
+    "is_aggregate": false,
+    "market_value": 1320729.81,
+    "other_numbers": [],
+    "parent_ref": null,
+    "ref": "A1",
+    "registration": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   }
+  ],
+  "document": {
+   "document_date": "2025-10-31",
+   "document_type": "account_statement",
+   "is_specimen_or_sample": false,
+   "issuer": "Raymond James & Associates Inc.",
+   "period_end": "2025-10-31",
+   "period_start": "2025-09-30",
+   "statement_identifiers": [],
+   "summary": "Account statement for JOHN D. SMITH & JANE S. SMITH JT/WROS account at Raymond James & Associates Inc. for the period September 30 to October 31, 2025.",
+   "title": "Account Statement"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Account carried by Raymond James & Associates Inc."
+     },
+     {
+      "page": 4,
+      "quote": "Raymond James & Associates, Inc. (RJA), member New York Stock Exchange/SIPC. For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian) and RJA is sub-custodian. RJA is registered with the Securities and Exchange Commission as a broker-dealer and investment adviser"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Raymond James & Associates Inc.",
+    "name_variants": [],
+    "ref": "P1",
+    "role_in_document": "Account carrier, broker-dealer, investment adviser, sub-custodian",
+    "suggested_existing_id": "institution:raymond-james-associates-inc",
+    "suggestion_reason": "Name match"
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS"
+     },
+     {
+      "page": 1,
+      "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "JOHN D.SMITH",
+    "name_variants": [
+     "JOHN D. SMITH",
+     "SMITH III, JOHN D."
+    ],
+    "ref": "P2",
+    "role_in_document": "Account holder",
+    "suggested_existing_id": "person:john-d-smith-iii",
+    "suggestion_reason": "Name match"
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS"
+     },
+     {
+      "page": 1,
+      "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "JANE S. SMITH",
+    "name_variants": [
+     "SMITH ,JANE S."
+    ],
+    "ref": "P3",
+    "role_in_document": "Account holder",
+    "suggested_existing_id": "person:jane-s-smith",
+    "suggestion_reason": "Name match"
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "Raymond James Bank Deposit Program"
+     },
+     {
+      "page": 4,
+      "quote": "Raymond James & Associates, Inc. and Raymond James Financial Services, Inc. are affiliated with Raymond James Bank, member FDIC."
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Raymond James Bank",
+    "name_variants": [],
+    "ref": "P4",
+    "role_in_document": "Bank for deposit program",
+    "suggested_existing_id": "institution:raymond-james-bank",
+    "suggestion_reason": "Name match"
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 4,
+      "quote": "For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian)"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Raymond James Trust Company of New Hampshire",
+    "name_variants": [
+     "RJ Trust Co NH - Custodian"
+    ],
+    "ref": "P5",
+    "role_in_document": "Custodian for IRA accounts",
+    "suggested_existing_id": "institution:rj-trust-co-nh-custodian",
+    "suggestion_reason": "Name match"
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Account carried by Raymond James & Associates Inc."
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "4bdad674e7608aa91e24558ebbef21470d0bc522c6df1debe007d5b2df78b8bb",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "7d9bc0996f5739a1a2899f38ffebbf4a74d77aa22a7dbc294102bd5470731795",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+   "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+   "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c",
+   "7ab70391756ce73adb39d6a0570d4f70a347d6b122882b89e768c6e15425a745",
+   "dde3ed4d2cd84f5653233fc27ab03f24cf9ab9253e22e182cd32f9f0ffe4400e"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

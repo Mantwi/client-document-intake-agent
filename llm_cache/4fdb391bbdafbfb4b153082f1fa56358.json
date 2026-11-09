@@ -1,0 +1,419 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": "SMITH CHILDREN IRREVOCABLE TRUST",
+    "account_number": "XXX-XX000-2",
+    "account_type": "consolidated_portfolio",
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Portfolio No: XXX-XX000-2"
+     },
+     {
+      "page": 1,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST"
+     },
+     {
+      "page": 2,
+      "quote": "PORTFOLIO NUMBER : 222-00000-2"
+     },
+     {
+      "page": 3,
+      "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81"
+     }
+    ],
+    "holdings_summary": "Cash, Deposits & Money Market Funds: 0.23%, Public Equity (Global Equity): 99.77%",
+    "institution": "Goldman Sachs & Co. LLC",
+    "is_aggregate": true,
+    "market_value": 649146.81,
+    "other_numbers": [
+     "222-00000-2"
+    ],
+    "parent_ref": null,
+    "ref": "A1",
+    "registration": "SMITH CHILDREN IRREVOCABLE TRUST",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   },
+   {
+    "account_name": "SMITH CHILDREN IRREVOCABLE TR BRKG",
+    "account_number": "111-00000-3",
+    "account_type": "brokerage",
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3"
+     },
+     {
+      "page": 7,
+      "quote": "Portfolio No: XXX-XX000-3"
+     },
+     {
+      "page": 7,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE"
+     },
+     {
+      "page": 9,
+      "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00"
+     }
+    ],
+    "holdings_summary": null,
+    "institution": "Goldman Sachs & Co. LLC",
+    "is_aggregate": false,
+    "market_value": 0.0,
+    "other_numbers": [
+     "XXX-XX000-3"
+    ],
+    "parent_ref": "A1",
+    "ref": "A2",
+    "registration": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   },
+   {
+    "account_name": "SMITH CHILDREN IRREVOCABLE TR",
+    "account_number": "333-00000-4",
+    "account_type": "trust_account",
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4"
+     },
+     {
+      "page": 11,
+      "quote": "Portfolio No: XXX-XX000-4"
+     },
+     {
+      "page": 11,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE"
+     },
+     {
+      "page": 13,
+      "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81"
+     }
+    ],
+    "holdings_summary": "Deposits: $1,514.15, GS TAX-ADVANTAGED GLOBAL EQUITY PORTFOLIO CLASS P: $647,632.58",
+    "institution": "Goldman Sachs & Co. LLC",
+    "is_aggregate": false,
+    "market_value": 649146.81,
+    "other_numbers": [
+     "XXX-XX000-4"
+    ],
+    "parent_ref": "A1",
+    "ref": "A3",
+    "registration": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   }
+  ],
+  "document": {
+   "document_date": null,
+   "document_type": "consolidated_statement",
+   "is_specimen_or_sample": false,
+   "issuer": "Goldman Sachs & Co. LLC",
+   "period_end": "2025-10-31",
+   "period_start": "2025-10-01",
+   "statement_identifiers": [],
+   "summary": "This document is a consolidated statement for the SMITH CHILDREN IRREVOCABLE TRUST, issued by Goldman Sachs & Co. LLC, covering the period from October 01, 2025 to October 31, 2025. It includes an investment summary, general information, US tax summary, asset strategy analysis, and statement details for multiple portfolios.",
+   "title": "SMITH CHILDREN IRREVOCABLE TRUST Investment Summary"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST"
+     },
+     {
+      "page": 2,
+      "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG"
+     },
+     {
+      "page": 2,
+      "quote": "SMITH CHILDREN IRREVOCABLE TR"
+     }
+    ],
+    "identifiers": [],
+    "kind": "trust",
+    "name": "SMITH CHILDREN IRREVOCABLE TRUST",
+    "name_variants": [
+     "SMITH CHILDREN IRREVOCABLE TR",
+     "SMITH CHILDREN IRREVOCABLE TR BRKG"
+    ],
+    "ref": "P1",
+    "role_in_document": "Account holder",
+    "suggested_existing_id": "trust:the-smith-children-irrevocable-trust",
+    "suggestion_reason": "Name and type match existing record."
+   },
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "3550 Peachtree Road. NE Suite 1000 Atlanta, GA 30326"
+       }
+      ],
+      "name": "address",
+      "value": "3550 Peachtree Road. NE Suite 1000 Atlanta, GA 30326"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Goldman Sachs & Co. LLC"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Goldman Sachs & Co. LLC",
+    "name_variants": [],
+    "ref": "P2",
+    "role_in_document": "Issuer, Custodian",
+    "suggested_existing_id": "institution:goldman-sachs-co-llc",
+    "suggestion_reason": "Name and type match existing record."
+   },
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "123 Sage Mountain RD Atlanta GA 31210"
+       }
+      ],
+      "name": "address",
+      "value": "123 Sage Mountain RD Atlanta GA 31210"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "JORDAN A. SMITH"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "JORDAN A. SMITH",
+    "name_variants": [],
+    "ref": "P3",
+    "role_in_document": "Trustee, Statement addressee",
+    "suggested_existing_id": "person:jordan-a-smith",
+    "suggestion_reason": "Name and address match existing record."
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "GOLDMAN SACHS BANK USA DEPOSIT (BDM528"
+     },
+     {
+      "page": 17,
+      "quote": "GOLDMAN SACHS BANK USA DEPOSIT (BOA)"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "GOLDMAN SACHS BANK USA",
+    "name_variants": [],
+    "ref": "P4",
+    "role_in_document": "Bank for deposits",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST Portfolio No: XXX-XX000-2"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Goldman Sachs & Co. LLC Portfolio No: XXX-XX000-2"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": "2014-12-19",
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "trustee_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3"
+     }
+    ],
+    "note": null,
+    "object_ref": "A2",
+    "predicate": "owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Goldman Sachs & Co. LLC Portfolio No: XXX-XX000-3"
+     }
+    ],
+    "note": null,
+    "object_ref": "A2",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": "2014-12-19",
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "trustee_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4"
+     }
+    ],
+    "note": null,
+    "object_ref": "A3",
+    "predicate": "owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Goldman Sachs & Co. LLC Portfolio No: XXX-XX000-4"
+     }
+    ],
+    "note": null,
+    "object_ref": "A3",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": "2014-12-19",
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "trustee_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "This is a bank deposit with Goldman Sachs Bank USA, member FDIC, reflected here for your convenience and is not cash held in your account(s)."
+     },
+     {
+      "page": 16,
+      "quote": "This may include cash held in your account and deposits held at Goldman Sachs Bank USA, member FDIC, reflected here for your convenience."
+     }
+    ],
+    "note": null,
+    "object_ref": "A3",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P4"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "6479a3b85b75a5342daa7c40ece5aa97ec02c93ddcb65a5ebc3fa2739827c2a9",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+   "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

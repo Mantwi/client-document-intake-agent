@@ -1,0 +1,10 @@
+ingested  GS Smith Children Irrev Trust.pdf  [doc-d279e45da59d]  45 change(s)
+ingested  GS Smith Stmt.pdf  [doc-7ab70391756c]  18 change(s)
+ingested  RJ John Smith Roth x0832.pdf  [doc-dde3ed4d2cd8]  37 change(s)
+ingested  RJ Smith JTWROS.pdf  [doc-4bdad674e760]  18 change(s)
+snapshot written to /home/ubuntu/fresh_run6_1794168473/state_after_batch_2.json
+
+real	1m13.552s
+user	1m31.956s
+sys	0m3.706s
+exit=0

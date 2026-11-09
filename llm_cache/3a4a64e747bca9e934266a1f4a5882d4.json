@@ -1,0 +1,124 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": "MAP Equity TO - Managed",
+    "account_number": "4T 19521 39",
+    "account_type": "brokerage",
+    "evidence": [
+     {
+      "page": 5,
+      "quote": "Account 4T 19521 39 MAP Equity TO - Managed"
+     },
+     {
+      "page": 5,
+      "quote": "Closing value on October 31 ($) 1,298,117.42"
+     },
+     {
+      "page": 7,
+      "quote": "Account name: John D Smith Ill Jane S Smith Friendly account name: MAP Equity TO Account number: 1T 19511 39"
+     }
+    ],
+    "holdings_summary": null,
+    "institution": "UBS Financial Services Inc.",
+    "is_aggregate": false,
+    "market_value": 1298117.42,
+    "other_numbers": [],
+    "parent_ref": "A1",
+    "ref": "R1",
+    "registration": "John D Smith Ill Jane S Smith JTWROS",
+    "suggested_existing_id": null,
+    "value_as_of": "2025-10-31",
+    "value_basis": "statement_valuation"
+   }
+  ],
+  "document": {
+   "document_date": "2025-10-31",
+   "document_type": "consolidated_statement",
+   "is_specimen_or_sample": false,
+   "issuer": "UBS Financial Services Inc.",
+   "period_end": "2025-10-31",
+   "period_start": null,
+   "statement_identifiers": [],
+   "summary": "This document is a consolidated statement from UBS Financial Services Inc. for the period ending October 2025, summarizing the portfolio of John D Smith III and Jane S Smith, JTWROS. It includes an overview of their assets, liabilities, and investment performance, along with detailed information for two accounts: MAP Equity TO and Alts-RMA.",
+   "title": "Summary of your UBS Portfolio"
+  },
+  "issues": [],
+  "parties": [],
+  "relationships": [
+   {
+    "basis": "inferred",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Account name: John D Smith Ill Jane S Smith Friendly account name: MAP Equity TO Account number: 1T 19511 39"
+     }
+    ],
+    "note": "Inferred from the account name and registration on page 7, which is the same as the consolidated account.",
+    "object_ref": "R1",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "inferred",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Account name: John D Smith Ill Jane S Smith Friendly account name: MAP Equity TO Account number: 1T 19511 39"
+     }
+    ],
+    "note": "Inferred from the account name and registration on page 7, which is the same as the consolidated account.",
+    "object_ref": "R1",
+    "predicate": "joint_owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "UBS Financial Services Inc. ACCESS October 2025"
+     }
+    ],
+    "note": null,
+    "object_ref": "R1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "87f15e3bf8361112fd02465b6ac4db406e9193cac737edd5f586f3a417974f87",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "4ba8b3773c21beaf011b517e7c66ccff8567505e633e119a271b76efa1b9a1c7",
+  "lineage": [
+   "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+   "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+   "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c",
+   "7ab70391756ce73adb39d6a0570d4f70a347d6b122882b89e768c6e15425a745",
+   "dde3ed4d2cd84f5653233fc27ab03f24cf9ab9253e22e182cd32f9f0ffe4400e",
+   "4bdad674e7608aa91e24558ebbef21470d0bc522c6df1debe007d5b2df78b8bb",
+   "511885623436b08b6dc1f0878d94e5c68f2a43e1b793b3c4c8baa895847fbc3c"
+  ],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": "750dc67db756befeea4c83980ad17543",
+  "pass": "recovery",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

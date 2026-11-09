@@ -1,0 +1,8 @@
+ingested  ComputerShare - Exxon.pdf  [doc-511885623436]  16 change(s)
+ingested  Smith UBS JTWROS.pdf  [doc-87f15e3bf836]  48 change(s)
+snapshot written to /home/ubuntu/fresh_run6_1794168473/state_after_batch_3.json
+
+real	0m50.697s
+user	0m56.706s
+sys	0m2.109s
+exit=0

@@ -1,0 +1,620 @@
+{
+ "extraction": {
+  "accounts": [
+   {
+    "account_name": null,
+    "account_number": "XXX-XX000-2",
+    "account_type": "custodial",
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust."
+     },
+     {
+      "page": 12,
+      "quote": "Total Initial Trust Property $231,010.00"
+     }
+    ],
+    "holdings_summary": "Cash: $10.00, Cash contribution: $45,000.00, 1,200 shares of common stock, Sage Mountain Holdings, Inc.: $186,000.00",
+    "institution": "Goldman Sachs & Co. LLC",
+    "is_aggregate": false,
+    "market_value": 231010.0,
+    "other_numbers": [],
+    "parent_ref": null,
+    "ref": "A1",
+    "registration": "Smith Children Irrevocable Trust",
+    "suggested_existing_id": null,
+    "value_as_of": "2019-04-12",
+    "value_basis": "initial_funding"
+   }
+  ],
+  "document": {
+   "document_date": "2019-04-12",
+   "document_type": "trust_agreement",
+   "is_specimen_or_sample": true,
+   "issuer": null,
+   "period_end": null,
+   "period_start": null,
+   "statement_identifiers": [],
+   "summary": "This document is an Irrevocable Trust Agreement for the Smith Children Irrevocable Trust, dated April 12, 2019. It names John D. Smith III and Jane S. Smith as Grantors, Jordan A. Smith as Trustee, and William D. Smith, Emmett P. Smith, and Elizabeth E. Smith as Beneficiaries. The trust is established under Georgia law and is intended to be a non-grantor trust for federal income tax purposes. Schedule A details the initial funding of the trust, including cash and shares of Sage Mountain Holdings, Inc., held in a custodial account with Goldman Sachs & Co. LLC.",
+   "title": "SMITH CHILDREN IRREVOCABLE TRUST AGREEMENT"
+  },
+  "issues": [],
+  "parties": [
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Dated April 12, 2019"
+       }
+      ],
+      "name": "trust_date",
+      "value": "2019-04-12"
+     },
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Situs / Governing Law: State of Georgia"
+       }
+      ],
+      "name": "governing_law",
+      "value": "State of Georgia"
+     },
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Type of Trust: Irrevocable; non-grantor for federal income tax purposes"
+       }
+      ],
+      "name": "trust_type",
+      "value": "Irrevocable"
+     },
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Type of Trust: Irrevocable; non-grantor for federal income tax purposes"
+       }
+      ],
+      "name": "tax_status",
+      "value": "non-grantor for federal income tax purposes"
+     },
+     {
+      "evidence": [
+       {
+        "page": 9,
+        "quote": "The initial situs of the Trust shall be Fulton County, Georgia."
+       }
+      ],
+      "name": "address",
+      "value": "Fulton County, Georgia"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "THE SMITH CHILDREN IRREVOCABLE TRUST"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Trust EIN: 58-6412093"
+       }
+      ],
+      "type": "ein",
+      "value": "58-6412093"
+     }
+    ],
+    "kind": "trust",
+    "name": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+    "name_variants": [
+     "SMITH CHILDREN IRREVOCABLE TRUST"
+    ],
+    "ref": "P1",
+    "role_in_document": "irrevocable trust",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "John D. Smith III and Jane S. Smith 1234 Sage Mountain Road, Atlanta, Georgia 30096"
+       }
+      ],
+      "name": "address",
+      "value": "1234 Sage Mountain Road, Atlanta, Georgia 30096"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Grantors: John D. Smith III and Jane S. Smith"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "John D. Smith III",
+    "name_variants": [],
+    "ref": "P2",
+    "role_in_document": "grantor",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "John D. Smith III and Jane S. Smith 1234 Sage Mountain Road, Atlanta, Georgia 30096"
+       }
+      ],
+      "name": "address",
+      "value": "1234 Sage Mountain Road, Atlanta, Georgia 30096"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Grantors: John D. Smith III and Jane S. Smith"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "Jane S. Smith",
+    "name_variants": [],
+    "ref": "P3",
+    "role_in_document": "grantor",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [
+     {
+      "evidence": [
+       {
+        "page": 1,
+        "quote": "Jordan A. Smith 123 Sage Mountain Road, Atlanta, Georgia 31210"
+       }
+      ],
+      "name": "address",
+      "value": "123 Sage Mountain Road, Atlanta, Georgia 31210"
+     }
+    ],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Trustee: Jordan A. Smith"
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "Jordan A. Smith",
+    "name_variants": [],
+    "ref": "P4",
+    "role_in_document": "trustee",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 2,
+        "quote": "WILLIAM D. SMITH, born June 3, 2004"
+       }
+      ],
+      "type": "date_of_birth",
+      "value": "2004-06-03"
+     }
+    ],
+    "kind": "person",
+    "name": "William D. Smith",
+    "name_variants": [],
+    "ref": "P5",
+    "role_in_document": "beneficiary",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 2,
+        "quote": "EMMETT P. SMITH, born November 19, 2006"
+       }
+      ],
+      "type": "date_of_birth",
+      "value": "2006-11-19"
+     }
+    ],
+    "kind": "person",
+    "name": "Emmett P. Smith",
+    "name_variants": [],
+    "ref": "P6",
+    "role_in_document": "beneficiary",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith"
+     }
+    ],
+    "identifiers": [
+     {
+      "evidence": [
+       {
+        "page": 2,
+        "quote": "ELIZABETH E. SMITH, born February 8, 2011"
+       }
+      ],
+      "type": "date_of_birth",
+      "value": "2011-02-08"
+     }
+    ],
+    "kind": "person",
+    "name": "Elizabeth E. Smith",
+    "name_variants": [],
+    "ref": "P7",
+    "role_in_document": "beneficiary",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Custodial account established with Goldman Sachs & Co. LLC"
+     }
+    ],
+    "identifiers": [],
+    "kind": "institution",
+    "name": "Goldman Sachs & Co. LLC",
+    "name_variants": [],
+    "ref": "P8",
+    "role_in_document": "custodian",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   },
+   {
+    "attributes": [],
+    "evidence": [
+     {
+      "page": 6,
+      "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee."
+     }
+    ],
+    "identifiers": [],
+    "kind": "person",
+    "name": "MARGARET E. CALDWELL",
+    "name_variants": [],
+    "ref": "P9",
+    "role_in_document": "successor trustee",
+    "suggested_existing_id": null,
+    "suggestion_reason": null
+   }
+  ],
+  "relationships": [
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Grantors: John D. Smith III and Jane S. Smith"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "grantor_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Grantors: John D. Smith III and Jane S. Smith"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "grantor_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Trustee: Jordan A. Smith"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "trustee_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P4"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "beneficiary_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P5"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "beneficiary_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P6"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 1,
+      "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith"
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "beneficiary_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P7"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Custodial account established with Goldman Sachs & Co. LLC"
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "custodian_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P8"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "in the name of the Smith Children Irrevocable Trust."
+     }
+    ],
+    "note": null,
+    "object_ref": "A1",
+    "predicate": "owner_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P1"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 6,
+      "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee."
+     }
+    ],
+    "note": null,
+    "object_ref": "P1",
+    "predicate": "successor_trustee_of",
+    "share_percent": null,
+    "standing": "contingent",
+    "subject_ref": "P9"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "JOHN D. SMITH III and JANE S. SMITH, husband and wife"
+     }
+    ],
+    "note": null,
+    "object_ref": "P3",
+    "predicate": "spouse_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "JOHN D. SMITH III and JANE S. SMITH, husband and wife"
+     }
+    ],
+    "note": null,
+    "object_ref": "P2",
+    "predicate": "spouse_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH"
+     }
+    ],
+    "note": null,
+    "object_ref": "P5",
+    "predicate": "parent_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH"
+     }
+    ],
+    "note": null,
+    "object_ref": "P5",
+    "predicate": "parent_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH"
+     }
+    ],
+    "note": null,
+    "object_ref": "P6",
+    "predicate": "parent_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH"
+     }
+    ],
+    "note": null,
+    "object_ref": "P6",
+    "predicate": "parent_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH, born November 19, 2006; and ELIZABETH E. SMITH"
+     }
+    ],
+    "note": null,
+    "object_ref": "P7",
+    "predicate": "parent_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P2"
+   },
+   {
+    "basis": "explicit",
+    "effective_date": null,
+    "evidence": [
+     {
+      "page": 2,
+      "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH, born November 19, 2006; and ELIZABETH E. SMITH"
+     }
+    ],
+    "note": null,
+    "object_ref": "P7",
+    "predicate": "parent_of",
+    "share_percent": null,
+    "standing": "current",
+    "subject_ref": "P3"
+   }
+  ]
+ },
+ "identity": {
+  "doc_sha256": "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+  "environment": {
+   "platform": "linux",
+   "pymupdf": "1.28.2",
+   "tesseract": "4.1.1"
+  },
+  "format": 2,
+  "input_digest": "b0057fa930412c88aa80cc898cf2e33c9d97239c8d8fae9124ce84c1a693693f",
+  "lineage": [],
+  "model": "google/gemini-2.5-flash",
+  "parent_key": null,
+  "pass": "extract",
+  "prompt": "24b0ab12ba8126ac",
+  "schema": "f7bab5758508088b"
+ },
+ "model": "google/gemini-2.5-flash"
+}

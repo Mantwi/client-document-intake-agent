@@ -1,0 +1,3573 @@
+{
+  "schema_version": 1,
+  "entities": {
+    "institution:goldman-sachs-co-llc": {
+      "id": "institution:goldman-sachs-co-llc",
+      "kind": "institution",
+      "display_name": "Goldman Sachs & Co. LLC",
+      "names": [
+        {
+          "value": "Goldman Sachs & Co. LLC",
+          "normalized": "GOLDMAN SACHS",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Custodial account established with Goldman Sachs & Co. LLC",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Total Initial Trust Property $231,010.00",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "Goldman Sachs & Co. LLC",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "Portfolio No: XXX-XX000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 9,
+              "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 11,
+              "quote": "Portfolio No: XXX-XX000-4",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 11,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 13,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+              "method": "ocr"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "Goldman Sachs & Co. LLC",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "Portfolio No: XXX-XX000-5",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "SMITH INVESTMENT COMPANY, LP",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 3,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 1.546,942.84",
+              "method": "ocr"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Total Initial Trust Property $231,010.00",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 1,
+          "quote": "Goldman Sachs & Co. LLC",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "Portfolio No: XXX-XX000-3",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 9,
+          "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 11,
+          "quote": "Portfolio No: XXX-XX000-4",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 11,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 13,
+          "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+          "method": "ocr"
+        },
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "Goldman Sachs & Co. LLC",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "Portfolio No: XXX-XX000-5",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "SMITH INVESTMENT COMPANY, LP",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 3,
+          "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 1.546,942.84",
+          "method": "ocr"
+        }
+      ]
+    },
+    "trust:the-smith-children-irrevocable-trust": {
+      "id": "trust:the-smith-children-irrevocable-trust",
+      "kind": "trust",
+      "display_name": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+      "names": [
+        {
+          "value": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+          "normalized": "SMITH CHILDREN IRREVOCABLE TRUST",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "SMITH CHILDREN IRREVOCABLE TR BRKG",
+          "normalized": "SMITH CHILDREN IRREVOCABLE TRUST BRKG",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "ein": [
+          {
+            "value": "58-6412093",
+            "normalized": "586412093",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Trust EIN: 58-6412093",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {
+        "trust_date": [
+          {
+            "value": "2019-04-12",
+            "normalized": "2019-04-12",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Dated April 12, 2019",
+                "method": "native_text"
+              }
+            ]
+          },
+          {
+            "value": "OTO 12/19/2014",
+            "normalized": "2014-12-19",
+            "sources": [
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 2,
+                "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 7,
+                "quote": "Portfolio No: XXX-XX000-3",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 7,
+                "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 9,
+                "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 2,
+                "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 11,
+                "quote": "Portfolio No: XXX-XX000-4",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 11,
+                "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 13,
+                "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+                "method": "ocr"
+              }
+            ]
+          }
+        ],
+        "governing_law": [
+          {
+            "value": "State of Georgia",
+            "normalized": "STATE OF GEORGIA",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Situs / Governing Law: State of Georgia",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "trust_type": [
+          {
+            "value": "Irrevocable",
+            "normalized": "IRREVOCABLE",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Type of Trust: Irrevocable; non-grantor for federal income tax purposes",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "tax_status": [
+          {
+            "value": "non-grantor for federal income tax purposes",
+            "normalized": "NON-GRANTOR FOR FEDERAL INCOME TAX PURPOSES",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Type of Trust: Irrevocable; non-grantor for federal income tax purposes",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "address": [
+          {
+            "value": "Fulton County, Georgia",
+            "normalized": "FULTON COUNTY GA",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 9,
+                "quote": "The initial situs of the Trust shall be Fulton County, Georgia.",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "mention": "SMITH CHILDREN IRREVOCABLE TRUST",
+          "score": 3.5,
+          "reasons": [
+            "normalized name match",
+            "shared related records (account:goldman-sachs-xxxxx0002, person:jordan-a-smith)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "THE SMITH CHILDREN IRREVOCABLE TRUST",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 1,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:john-d-smith-iii": {
+      "id": "person:john-d-smith-iii",
+      "kind": "person",
+      "display_name": "John D. Smith III",
+      "names": [
+        {
+          "value": "John D. Smith III",
+          "normalized": "JOHN D SMITH III",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Grantors: John D. Smith III and Jane S. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "Your first name and middle initial Last name\nJOHN D SMITH III",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 1,
+              "quote": "JOHN D SMITH III",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "JOHN D MITH IIT",
+          "normalized": "JOHN D IIT",
+          "sources": [
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "Your first name and middle initial Last name\nJOHN D SMITH III",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "Smith III, John",
+          "normalized": "JOHN SMITH III",
+          "sources": [
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 1,
+              "quote": "JOHN D SMITH III",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "JOHN D.SMITH",
+          "normalized": "JOHN D SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "ssn_last4": [
+          {
+            "value": "***-**-5555",
+            "normalized": "5555",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "Your social security number\n333 44 5555",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {
+        "address": [
+          {
+            "value": "1234 Sage Mountain Road, Atlanta, Georgia 30096",
+            "normalized": "1234 SAGE MOUNTAIN RD ATLANTA GA 30096",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "John D. Smith III and Jane S. Smith 1234 Sage Mountain Road, Atlanta, Georgia 30096",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "Home address (number and street). If you have a P.O. box, see instructions.\n1234 SAGE MOUNTAIN RD\nCity, town, or post office. If you have a foreign address, also complete spaces below. State ZIP code\nATLANTA GA 30096",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-dde3ed4d2cd8",
+                "page": 1,
+                "quote": "JOHN D SMITH III 1234 SAGE MOUNTAIN RD ATLANTA GA 30096",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "JOHN D SMITH III",
+          "score": 4.5,
+          "reasons": [
+            "exact name match",
+            "address match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith)",
+            "model suggested this match"
+          ]
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "mention": "JOHN D SMITH III",
+          "score": 4.5,
+          "reasons": [
+            "exact name match",
+            "address match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith)",
+            "model suggested this match"
+          ]
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "mention": "JOHN D.SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:jane-s-smith)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "Your first name and middle initial Last name\nJOHN D SMITH III",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "JOHN D SMITH III",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:jane-s-smith": {
+      "id": "person:jane-s-smith",
+      "kind": "person",
+      "display_name": "Jane S. Smith",
+      "names": [
+        {
+          "value": "Jane S. Smith",
+          "normalized": "JANE S SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Grantors: John D. Smith III and Jane S. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "If joint return, spouse's first name and middle initial Last name\nJANE S SMITH",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 2,
+              "quote": "Primary Beneficiaries: Jane S Smith (100.00%)",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "JANE S MITH",
+          "normalized": "JANE S MITH",
+          "sources": [
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "If joint return, spouse's first name and middle initial Last name\nJANE S SMITH",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "ssn_last4": [
+          {
+            "value": "***-**-9999",
+            "normalized": "9999",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "Spouse's social security number\n777 88 9999",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {
+        "address": [
+          {
+            "value": "1234 Sage Mountain Road, Atlanta, Georgia 30096",
+            "normalized": "1234 SAGE MOUNTAIN RD ATLANTA GA 30096",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "John D. Smith III and Jane S. Smith 1234 Sage Mountain Road, Atlanta, Georgia 30096",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "JANE S SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "mention": "Jane S Smith",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "mention": "JANE S. SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "If joint return, spouse's first name and middle initial Last name\nJANE S SMITH",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Primary Beneficiaries: Jane S Smith (100.00%)",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:jordan-a-smith": {
+      "id": "person:jordan-a-smith",
+      "kind": "person",
+      "display_name": "Jordan A. Smith",
+      "names": [
+        {
+          "value": "Jordan A. Smith",
+          "normalized": "JORDAN A SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Trustee: Jordan A. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "JORDAN A. SMITH",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {
+        "address": [
+          {
+            "value": "123 Sage Mountain Road, Atlanta, Georgia 31210",
+            "normalized": "123 SAGE MOUNTAIN RD ATLANTA GA 31210",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 1,
+                "quote": "Jordan A. Smith 123 Sage Mountain Road, Atlanta, Georgia 31210",
+                "method": "native_text"
+              },
+              {
+                "doc_id": "doc-d279e45da59d",
+                "page": 1,
+                "quote": "123 Sage Mountain RD Atlanta GA 31210",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "mention": "JORDAN A. SMITH",
+          "score": 4.5,
+          "reasons": [
+            "exact name match",
+            "address match",
+            "shared related records (account:goldman-sachs-xxxxx0002, trust:the-smith-children-irrevocable-trust)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Trustee: Jordan A. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 1,
+          "quote": "JORDAN A. SMITH",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:william-d-smith": {
+      "id": "person:william-d-smith",
+      "kind": "person",
+      "display_name": "William D. Smith",
+      "names": [
+        {
+          "value": "William D. Smith",
+          "normalized": "WILLIAM D SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "(1) First name Last name\nWILLIAM D SMITH",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 2,
+              "quote": "Contingent Beneficiaries: William D Smith (33.34%)",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "date_of_birth": [
+          {
+            "value": "2004-06-03",
+            "normalized": "2004-06-03",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 2,
+                "quote": "WILLIAM D. SMITH, born June 3, 2004",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "ssn_last4": [
+          {
+            "value": "***-**-1111",
+            "normalized": "1111",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "(2) Social security number\n111-11-1111",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {},
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "WILLIAM D SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith)",
+            "model suggested this match"
+          ]
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "mention": "William D Smith",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:emmett-p-smith, person:jane-s-smith)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(1) First name Last name\nWILLIAM D SMITH",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Contingent Beneficiaries: William D Smith (33.34%)",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:emmett-p-smith": {
+      "id": "person:emmett-p-smith",
+      "kind": "person",
+      "display_name": "Emmett P. Smith",
+      "names": [
+        {
+          "value": "Emmett P. Smith",
+          "normalized": "EMMETT P SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "(1) First name Last name\nEMMETT P SMITH",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 2,
+              "quote": "Contingent Beneficiaries: Emmett P Smith (33.33%)",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "date_of_birth": [
+          {
+            "value": "2006-11-19",
+            "normalized": "2006-11-19",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 2,
+                "quote": "EMMETT P. SMITH, born November 19, 2006",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "ssn_last4": [
+          {
+            "value": "***-**-2222",
+            "normalized": "2222",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "(2) Social security number\n222-22-2222",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {},
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "EMMETT P SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:jane-s-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "mention": "Emmett P Smith",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:elizabeth-e-smith, person:jane-s-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(1) First name Last name\nEMMETT P SMITH",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Contingent Beneficiaries: Emmett P Smith (33.33%)",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:elizabeth-e-smith": {
+      "id": "person:elizabeth-e-smith",
+      "kind": "person",
+      "display_name": "Elizabeth E. Smith",
+      "names": [
+        {
+          "value": "Elizabeth E. Smith",
+          "normalized": "ELIZABETH E SMITH",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7986075d0b1b",
+              "page": 1,
+              "quote": "(1) First name Last name\nELIZABETH E SMITH",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 2,
+              "quote": "Contingent Beneficiaries: Elizabeth E Smith (33.33%)",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {
+        "date_of_birth": [
+          {
+            "value": "2011-02-08",
+            "normalized": "2011-02-08",
+            "sources": [
+              {
+                "doc_id": "doc-190a29a763b9",
+                "page": 2,
+                "quote": "ELIZABETH E. SMITH, born February 8, 2011",
+                "method": "native_text"
+              }
+            ]
+          }
+        ],
+        "ssn_last4": [
+          {
+            "value": "***-**-3333",
+            "normalized": "3333",
+            "sources": [
+              {
+                "doc_id": "doc-7986075d0b1b",
+                "page": 1,
+                "quote": "(2) Social security number\n333-333-3333",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "attributes": {},
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "mention": "ELIZABETH E SMITH",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:emmett-p-smith, person:jane-s-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "mention": "Elizabeth E Smith",
+          "score": 3.5,
+          "reasons": [
+            "exact name match",
+            "shared related records (person:emmett-p-smith, person:jane-s-smith, person:john-d-smith-iii)",
+            "model suggested this match"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(1) First name Last name\nELIZABETH E SMITH",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Contingent Beneficiaries: Elizabeth E Smith (33.33%)",
+          "method": "native_text"
+        }
+      ]
+    },
+    "person:margaret-e-caldwell": {
+      "id": "person:margaret-e-caldwell",
+      "kind": "person",
+      "display_name": "Margaret E. Caldwell",
+      "names": [
+        {
+          "value": "MARGARET E. CALDWELL",
+          "normalized": "MARGARET E CALDWELL",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 6,
+              "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee.",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 6,
+          "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee.",
+          "method": "native_text"
+        }
+      ]
+    },
+    "institution:goldman-sachs-bank-usa": {
+      "id": "institution:goldman-sachs-bank-usa",
+      "kind": "institution",
+      "display_name": "GOLDMAN SACHS BANK USA",
+      "names": [
+        {
+          "value": "GOLDMAN SACHS BANK USA",
+          "normalized": "GOLDMAN SACHS BANK USA",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 15,
+              "quote": "GOLDMAN SACHS BANK USA DEPOSIT (BDM528",
+              "method": "ocr"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 17,
+              "quote": "GOLDMAN SACHS BANK USA DEPOSIT (BOA)",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 15,
+          "quote": "GOLDMAN SACHS BANK USA DEPOSIT (BDM528",
+          "method": "ocr"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 17,
+          "quote": "GOLDMAN SACHS BANK USA DEPOSIT (BOA)",
+          "method": "native_text"
+        }
+      ]
+    },
+    "company:smith-investment-company-lp": {
+      "id": "company:smith-investment-company-lp",
+      "kind": "company",
+      "display_name": "SMITH INVESTMENT COMPANY, LP",
+      "names": [
+        {
+          "value": "SMITH INVESTMENT COMPANY, LP",
+          "normalized": "SMITH INVESTMENT COMPANY LP",
+          "sources": [
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "SMITH INVESTMENT COMPANY, LP",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "SMITH INVESTMENT COMPANY",
+          "normalized": "SMITH INVESTMENT COMPANY",
+          "sources": [
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "SMITH INVESTMENT COMPANY, LP",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {
+        "address": [
+          {
+            "value": "123 MADISON ST, SUITE 001 ATLANTA GA 30098",
+            "normalized": "123 MADISON ST STE 001 ATLANTA GA 30098",
+            "sources": [
+              {
+                "doc_id": "doc-7ab70391756c",
+                "page": 1,
+                "quote": "SMITH INVESTMENT COMPANY, LP 123 MADISON ST, SUITE 001 ATLANTA GA 30098",
+                "method": "native_text"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "SMITH INVESTMENT COMPANY, LP",
+          "method": "native_text"
+        }
+      ]
+    },
+    "institution:rj-trust-co-nh-custodian": {
+      "id": "institution:rj-trust-co-nh-custodian",
+      "kind": "institution",
+      "display_name": "RJ Trust Co NH - Custodian",
+      "names": [
+        {
+          "value": "RJ Trust Co NH - Custodian",
+          "normalized": "RJ TRUST NH",
+          "sources": [
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 1,
+              "quote": "RJ Trust Co NH-Custodian",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "RJ Trust Co NH-Custodian",
+          "method": "native_text"
+        }
+      ]
+    },
+    "institution:raymond-james-associates-inc": {
+      "id": "institution:raymond-james-associates-inc",
+      "kind": "institution",
+      "display_name": "Raymond James & Associates, Inc.",
+      "names": [
+        {
+          "value": "Raymond James & Associates, Inc.",
+          "normalized": "RAYMOND JAMES",
+          "sources": [
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 1,
+              "quote": "Sub-custody-Raymond James & Associates, Inc., Member NYSE/SIPC",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 1,
+              "quote": "Account # 000L0001 JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001 Brokerage Value This Statement $102,970.81",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "Account carried by Raymond James & Associates Inc.",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 4,
+              "quote": "Raymond James & Associates, Inc. (RJA), member New York Stock Exchange/SIPC. For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian) and RJA is sub-custodian. RJA is registered with the Securities and Exchang",
+              "method": "ocr"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "Account # 12345678",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678 Brokerage Value This Statement $1,320,729.81",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "Cash & Cash Alternatives Raymond James Bank Deposit Program 0.12% - Selected Sweep Option",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "JPMORGAN 100% US TREASURY SEC MMKT FD CAPITAL CL M/M (CJTXX)",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "SOUTHERNSUN SMALL CAP FUND CL I N/L (SSSIX)",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "SOUTHERNSUN U.S. EQUITY FUND CL I N/L (SSEIX)",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "Portfolio Total $1,320,729.81",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "Sub-custody-Raymond James & Associates, Inc., Member NYSE/SIPC",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "Account # 000L0001 JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001 Brokerage Value This Statement $102,970.81",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "Account carried by Raymond James & Associates Inc.",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 4,
+          "quote": "Raymond James & Associates, Inc. (RJA), member New York Stock Exchange/SIPC. For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian) and RJA is sub-custodian. RJA is registered with the Securities and Exchang",
+          "method": "ocr"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "Account # 12345678",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678 Brokerage Value This Statement $1,320,729.81",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "Cash & Cash Alternatives Raymond James Bank Deposit Program 0.12% - Selected Sweep Option",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "JPMORGAN 100% US TREASURY SEC MMKT FD CAPITAL CL M/M (CJTXX)",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "SOUTHERNSUN SMALL CAP FUND CL I N/L (SSSIX)",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "SOUTHERNSUN U.S. EQUITY FUND CL I N/L (SSEIX)",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "Portfolio Total $1,320,729.81",
+          "method": "native_text"
+        }
+      ]
+    },
+    "institution:raymond-james-bank": {
+      "id": "institution:raymond-james-bank",
+      "kind": "institution",
+      "display_name": "Raymond James Bank",
+      "names": [
+        {
+          "value": "Raymond James Bank",
+          "normalized": "RAYMOND JAMES BANK",
+          "sources": [
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 2,
+              "quote": "Raymond James Bank Deposit Program",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "identifiers": {},
+      "attributes": {},
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Raymond James Bank Deposit Program",
+          "method": "native_text"
+        }
+      ]
+    }
+  },
+  "accounts": {
+    "account:goldman-sachs-xxxxx0002": {
+      "id": "account:goldman-sachs-xxxxx0002",
+      "kind": "portfolio",
+      "institution_id": "institution:goldman-sachs-co-llc",
+      "account_number": "XXX-XX000-2",
+      "number_aliases": [
+        {
+          "value": "222-00000-2",
+          "normalized": "222000002",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "Portfolio No: XXX-XX000-2",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "PORTFOLIO NUMBER : 222-00000-2",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 3,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+              "method": "ocr"
+            }
+          ]
+        }
+      ],
+      "account_type": "custodial",
+      "account_name": "SMITH CHILDREN IRREVOCABLE TRUST",
+      "registrations": [
+        {
+          "value": "Smith Children Irrevocable Trust",
+          "normalized": "SMITH CHILDREN IRREVOCABLE TRUST",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 12,
+              "quote": "Total Initial Trust Property $231,010.00",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "Portfolio No: XXX-XX000-2",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 1,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "PORTFOLIO NUMBER : 222-00000-2",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 3,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+              "method": "ocr"
+            }
+          ]
+        }
+      ],
+      "is_aggregate": true,
+      "parent_id": null,
+      "balances": [
+        {
+          "value": 231010.0,
+          "as_of": "2019-04-12",
+          "kind": "initial_funding",
+          "source": {
+            "doc_id": "doc-190a29a763b9",
+            "page": 12,
+            "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+            "method": "native_text"
+          }
+        },
+        {
+          "value": 649146.81,
+          "as_of": "2025-10-31",
+          "kind": "statement_valuation",
+          "source": {
+            "doc_id": "doc-d279e45da59d",
+            "page": 1,
+            "quote": "Portfolio No: XXX-XX000-2",
+            "method": "native_text"
+          }
+        }
+      ],
+      "holdings_summary": "Cash, Deposits & Money Market Funds: 0.23%, Public Equity (Global Equity): 99.77%",
+      "status": "active",
+      "match_history": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "mention": "Goldman Sachs & Co. LLC account 222-00000-2",
+          "score": 4.0,
+          "reasons": [
+            "masked number 222-00000-2 compatible with XXX-XX000-2",
+            "identical masked number XXX-XX000-2 (masked numbers alone are insufficient)",
+            "same owner of record",
+            "same registration title"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC, Portfolio No. XXX-XX000-2, in the name of the Smith Children Irrevocable Trust.",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Total Initial Trust Property $231,010.00",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 1,
+          "quote": "Portfolio No: XXX-XX000-2",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 1,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "PORTFOLIO NUMBER : 222-00000-2",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 3,
+          "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+          "method": "ocr"
+        }
+      ]
+    },
+    "account:goldman-sachs-111000003": {
+      "id": "account:goldman-sachs-111000003",
+      "kind": "account",
+      "institution_id": "institution:goldman-sachs-co-llc",
+      "account_number": "111-00000-3",
+      "number_aliases": [
+        {
+          "value": "XXX-XX000-3",
+          "normalized": "XXXXX0003",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "Portfolio No: XXX-XX000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 9,
+              "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "account_type": "brokerage",
+      "account_name": "SMITH CHILDREN IRREVOCABLE TR BRKG",
+      "registrations": [
+        {
+          "value": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "normalized": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "Portfolio No: XXX-XX000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 9,
+              "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "is_aggregate": false,
+      "parent_id": "account:goldman-sachs-xxxxx0002",
+      "balances": [
+        {
+          "value": 0.0,
+          "as_of": "2025-10-31",
+          "kind": "statement_valuation",
+          "source": {
+            "doc_id": "doc-d279e45da59d",
+            "page": 2,
+            "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+            "method": "native_text"
+          }
+        }
+      ],
+      "holdings_summary": null,
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "Portfolio No: XXX-XX000-3",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 9,
+          "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+          "method": "native_text"
+        }
+      ]
+    },
+    "account:goldman-sachs-333000004": {
+      "id": "account:goldman-sachs-333000004",
+      "kind": "account",
+      "institution_id": "institution:goldman-sachs-co-llc",
+      "account_number": "333-00000-4",
+      "number_aliases": [
+        {
+          "value": "XXX-XX000-4",
+          "normalized": "XXXXX0004",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 11,
+              "quote": "Portfolio No: XXX-XX000-4",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 11,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 13,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+              "method": "ocr"
+            }
+          ]
+        }
+      ],
+      "account_type": "trust_account",
+      "account_name": "SMITH CHILDREN IRREVOCABLE TR",
+      "registrations": [
+        {
+          "value": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "normalized": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 11,
+              "quote": "Portfolio No: XXX-XX000-4",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 11,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 13,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+              "method": "ocr"
+            }
+          ]
+        }
+      ],
+      "is_aggregate": false,
+      "parent_id": "account:goldman-sachs-xxxxx0002",
+      "balances": [
+        {
+          "value": 649146.81,
+          "as_of": "2025-10-31",
+          "kind": "statement_valuation",
+          "source": {
+            "doc_id": "doc-d279e45da59d",
+            "page": 2,
+            "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+            "method": "native_text"
+          }
+        }
+      ],
+      "holdings_summary": "Deposits: $1,514.15, GS TAX-ADVANTAGED GLOBAL EQUITY PORTFOLIO CLASS P: $647,632.58",
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 11,
+          "quote": "Portfolio No: XXX-XX000-4",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 11,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 13,
+          "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 (INCLUDING ESTIMATED ACCRUALS) 649,146.81",
+          "method": "ocr"
+        }
+      ]
+    },
+    "account:goldman-sachs-555000005": {
+      "id": "account:goldman-sachs-555000005",
+      "kind": "portfolio",
+      "institution_id": "institution:goldman-sachs-co-llc",
+      "account_number": "555-00000-5",
+      "number_aliases": [
+        {
+          "value": "XXX-XX000-5",
+          "normalized": "XXXXX0005",
+          "sources": [
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "Portfolio No: XXX-XX000-5",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "SMITH INVESTMENT COMPANY, LP",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 3,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 1.546,942.84",
+              "method": "ocr"
+            }
+          ]
+        }
+      ],
+      "account_type": "consolidated_portfolio",
+      "account_name": "SMITH INVESTMENT COMPANY",
+      "registrations": [
+        {
+          "value": "SMITH INVESTMENT COMPANY, LP",
+          "normalized": "SMITH INVESTMENT COMPANY, LP",
+          "sources": [
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "Portfolio No: XXX-XX000-5",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 1,
+              "quote": "SMITH INVESTMENT COMPANY, LP",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-7ab70391756c",
+              "page": 3,
+              "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 1.546,942.84",
+              "method": "ocr"
+            }
+          ]
+        }
+      ],
+      "is_aggregate": true,
+      "parent_id": null,
+      "balances": [
+        {
+          "value": 1546942.84,
+          "as_of": "2025-10-31",
+          "kind": "statement_valuation",
+          "source": {
+            "doc_id": "doc-7ab70391756c",
+            "page": 1,
+            "quote": "Portfolio No: XXX-XX000-5",
+            "method": "native_text"
+          }
+        }
+      ],
+      "holdings_summary": "Includes Deposits & Money Market Funds and Global Equity.",
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "Portfolio No: XXX-XX000-5",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "SMITH INVESTMENT COMPANY, LP",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 3,
+          "quote": "MARKET VALUE AS OF OCTOBER 31, 2025 1.546,942.84",
+          "method": "ocr"
+        }
+      ]
+    },
+    "account:raymond-james-000l0001": {
+      "id": "account:raymond-james-000l0001",
+      "kind": "account",
+      "institution_id": "institution:raymond-james-associates-inc",
+      "account_number": "000L0001",
+      "number_aliases": [],
+      "account_type": "roth_ira",
+      "account_name": "Smith III, John-Roth IRA Account Summary",
+      "registrations": [
+        {
+          "value": "JOHN D SMITH III",
+          "normalized": "JOHN D SMITH III",
+          "sources": [
+            {
+              "doc_id": "doc-dde3ed4d2cd8",
+              "page": 1,
+              "quote": "Account # 000L0001 JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001 Brokerage Value This Statement $102,970.81",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "is_aggregate": false,
+      "parent_id": null,
+      "balances": [
+        {
+          "value": 102970.81,
+          "as_of": "2025-09-30",
+          "kind": "statement_valuation",
+          "source": {
+            "doc_id": "doc-dde3ed4d2cd8",
+            "page": 1,
+            "quote": "Account # 000L0001 JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001 Brokerage Value This Statement $102,970.81",
+            "method": "native_text"
+          }
+        }
+      ],
+      "holdings_summary": "Cash & Cash Alternatives: Raymond James Bank Deposit Program; Equities: BOOT BARN HLDGS INCORPORATED (BOOT), DARLING INGREDIENTS INCORPORATED (DAR), EXTREME NETWORKS (EXTR)",
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "Account # 000L0001 JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001 Brokerage Value This Statement $102,970.81",
+          "method": "native_text"
+        }
+      ]
+    },
+    "account:raymond-james-12345678": {
+      "id": "account:raymond-james-12345678",
+      "kind": "account",
+      "institution_id": "institution:raymond-james-associates-inc",
+      "account_number": "12345678",
+      "number_aliases": [],
+      "account_type": "joint_brokerage",
+      "account_name": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary-",
+      "registrations": [
+        {
+          "value": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "normalized": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "sources": [
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "Account # 12345678",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 1,
+              "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678 Brokerage Value This Statement $1,320,729.81",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "Cash & Cash Alternatives Raymond James Bank Deposit Program 0.12% - Selected Sweep Option",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "JPMORGAN 100% US TREASURY SEC MMKT FD CAPITAL CL M/M (CJTXX)",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "SOUTHERNSUN SMALL CAP FUND CL I N/L (SSSIX)",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "SOUTHERNSUN U.S. EQUITY FUND CL I N/L (SSEIX)",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-4bdad674e760",
+              "page": 2,
+              "quote": "Portfolio Total $1,320,729.81",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "is_aggregate": false,
+      "parent_id": null,
+      "balances": [
+        {
+          "value": 1320729.81,
+          "as_of": "2025-10-31",
+          "kind": "statement_valuation",
+          "source": {
+            "doc_id": "doc-4bdad674e760",
+            "page": 1,
+            "quote": "Account # 12345678",
+            "method": "native_text"
+          }
+        }
+      ],
+      "holdings_summary": "Cash & Cash Alternatives (Raymond James Bank Deposit Program, JPMORGAN 100% US TREASURY SEC MMKT FD CAPITAL CL M/M (CJTXX)), Mutual Funds (SOUTHERNSUN SMALL CAP FUND CL I N/L (SSSIX), SOUTHERNSUN U.S. EQUITY FUND CL I N/L (SSEIX))",
+      "status": "active",
+      "match_history": [],
+      "sources": [
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "Account # 12345678",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "SMITH III, JOHN D. & SMITH ,JANE S. -JT Account Summary- #12345678 Brokerage Value This Statement $1,320,729.81",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "Cash & Cash Alternatives Raymond James Bank Deposit Program 0.12% - Selected Sweep Option",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "JPMORGAN 100% US TREASURY SEC MMKT FD CAPITAL CL M/M (CJTXX)",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "SOUTHERNSUN SMALL CAP FUND CL I N/L (SSSIX)",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "SOUTHERNSUN U.S. EQUITY FUND CL I N/L (SSEIX)",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 2,
+          "quote": "Portfolio Total $1,320,729.81",
+          "method": "native_text"
+        }
+      ]
+    }
+  },
+  "relationships": {
+    "grantor_of:person:john-d-smith-iii->trust:the-smith-children-irrevocable-trust": {
+      "id": "grantor_of:person:john-d-smith-iii->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "grantor_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "grantor_of:person:jane-s-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "grantor_of:person:jane-s-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "grantor_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Grantors: John D. Smith III and Jane S. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:jordan-a-smith",
+      "predicate": "trustee_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": "2014-12-19",
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Trustee: Jordan A. Smith",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 11,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "beneficiary_of:person:william-d-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "beneficiary_of:person:william-d-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:william-d-smith",
+      "predicate": "beneficiary_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "beneficiary_of:person:emmett-p-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "beneficiary_of:person:emmett-p-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:emmett-p-smith",
+      "predicate": "beneficiary_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "beneficiary_of:person:elizabeth-e-smith->trust:the-smith-children-irrevocable-trust": {
+      "id": "beneficiary_of:person:elizabeth-e-smith->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:elizabeth-e-smith",
+      "predicate": "beneficiary_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Beneficiaries: William D. Smith, Emmett P. Smith, Elizabeth E. Smith",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-xxxxx0002": {
+      "id": "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-xxxxx0002",
+      "subject_id": "institution:goldman-sachs-co-llc",
+      "predicate": "custodian_of",
+      "object_id": "account:goldman-sachs-xxxxx0002",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "Custodial account established with Goldman Sachs & Co. LLC",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 1,
+          "quote": "Goldman Sachs & Co. LLC Portfolio No: XXX-XX000-2",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-xxxxx0002": {
+      "id": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-xxxxx0002",
+      "subject_id": "trust:the-smith-children-irrevocable-trust",
+      "predicate": "owner_of",
+      "object_id": "account:goldman-sachs-xxxxx0002",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 12,
+          "quote": "in the name of the Smith Children Irrevocable Trust.",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 1,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST Portfolio No: XXX-XX000-2",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust": {
+      "id": "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust",
+      "subject_id": "person:margaret-e-caldwell",
+      "predicate": "successor_trustee_of",
+      "object_id": "trust:the-smith-children-irrevocable-trust",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "contingent",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 6,
+          "quote": "If JORDAN A. SMITH is unable or unwilling to serve or to continue to serve as Trustee, then MARGARET E. CALDWELL shall serve as successor Trustee.",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "spouse_of:person:jane-s-smith->person:john-d-smith-iii": {
+      "id": "spouse_of:person:jane-s-smith->person:john-d-smith-iii",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "spouse_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "JOHN D. SMITH III and JANE S. SMITH, husband and wife",
+          "method": "native_text"
+        }
+      ],
+      "notes": [
+        "Filing status 'Married filing jointly' implies spouse relationship, and both names are listed as taxpayer and spouse on the return header. The document also explicitly states 'If joint return, spouse's first name and middle initial'. The OCR text for the spouse's name is 'JANE S MITH' but the image clearly shows 'JANE S SMITH'. OCR for the taxpayer's name is 'JOHN D MITH IIT' but the image clearly shows 'JOHN D SMITH III'"
+      ]
+    },
+    "parent_of:person:john-d-smith-iii->person:william-d-smith": {
+      "id": "parent_of:person:john-d-smith-iii->person:william-d-smith",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "parent_of",
+      "object_id": "person:william-d-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:jane-s-smith->person:william-d-smith": {
+      "id": "parent_of:person:jane-s-smith->person:william-d-smith",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "parent_of",
+      "object_id": "person:william-d-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:john-d-smith-iii->person:emmett-p-smith": {
+      "id": "parent_of:person:john-d-smith-iii->person:emmett-p-smith",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "parent_of",
+      "object_id": "person:emmett-p-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:jane-s-smith->person:emmett-p-smith": {
+      "id": "parent_of:person:jane-s-smith->person:emmett-p-smith",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "parent_of",
+      "object_id": "person:emmett-p-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:john-d-smith-iii->person:elizabeth-e-smith": {
+      "id": "parent_of:person:john-d-smith-iii->person:elizabeth-e-smith",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "parent_of",
+      "object_id": "person:elizabeth-e-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH, born November 19, 2006; and ELIZABETH E. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "parent_of:person:jane-s-smith->person:elizabeth-e-smith": {
+      "id": "parent_of:person:jane-s-smith->person:elizabeth-e-smith",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "parent_of",
+      "object_id": "person:elizabeth-e-smith",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 2,
+          "quote": "The Grantors are the parents of three (3) children: WILLIAM D. SMITH, born June 3, 2004; EMMETT P. SMITH, born November 19, 2006; and ELIZABETH E. SMITH",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "dependent_of:person:william-d-smith->person:john-d-smith-iii": {
+      "id": "dependent_of:person:william-d-smith->person:john-d-smith-iii",
+      "subject_id": "person:william-d-smith",
+      "predicate": "dependent_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "unknown",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(3) Relationship to you\nSON",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "dependent_of:person:emmett-p-smith->person:john-d-smith-iii": {
+      "id": "dependent_of:person:emmett-p-smith->person:john-d-smith-iii",
+      "subject_id": "person:emmett-p-smith",
+      "predicate": "dependent_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "unknown",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(3) Relationship to you\nSON",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "dependent_of:person:elizabeth-e-smith->person:john-d-smith-iii": {
+      "id": "dependent_of:person:elizabeth-e-smith->person:john-d-smith-iii",
+      "subject_id": "person:elizabeth-e-smith",
+      "predicate": "dependent_of",
+      "object_id": "person:john-d-smith-iii",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "unknown",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7986075d0b1b",
+          "page": 1,
+          "quote": "(3) Relationship to you\nDAUGHTER",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-111000003": {
+      "id": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-111000003",
+      "subject_id": "trust:the-smith-children-irrevocable-trust",
+      "predicate": "owner_of",
+      "object_id": "account:goldman-sachs-111000003",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-111000003": {
+      "id": "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-111000003",
+      "subject_id": "institution:goldman-sachs-co-llc",
+      "predicate": "custodian_of",
+      "object_id": "account:goldman-sachs-111000003",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "Goldman Sachs & Co. LLC Portfolio No: XXX-XX000-3",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-333000004": {
+      "id": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-333000004",
+      "subject_id": "trust:the-smith-children-irrevocable-trust",
+      "predicate": "owner_of",
+      "object_id": "account:goldman-sachs-333000004",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR Portfolio No: 333-00000-4",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-333000004": {
+      "id": "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-333000004",
+      "subject_id": "institution:goldman-sachs-co-llc",
+      "predicate": "custodian_of",
+      "object_id": "account:goldman-sachs-333000004",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 11,
+          "quote": "Goldman Sachs & Co. LLC Portfolio No: XXX-XX000-4",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "owner_of:company:smith-investment-company-lp->account:goldman-sachs-555000005": {
+      "id": "owner_of:company:smith-investment-company-lp->account:goldman-sachs-555000005",
+      "subject_id": "company:smith-investment-company-lp",
+      "predicate": "owner_of",
+      "object_id": "account:goldman-sachs-555000005",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "SMITH INVESTMENT COMPANY, LP Portfolio No: XXX-XX000-5",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-555000005": {
+      "id": "custodian_of:institution:goldman-sachs-co-llc->account:goldman-sachs-555000005",
+      "subject_id": "institution:goldman-sachs-co-llc",
+      "predicate": "custodian_of",
+      "object_id": "account:goldman-sachs-555000005",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 1,
+          "quote": "Goldman Sachs & Co. LLC",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-7ab70391756c",
+          "page": 9,
+          "quote": "your statement may include positions custadied at Goldman Sachs & Ca. LLC (\"GS&Ca.\")",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "owner_of:person:john-d-smith-iii->account:raymond-james-000l0001": {
+      "id": "owner_of:person:john-d-smith-iii->account:raymond-james-000l0001",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "owner_of",
+      "object_id": "account:raymond-james-000l0001",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "JOHN D SMITH III ... Smith III, John-Roth IRA Account Summary- #000L0001",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "custodian_of:institution:rj-trust-co-nh-custodian->account:raymond-james-000l0001": {
+      "id": "custodian_of:institution:rj-trust-co-nh-custodian->account:raymond-james-000l0001",
+      "subject_id": "institution:rj-trust-co-nh-custodian",
+      "predicate": "custodian_of",
+      "object_id": "account:raymond-james-000l0001",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "RJ Trust Co NH-Custodian",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 3,
+          "quote": "For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian)",
+          "method": "ocr"
+        }
+      ],
+      "notes": []
+    },
+    "sub_custodian_of:institution:raymond-james-associates-inc->account:raymond-james-000l0001": {
+      "id": "sub_custodian_of:institution:raymond-james-associates-inc->account:raymond-james-000l0001",
+      "subject_id": "institution:raymond-james-associates-inc",
+      "predicate": "sub_custodian_of",
+      "object_id": "account:raymond-james-000l0001",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 1,
+          "quote": "Sub-custody-Raymond James & Associates, Inc.",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 3,
+          "quote": "For Individual Retirement Custodial Accounts (IRA accounts), Raymond James Trust Company of New Hampshire is custodian (RJ Trust Co NH - Custodian) and RJA is sub-custodian.",
+          "method": "ocr"
+        }
+      ],
+      "notes": []
+    },
+    "primary_beneficiary_of:person:jane-s-smith->account:raymond-james-000l0001": {
+      "id": "primary_beneficiary_of:person:jane-s-smith->account:raymond-james-000l0001",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "primary_beneficiary_of",
+      "object_id": "account:raymond-james-000l0001",
+      "share_percent": 100.0,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Primary Beneficiaries: Jane S Smith (100.00%)",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "contingent_beneficiary_of:person:william-d-smith->account:raymond-james-000l0001": {
+      "id": "contingent_beneficiary_of:person:william-d-smith->account:raymond-james-000l0001",
+      "subject_id": "person:william-d-smith",
+      "predicate": "contingent_beneficiary_of",
+      "object_id": "account:raymond-james-000l0001",
+      "share_percent": 33.34,
+      "effective_date": null,
+      "standing": "contingent",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Contingent Beneficiaries: William D Smith (33.34%)",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "contingent_beneficiary_of:person:emmett-p-smith->account:raymond-james-000l0001": {
+      "id": "contingent_beneficiary_of:person:emmett-p-smith->account:raymond-james-000l0001",
+      "subject_id": "person:emmett-p-smith",
+      "predicate": "contingent_beneficiary_of",
+      "object_id": "account:raymond-james-000l0001",
+      "share_percent": 33.33,
+      "effective_date": null,
+      "standing": "contingent",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Contingent Beneficiaries: Emmett P Smith (33.33%)",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "contingent_beneficiary_of:person:elizabeth-e-smith->account:raymond-james-000l0001": {
+      "id": "contingent_beneficiary_of:person:elizabeth-e-smith->account:raymond-james-000l0001",
+      "subject_id": "person:elizabeth-e-smith",
+      "predicate": "contingent_beneficiary_of",
+      "object_id": "account:raymond-james-000l0001",
+      "share_percent": 33.33,
+      "effective_date": null,
+      "standing": "contingent",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-dde3ed4d2cd8",
+          "page": 2,
+          "quote": "Contingent Beneficiaries: Elizabeth E Smith (33.33%)",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "joint_owner_of:person:john-d-smith-iii->account:raymond-james-12345678": {
+      "id": "joint_owner_of:person:john-d-smith-iii->account:raymond-james-12345678",
+      "subject_id": "person:john-d-smith-iii",
+      "predicate": "joint_owner_of",
+      "object_id": "account:raymond-james-12345678",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "joint_owner_of:person:jane-s-smith->account:raymond-james-12345678": {
+      "id": "joint_owner_of:person:jane-s-smith->account:raymond-james-12345678",
+      "subject_id": "person:jane-s-smith",
+      "predicate": "joint_owner_of",
+      "object_id": "account:raymond-james-12345678",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "JOHN D.SMITH & JANE S. SMITH JT/WROS",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    },
+    "custodian_of:institution:raymond-james-associates-inc->account:raymond-james-12345678": {
+      "id": "custodian_of:institution:raymond-james-associates-inc->account:raymond-james-12345678",
+      "subject_id": "institution:raymond-james-associates-inc",
+      "predicate": "custodian_of",
+      "object_id": "account:raymond-james-12345678",
+      "share_percent": null,
+      "effective_date": null,
+      "standing": "current",
+      "basis": "explicit",
+      "certainty": "confirmed",
+      "sources": [
+        {
+          "doc_id": "doc-4bdad674e760",
+          "page": 1,
+          "quote": "Account carried by Raymond James & Associates Inc.",
+          "method": "native_text"
+        }
+      ],
+      "notes": []
+    }
+  },
+  "conflicts": {
+    "conflict:trust:the-smith-children-irrevocable-trust:trust_date": {
+      "id": "conflict:trust:the-smith-children-irrevocable-trust:trust_date",
+      "subject_id": "trust:the-smith-children-irrevocable-trust",
+      "field": "trust_date",
+      "values": [
+        {
+          "value": "2019-04-12",
+          "normalized": "2019-04-12",
+          "sources": [
+            {
+              "doc_id": "doc-190a29a763b9",
+              "page": 1,
+              "quote": "Dated April 12, 2019",
+              "method": "native_text"
+            }
+          ]
+        },
+        {
+          "value": "OTO 12/19/2014",
+          "normalized": "2014-12-19",
+          "sources": [
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 2,
+              "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "Portfolio No: XXX-XX000-3",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 7,
+              "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+              "method": "native_text"
+            },
+            {
+              "doc_id": "doc-d279e45da59d",
+              "page": 9,
+              "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+              "method": "native_text"
+            }
+          ]
+        }
+      ],
+      "question_id": "q-2570197955"
+    }
+  },
+  "questions": {
+    "q-792dff7fd9": {
+      "id": "q-792dff7fd9",
+      "kind": "authority",
+      "severity": "medium",
+      "status": "open",
+      "question": "Before accepting instructions on Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TRUST #XXX-XX000-2, Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR BRKG #111-00000-3, Goldman Sachs & Co. LLC SMITH CHILDREN IRREVOCABLE TR #333-00000-4, obtain institution-confirmed authorization (e.g. certification of trust / signer card) for Jordan A. Smith.",
+      "details": "Trustee powers described in the trust agreement and a trustee name printed on a statement are not institution-verified authority to transact.",
+      "related_ids": [
+        "account:goldman-sachs-111000003",
+        "account:goldman-sachs-333000004",
+        "account:goldman-sachs-xxxxx0002",
+        "person:jordan-a-smith",
+        "trust:the-smith-children-irrevocable-trust"
+      ],
+      "sources": [],
+      "raised_by_doc": "doc-190a29a763b9",
+      "origin": "rule"
+    },
+    "q-2570197955": {
+      "id": "q-2570197955",
+      "kind": "conflict",
+      "severity": "high",
+      "status": "open",
+      "question": "Conflicting trust date for THE SMITH CHILDREN IRREVOCABLE TRUST: '2019-04-12' (Smith_Children_Irrevocable_Trust_Agreement.pdf p.1); 'OTO 12/19/2014' [read as 2014-12-19] (GS Smith Children Irrev Trust.pdf p.2, GS Smith Children Irrev Trust.pdf p.7, GS Smith Children Irrev Trust.pdf p.9). Which is correct?",
+      "details": "Both values are preserved; neither has been accepted as authoritative.",
+      "related_ids": [
+        "trust:the-smith-children-irrevocable-trust"
+      ],
+      "sources": [
+        {
+          "doc_id": "doc-190a29a763b9",
+          "page": 1,
+          "quote": "Dated April 12, 2019",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 2,
+          "quote": "SMITH CHILDREN IRREVOCABLE TR BRKG 111-00000-3",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "Portfolio No: XXX-XX000-3",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 7,
+          "quote": "SMITH CHILDREN IRREVOCABLE TRUST OTO 12/19/2014 JORDAN A. SMITH, TRUSTEE",
+          "method": "native_text"
+        },
+        {
+          "doc_id": "doc-d279e45da59d",
+          "page": 9,
+          "quote": "MARKET VALUE AS OF OCTOBER 31. 2025 (INCLUDING ESTIMATED ACCRUALS) 0.00",
+          "method": "native_text"
+        }
+      ],
+      "raised_by_doc": "doc-d279e45da59d",
+      "origin": "document"
+    },
+    "q-8b228b8e75": {
+      "id": "q-8b228b8e75",
+      "kind": "missing_information",
+      "severity": "high",
+      "status": "open",
+      "question": "Who owns and controls SMITH INVESTMENT COMPANY, LP? No document establishes its partners, members, managers or authorized signers (it holds Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5).",
+      "details": "Do not treat this entity or its accounts as household-owned or household-controlled until its governing documents (e.g. partnership agreement, K-1s, certificate of formation) are provided.",
+      "related_ids": [
+        "company:smith-investment-company-lp"
+      ],
+      "sources": [],
+      "raised_by_doc": "doc-7ab70391756c",
+      "origin": "rule"
+    },
+    "q-d817a3a8cf": {
+      "id": "q-d817a3a8cf",
+      "kind": "missing_information",
+      "severity": "low",
+      "status": "open",
+      "question": "Goldman Sachs & Co. LLC SMITH INVESTMENT COMPANY #555-00000-5 is a consolidated view but its underlying accounts are not identified.",
+      "details": "",
+      "related_ids": [
+        "account:goldman-sachs-555000005"
+      ],
+      "sources": [],
+      "raised_by_doc": "doc-7ab70391756c",
+      "origin": "rule"
+    }
+  },
+  "documents": {
+    "doc-190a29a763b9": {
+      "id": "doc-190a29a763b9",
+      "sha256": "190a29a763b98e396d7541f7ab6798b95316e4f09adb9edd48000308567f63c4",
+      "file_name": "Smith_Children_Irrevocable_Trust_Agreement.pdf",
+      "path": "documents/batch_1/Smith_Children_Irrevocable_Trust_Agreement.pdf",
+      "document_type": "trust_agreement",
+      "title": "SMITH CHILDREN IRREVOCABLE TRUST AGREEMENT",
+      "issuer": null,
+      "document_date": "2019-04-12",
+      "period_end": null,
+      "is_specimen_or_sample": true,
+      "summary": "This document is an Irrevocable Trust Agreement for the Smith Children Irrevocable Trust, dated April 12, 2019. It names John D. Smith III and Jane S. Smith as Grantors, Jordan A. Smith as Trustee, and William D. Smith, Emmett P. Smith, and Elizabeth E. Smith as Beneficiaries. The trust is established under Georgia law and is intended to be a non-grantor trust for federal income tax purposes. Schedule A details the initial funding of the trust, including cash and shares of Sage Mountain Holdings, Inc., held in a custodial account with Goldman Sachs & Co. LLC.",
+      "page_count": 12,
+      "ocr_pages": [],
+      "vision_pages": [],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 1,
+      "change_count": 67,
+      "statement_identifiers": [],
+      "unresolved_identifiers": []
+    },
+    "doc-7986075d0b1b": {
+      "id": "doc-7986075d0b1b",
+      "sha256": "7986075d0b1bc8a27d5dcac933e8920870715644f03a4ac3875721f758b913fd",
+      "file_name": "TEST Family 1040.pdf",
+      "path": "documents/batch_1/TEST Family 1040.pdf",
+      "document_type": "tax_return",
+      "title": "U.S. Individual Income Tax Return",
+      "issuer": "Department of the Treasury - Internal Revenue Service",
+      "document_date": "2024-12-31",
+      "period_end": "2024-12-31",
+      "is_specimen_or_sample": false,
+      "summary": "U.S. Individual Income Tax Return for John D. Smith III and Jane S. Smith for the 2024 tax year, showing their filing status, dependents, and income summary.",
+      "page_count": 1,
+      "ocr_pages": [
+        1
+      ],
+      "vision_pages": [
+        1
+      ],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 2,
+      "change_count": 24,
+      "statement_identifiers": [
+        "1545-0074",
+        "413921 12-30-24"
+      ],
+      "unresolved_identifiers": []
+    },
+    "doc-d279e45da59d": {
+      "id": "doc-d279e45da59d",
+      "sha256": "d279e45da59d03f5bcf27ff19d672b223ca1330140aeb120237524403c4d6f7c",
+      "file_name": "GS Smith Children Irrev Trust.pdf",
+      "path": "documents/batch_2/GS Smith Children Irrev Trust.pdf",
+      "document_type": "consolidated_statement",
+      "title": "SMITH CHILDREN IRREVOCABLE TRUST Investment Summary",
+      "issuer": "Goldman Sachs & Co. LLC",
+      "document_date": null,
+      "period_end": "2025-10-31",
+      "is_specimen_or_sample": false,
+      "summary": "This document is a consolidated statement for the SMITH CHILDREN IRREVOCABLE TRUST, issued by Goldman Sachs & Co. LLC, covering the period from October 01, 2025 to October 31, 2025. It includes an investment summary, general information, US tax summary, asset strategy analysis, and statement details for multiple portfolios.",
+      "page_count": 18,
+      "ocr_pages": [
+        3,
+        5,
+        6,
+        10,
+        13,
+        15,
+        18
+      ],
+      "vision_pages": [
+        3,
+        5,
+        13,
+        15,
+        18
+      ],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 3,
+      "change_count": 45,
+      "statement_identifiers": [],
+      "unresolved_identifiers": []
+    },
+    "doc-7ab70391756c": {
+      "id": "doc-7ab70391756c",
+      "sha256": "7ab70391756ce73adb39d6a0570d4f70a347d6b122882b89e768c6e15425a745",
+      "file_name": "GS Smith Stmt.pdf",
+      "path": "documents/batch_2/GS Smith Stmt.pdf",
+      "document_type": "account_statement",
+      "title": "SMITH INVESTMENT COMPANY, LP Statement Detail",
+      "issuer": "Goldman Sachs & Co. LLC",
+      "document_date": null,
+      "period_end": "2025-10-31",
+      "is_specimen_or_sample": false,
+      "summary": "Statement for SMITH INVESTMENT COMPANY, LP from Goldman Sachs & Co. LLC for the period October 01, 2025 to October 31, 2025, showing a total portfolio market value of $1,546,942.84.",
+      "page_count": 12,
+      "ocr_pages": [
+        3,
+        5,
+        8
+      ],
+      "vision_pages": [
+        3,
+        5,
+        8
+      ],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 4,
+      "change_count": 18,
+      "statement_identifiers": [],
+      "unresolved_identifiers": []
+    },
+    "doc-dde3ed4d2cd8": {
+      "id": "doc-dde3ed4d2cd8",
+      "sha256": "dde3ed4d2cd84f5653233fc27ab03f24cf9ab9253e22e182cd32f9f0ffe4400e",
+      "file_name": "RJ John Smith Roth x0832.pdf",
+      "path": "documents/batch_2/RJ John Smith Roth x0832.pdf",
+      "document_type": "retirement_account_statement",
+      "title": "Roth IRA Account Summary",
+      "issuer": "Raymond James & Associates, Inc.",
+      "document_date": null,
+      "period_end": "2025-09-30",
+      "is_specimen_or_sample": false,
+      "summary": "This document is a Roth IRA account statement for John D Smith III from Raymond James, covering the period from August 29 to September 30, 2025. It details account summary, performance, holdings, and important disclosures.",
+      "page_count": 8,
+      "ocr_pages": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "vision_pages": [],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 5,
+      "change_count": 37,
+      "statement_identifiers": [],
+      "unresolved_identifiers": []
+    },
+    "doc-4bdad674e760": {
+      "id": "doc-4bdad674e760",
+      "sha256": "4bdad674e7608aa91e24558ebbef21470d0bc522c6df1debe007d5b2df78b8bb",
+      "file_name": "RJ Smith JTWROS.pdf",
+      "path": "documents/batch_2/RJ Smith JTWROS.pdf",
+      "document_type": "account_statement",
+      "title": "Account Statement",
+      "issuer": "Raymond James & Associates Inc.",
+      "document_date": "2025-10-31",
+      "period_end": "2025-10-31",
+      "is_specimen_or_sample": false,
+      "summary": "Account statement for JOHN D. SMITH & JANE S. SMITH JT/WROS account at Raymond James & Associates Inc. for the period September 30 to October 31, 2025.",
+      "page_count": 6,
+      "ocr_pages": [
+        4,
+        5,
+        6
+      ],
+      "vision_pages": [],
+      "model": "google/gemini-2.5-flash",
+      "prompt_version": "v1",
+      "ingest_sequence": 6,
+      "change_count": 18,
+      "statement_identifiers": [],
+      "unresolved_identifiers": []
+    }
+  },
+  "derived": {
+    "authority_by_account": {
+      "account:goldman-sachs-xxxxx0002": [
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "trust:the-smith-children-irrevocable-trust",
+          "capacity": "owner (trust)",
+          "level": "legal_owner",
+          "basis": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-xxxxx0002"
+        },
+        {
+          "party_id": "person:jordan-a-smith",
+          "capacity": "trustee",
+          "level": "trust_instrument_power+named_on_account_registration",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust"
+        },
+        {
+          "party_id": "person:margaret-e-caldwell",
+          "capacity": "successor trustee",
+          "level": "none_currently (contingent on trustee vacancy)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust"
+        }
+      ],
+      "account:goldman-sachs-111000003": [
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "trust:the-smith-children-irrevocable-trust",
+          "capacity": "owner (trust)",
+          "level": "legal_owner",
+          "basis": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-111000003"
+        },
+        {
+          "party_id": "person:jordan-a-smith",
+          "capacity": "trustee",
+          "level": "trust_instrument_power+named_on_account_registration",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust"
+        },
+        {
+          "party_id": "person:margaret-e-caldwell",
+          "capacity": "successor trustee",
+          "level": "none_currently (contingent on trustee vacancy)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust"
+        }
+      ],
+      "account:goldman-sachs-333000004": [
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "trust:the-smith-children-irrevocable-trust",
+          "capacity": "owner (trust)",
+          "level": "legal_owner",
+          "basis": "owner_of:trust:the-smith-children-irrevocable-trust->account:goldman-sachs-333000004"
+        },
+        {
+          "party_id": "person:jordan-a-smith",
+          "capacity": "trustee",
+          "level": "trust_instrument_power+named_on_account_registration",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "trustee_of:person:jordan-a-smith->trust:the-smith-children-irrevocable-trust"
+        },
+        {
+          "party_id": "person:margaret-e-caldwell",
+          "capacity": "successor trustee",
+          "level": "none_currently (contingent on trustee vacancy)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "successor_trustee_of:person:margaret-e-caldwell->trust:the-smith-children-irrevocable-trust"
+        }
+      ],
+      "account:goldman-sachs-555000005": [
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "company:smith-investment-company-lp",
+          "capacity": "owner (entity)",
+          "level": "legal_owner",
+          "basis": "owner_of:company:smith-investment-company-lp->account:goldman-sachs-555000005"
+        },
+        {
+          "party_id": null,
+          "capacity": "authorized signer",
+          "level": "unknown (no evidence of who may act for the entity)",
+          "institution_verified": false,
+          "basis": "owner_of:company:smith-investment-company-lp->account:goldman-sachs-555000005"
+        }
+      ],
+      "account:raymond-james-000l0001": [
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "person:john-d-smith-iii",
+          "capacity": "owner",
+          "level": "owner_of_record_per_statement",
+          "basis": "owner_of:person:john-d-smith-iii->account:raymond-james-000l0001"
+        },
+        {
+          "party_id": "person:jane-s-smith",
+          "capacity": "primary beneficiary",
+          "level": "none (beneficial designation confers no authority to transact)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "primary_beneficiary_of:person:jane-s-smith->account:raymond-james-000l0001"
+        },
+        {
+          "party_id": "person:william-d-smith",
+          "capacity": "contingent beneficiary",
+          "level": "none (beneficial designation confers no authority to transact)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "contingent_beneficiary_of:person:william-d-smith->account:raymond-james-000l0001"
+        },
+        {
+          "party_id": "person:emmett-p-smith",
+          "capacity": "contingent beneficiary",
+          "level": "none (beneficial designation confers no authority to transact)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "contingent_beneficiary_of:person:emmett-p-smith->account:raymond-james-000l0001"
+        },
+        {
+          "party_id": "person:elizabeth-e-smith",
+          "capacity": "contingent beneficiary",
+          "level": "none (beneficial designation confers no authority to transact)",
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "basis": "contingent_beneficiary_of:person:elizabeth-e-smith->account:raymond-james-000l0001"
+        }
+      ],
+      "account:raymond-james-12345678": [
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "person:john-d-smith-iii",
+          "capacity": "joint owner",
+          "level": "owner_of_record_per_statement",
+          "basis": "joint_owner_of:person:john-d-smith-iii->account:raymond-james-12345678"
+        },
+        {
+          "institution_verified": false,
+          "relationship_certainty": "confirmed",
+          "party_id": "person:jane-s-smith",
+          "capacity": "joint owner",
+          "level": "owner_of_record_per_statement",
+          "basis": "joint_owner_of:person:jane-s-smith->account:raymond-james-12345678"
+        }
+      ]
+    },
+    "balances": {
+      "accounts": [
+        {
+          "account_id": "account:goldman-sachs-111000003",
+          "value": 0.0,
+          "as_of": "2025-10-31",
+          "owners": [
+            "trust:the-smith-children-irrevocable-trust"
+          ],
+          "is_aggregate": false,
+          "parent_id": "account:goldman-sachs-xxxxx0002",
+          "counted_in_total": true,
+          "attribution": "trust_owned",
+          "note": ""
+        },
+        {
+          "account_id": "account:goldman-sachs-333000004",
+          "value": 649146.81,
+          "as_of": "2025-10-31",
+          "owners": [
+            "trust:the-smith-children-irrevocable-trust"
+          ],
+          "is_aggregate": false,
+          "parent_id": "account:goldman-sachs-xxxxx0002",
+          "counted_in_total": true,
+          "attribution": "trust_owned",
+          "note": ""
+        },
+        {
+          "account_id": "account:goldman-sachs-555000005",
+          "value": 1546942.84,
+          "as_of": "2025-10-31",
+          "owners": [
+            "company:smith-investment-company-lp"
+          ],
+          "is_aggregate": true,
+          "parent_id": null,
+          "counted_in_total": true,
+          "attribution": "entity_owned_ownership_unresolved",
+          "note": "marked consolidated but no underlying accounts identified; counted once"
+        },
+        {
+          "account_id": "account:goldman-sachs-xxxxx0002",
+          "value": 649146.81,
+          "as_of": "2025-10-31",
+          "owners": [
+            "trust:the-smith-children-irrevocable-trust"
+          ],
+          "is_aggregate": true,
+          "parent_id": null,
+          "counted_in_total": false,
+          "attribution": null,
+          "note": "consolidated view of underlying accounts; excluded to avoid double counting"
+        },
+        {
+          "account_id": "account:raymond-james-000l0001",
+          "value": 102970.81,
+          "as_of": "2025-09-30",
+          "owners": [
+            "person:john-d-smith-iii"
+          ],
+          "is_aggregate": false,
+          "parent_id": null,
+          "counted_in_total": true,
+          "attribution": "household_persons_documented",
+          "note": ""
+        },
+        {
+          "account_id": "account:raymond-james-12345678",
+          "value": 1320729.81,
+          "as_of": "2025-10-31",
+          "owners": [
+            "person:john-d-smith-iii",
+            "person:jane-s-smith"
+          ],
+          "is_aggregate": false,
+          "parent_id": null,
+          "counted_in_total": true,
+          "attribution": "household_persons_documented",
+          "note": ""
+        }
+      ],
+      "sum_of_leaf_accounts": 3619790.27,
+      "by_attribution": {
+        "trust_owned": {
+          "label": "Owned by trusts (separate legal owner; not personal assets of the grantors)",
+          "total": 649146.81,
+          "accounts": [
+            "account:goldman-sachs-111000003",
+            "account:goldman-sachs-333000004"
+          ],
+          "as_of_dates": [
+            "2025-10-31"
+          ]
+        },
+        "entity_owned_ownership_unresolved": {
+          "label": "Owned by legal entities whose owners/controllers are not established",
+          "total": 1546942.84,
+          "accounts": [
+            "account:goldman-sachs-555000005"
+          ],
+          "as_of_dates": [
+            "2025-10-31"
+          ]
+        },
+        "household_persons_documented": {
+          "label": "Owned by household members (ownership printed in native document text)",
+          "total": 1423700.62,
+          "accounts": [
+            "account:raymond-james-000l0001",
+            "account:raymond-james-12345678"
+          ],
+          "as_of_dates": [
+            "2025-09-30",
+            "2025-10-31"
+          ]
+        }
+      },
+      "note": "Latest reported value per leaf account (consolidated parents excluded); as-of dates differ by statement. Includes entity-owned accounts whose household attribution is unverified."
+    }
+  }
+}
