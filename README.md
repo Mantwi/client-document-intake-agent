@@ -85,7 +85,7 @@ The API key is only required for live AI processing. The committed model-respons
 | Model response cache | `--cache-dir` | `llm_cache/` |
 | Replay cache only, no network | `--offline` | off |
 
-Validated model responses are cached by a hash of the full prompt (page text, OCR text, page images and a summary of the existing state). Re-running the same inputs costs nothing and gives the same result. `llm_cache/` is committed so the snapshots and integration tests can be reproduced offline.
+Validated model responses are cached using the document fingerprint, processing context, model, prompt version, and extraction schema. This allows cached responses to be reused across operating systems while validating document identity and supporting evidence. Re-running the same inputs costs nothing and gives the same result. `llm_cache/` is committed so the snapshots and integration tests can be reproduced offline.
 
 ## Quick Start
 
